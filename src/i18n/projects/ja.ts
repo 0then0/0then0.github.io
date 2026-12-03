@@ -104,7 +104,7 @@ export const ja: ProjectTexts = {
       'Android と iOS のビルドはテストと開発用にのみ公開しています。Android の APK はデバッグ版と署名なし版で、iOS のアーカイブは独自の署名が必要です。ここでは通常のインストールとして案内していません。',
     detail: {
       summary:
-        '英単語やフレーズを調べ、意味を選び、米国・英国の発音を聴いて MP3 として保存できます。保存した単語は小さなオフラインコレクションになり、音声付きの Anki デッキへ書き出せます。Cambridge の公式製品ではなく独立したツールです。辞書の内容には Cambridge サイトの利用条件が適用されます。',
+        '英単語やフレーズを調べ、意味を選び、米国・英国の発音を聴いて MP3 として保存できます。保存した単語は小さなオフラインコレクションになり、音声付きの Anki デッキへ書き出せます。Cambridge の公式製品ではなく独立したツールです。辞書の内容には Cambridge サイトの利用条件が適用されます。 .cdaバックアップでデスクトップとモバイルアプリ間のコレクションを移動できます。',
       audience: [
         '自分で Anki デッキを作る英語学習者。',
         '米国・英国の発音を使ってリスニング教材を作る教師。',
@@ -203,7 +203,7 @@ export const ja: ProjectTexts = {
       scenarios: [
         {
           title: 'バージョン 2 にハイライトを移す',
-          text: '同じ Zotero アイテムに新しい PDF を添付し、MarginCarry を開いて適切な候補を承認します。コメント、色、タグもコピーされます。',
+          text: '個人ライブラリで旧版と新版のPDF添付を選びます。別々のアイテムでも構いません。MarginCarryで候補を確認すると、コメント、色、タグもコピーされます。',
         },
         {
           title: '変わった箇所を確認する',
@@ -231,14 +231,14 @@ export const ja: ProjectTexts = {
         },
       ],
       limitations: [
-        '一ページに収まる標準のハイライトと下線のみ対応。手書き、画像、ノート、複数ページの注釈は転送しません。',
-        '個人ライブラリーで、一つのアイテムに添付された二つの PDF のみ対応。グループライブラリーや EPUB は対象外です。',
+        '1ページまたは隣接する2ページのハイライトと下線を転送します。間にヘッダー、フッター、ページ番号があると転送できない場合があります。手書き、画像、ノート注釈やそれ以上の選択範囲は対象外です。',
+        '書き込み可能な同じ個人ライブラリ内のローカルPDFを2つ選択します。別々のアイテムでも使えます。グループライブラリ、ライブラリ間の転送、EPUBは非対応です。',
         '完全一致を使い、あいまい検索や OCR は行いません。テキスト層のないスキャン PDF はその旨を表示します。',
         'Zotero リーダーの内部 API を使うため、今後の Zotero リリースで更新が必要になる可能性があります。',
       ],
       firstRun: [
         '.xpi ファイルをダウンロードします。Zotero のツールからプラグイン管理を開き、歯車メニューでファイルからのインストールを選びます。',
-        '元の PDF と同じアイテムに新版を追加します。',
+        '新版のPDFを個人ライブラリに追加し、両方のPDF添付を選択します。別々のアイテムに属していても構いません。',
         'ツールから MarginCarry の PDF 注釈転送を開き、新旧の PDF を確認して候補を検索します。',
         '各候補を比較し、承認またはスキップします。選択したものを適用し、確認します。',
       ],
@@ -341,7 +341,7 @@ export const ja: ProjectTexts = {
     ],
     detail: {
       summary:
-        'スキーマでフォームを定義し、変更不可のバージョンとして公開します。回答はホストしたページ、埋め込み iframe、公開 API から受け付けます。Webhook 配信は署名され、試行とエラーを記録するため、回答ごとの配送状況を追えます。データは自分の PostgreSQL に残ります。',
+        'スキーマでフォームを定義し、変更不可のバージョンとして公開します。回答はホストしたページ、埋め込み iframe、公開 API から受け付けます。Webhook 配信は署名され、試行とエラーを記録するため、回答ごとの配送状況を追えます。データは自分の PostgreSQL に残ります。 回答時の公開済みフォームバージョンを使って、個別の回答を印刷またはPDF保存できます。',
       audience: [
         'SaaS のフォームサービスではなく、自分のインフラでフォームを運用したいチーム。',
         '再試行と診断に対応した Webhook 配信が必要な開発者。',
@@ -457,7 +457,7 @@ export const ja: ProjectTexts = {
     environment: '両方の端末で実行。デスクトップ版は署名なし、Android はテスト版のみ、iOS はソースから',
   },
   cineclue: {
-    task: '毎日の映画推理ゲーム。共通する人物、場所、スタジオから映画を当てます。',
+    task: '毎日、過去、ランダムの映画クイズを解き、WebサイトとTelegram Mini Appで統計を共有する。',
     environment: 'Web ブラウザー',
   },
   harmonia: {
@@ -465,7 +465,7 @@ export const ja: ProjectTexts = {
     environment: 'セルフホスト：Python 3.10–3.15、PostgreSQL、Redis',
   },
   printwitness: {
-    task: '必要なHTMLテキスト、表の行、リンクを、書き出したPDFや既存のPDFと照合する。',
+    task: 'PDFのテキスト、表、リンク、目次のリンク先を検証し、選択した画像領域をCLIで比較する。',
     environment: '単体で動くデスクトップアプリ（Chromium 同梱）。署名なし',
   },
   txnstage: {
@@ -478,7 +478,7 @@ export const ja: ProjectTexts = {
   },
   parquetscope: {
     task: 'DuckDBがHTTP経由でParquetのどのファイルとバイト範囲を読むかを確認し、クエリーやファイル構造を比較する。',
-    environment: 'ローカルブラウザーUIを備えたPython 3.10+のCLI。DuckDB httpfsの初回設定が必要',
+    environment: 'Python 3.10–3.15のCLIとローカルブラウザーUI。DuckDB httpfsの設定が必要。Python 3.15ではC++ビルドツールも必要',
   },
   'gha-cache-audit': {
     task: '互換性のないファイルを再利用しかねない GitHub Actions のキャッシュキーと復元プレフィックスを見つけます。',
@@ -486,7 +486,7 @@ export const ja: ProjectTexts = {
   },
   samebyte: {
     task: 'GitHub Actions のワークフローが、テスト・スキャン・デプロイで同じバイト列のコンテナーイメージを使っているか確認します。',
-    environment: 'Node.js 22 以降の CLI。リリースのアーカイブからインストール',
+    environment: 'リリースアーカイブのNode.js 22+ CLI、またはGitHub Action',
   },
   lockcone: {
     task: 'Gitコミット間のpnpm lockfileの変更を、依存関係、カタログ、パッチ、overrides、peerコンテキストまで追跡して確認する。',
@@ -498,11 +498,11 @@ export const ja: ProjectTexts = {
   },
   cancellens: {
     task: 'asyncio のキャンセルに起因するバグを、リソースの解放を確認する再実行可能なテストに変えます。',
-    environment: 'asyncioテスト用のCPython 3.10–3.14ライブラリ。pytestプラグインは不要',
+    environment: 'asyncioテスト用CPython 3.10–3.15ライブラリ。AnyIO 4のCancelScopeによるキャンセルにもオプションで対応',
   },
   crondelta: {
-    task: 'PythonやJavaScriptのcronエンジン、バージョン、タイムゾーンデータベースを変更する前に実行日時を比較する。',
-    environment: 'Python 3.10–3.15とuvを使うCLI。JavaScriptの比較にはNode.jsとcron-parserも必要',
+    task: 'エンジン、バージョン、タイムゾーンデータベースを変更する前にPython、JavaScript、Goのcron実行日時を比較する。',
+    environment: 'Python 3.10–3.15とuvのCLI。JavaScriptにはNode.jsとcron-parser、Goの比較にはビルド済みワーカーが必要',
   },
   stalefill: {
     task: '更新後に古いデータが Redis や Valkey に再び現れる cache-aside の競合状態を再現します。',
@@ -526,7 +526,7 @@ export const ja: ProjectTexts = {
   },
   idbshift: {
     task: 'IndexedDBの更新、ロールバック、中断された移行からの回復を、旧版と新版のタブを同時に開いた状態も含めてテストする。',
-    environment: 'Node.js 24.xの24.22.1以降、npm 11.19.1、Playwright Chromium。ソースから実行',
+    environment: 'Node.js 24.22.1（24.x）、npm 11.19.1とPlaywright Chromium、FirefoxまたはWebKit。ソースから実行',
   },
   watchconverge: {
     task: '保存、名前変更、削除後にファイル索引がディスクと一致するか確認し、失敗を再現可能な小さなシナリオに縮小する。',
@@ -569,7 +569,7 @@ export const ja: ProjectTexts = {
         },
       ],
       limitations: [
-        '非圧縮UTF-8 OTLP JSONの単調増加整数Sumカウンターと、対応する明示的バケット境界のHTTP所要時間ヒストグラムを受け付けます。1ファイル5 MiBまでです。ライブメトリクス基盤や汎用SLO評価ツールではありません。',
+        '非圧縮UTF-8 OTLP JSONの単調増加整数Sumカウンター、対応する明示的バケット境界のHTTP所要時間ヒストグラム、ルート別低速リクエスト分析用のdelta指数ヒストグラムを受け付けます。1ファイル5 MiBまでです。ライブメトリクス基盤や汎用SLO評価ツールではありません。',
         '累積区間には、属性の割り当てが安定し、既知の開始時刻が変わらない、対応する完全なスナップショットが必要です。リセットやカウントの減少は扱えません。',
         'データの来歴について前提の確認が必要です。すべてのカウントと上限超過点が処理で保持されたことは、ファイルだけでは証明できません。',
       ],
@@ -584,7 +584,7 @@ export const ja: ProjectTexts = {
     },
   },
   colophon: {
-    task: '通常のObsidianノートで蔵書、読む順番、読書履歴、統計を管理する。',
+    task: '通常のObsidianノートで蔵書、読書の進捗、読む順番、履歴、統計を管理する。',
     environment: 'Obsidian 1.9.10+とJavaScriptクエリを有効にしたDataview。macOSで検証済み',
   },
   inkdoze: {
@@ -592,7 +592,7 @@ export const ja: ProjectTexts = {
     environment: 'モダンブラウザー。画像処理は端末内で完結。独自のスリープ画面を使えるかは機種とファームウェアによる',
   },
   rangeprobe: {
-    task: 'HTTPバイト範囲レスポンスを確認し、部分ダウンロードをローカルファイルと比較してシークや再開の不具合を調べる。',
+    task: 'HTTP部分ダウンロード、条件付き再開、multipartバイト範囲をローカル参照ファイルと照合する。',
     environment: 'macOS、Linux、Windows向け単体CLI（amd64/arm64）。ブラウザーページはローカル配信',
   },
   agentkcal: {

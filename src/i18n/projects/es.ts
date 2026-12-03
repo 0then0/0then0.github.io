@@ -104,7 +104,7 @@ export const es: ProjectTexts = {
       'Las compilaciones de Android e iOS se publican solo para pruebas y desarrollo: los APK de Android son una compilación de depuración y otra sin firmar, y los archivos de iOS requieren tu propia firma. Aquí no se ofrecen como instalación normal.',
     detail: {
       summary:
-        'Busca una palabra o expresión inglesa, elige su significado, escucha la grabación estadounidense o británica y guárdala como MP3. Las palabras guardadas forman una pequeña colección sin conexión que puedes exportar a Anki como un mazo con audio. Es una herramienta independiente, no un producto oficial de Cambridge; el contenido del diccionario está sujeto a las condiciones de su sitio.',
+        'Busca una palabra o expresión inglesa, elige su significado, escucha la grabación estadounidense o británica y guárdala como MP3. Las palabras guardadas forman una pequeña colección sin conexión que puedes exportar a Anki como un mazo con audio. Es una herramienta independiente, no un producto oficial de Cambridge; el contenido del diccionario está sujeto a las condiciones de su sitio. Las copias .cda permiten mover la colección entre las aplicaciones de escritorio y móviles.',
       audience: [
         'Estudiantes de inglés que crean sus propios mazos de Anki.',
         'Docentes que preparan material de escucha con variantes estadounidenses y británicas.',
@@ -207,7 +207,7 @@ export const es: ProjectTexts = {
       scenarios: [
         {
           title: 'Pasar los resaltados a la versión 2',
-          text: 'Adjunta el nuevo PDF al mismo elemento de Zotero, abre MarginCarry y acepta las propuestas que correspondan. Los comentarios, colores y etiquetas acompañan a la copia.',
+          text: 'Selecciona los PDF antiguo y nuevo de tu biblioteca personal, aunque pertenezcan a entradas distintas. Abre MarginCarry y revisa las propuestas; los comentarios, colores y etiquetas acompañan la copia.',
         },
         {
           title: 'Detectar los cambios',
@@ -235,14 +235,14 @@ export const es: ProjectTexts = {
         },
       ],
       limitations: [
-        'Solo resaltados y subrayados nativos contenidos en una página. No transfiere tinta, imágenes, notas ni anotaciones de varias páginas.',
-        'Solo bibliotecas personales y dos PDF adjuntos al mismo elemento. Sin bibliotecas de grupo ni EPUB.',
+        'Transfiere resaltados y subrayados de una página o dos páginas contiguas. Los encabezados, pies o números de página entre las partes pueden impedir la transferencia. No transfiere anotaciones de tinta, imagen o nota, ni selecciones más largas.',
+        'Dos PDF locales seleccionados en la misma biblioteca personal con permisos de escritura. Pueden pertenecer a entradas distintas; no admite bibliotecas de grupo, transferencias entre bibliotecas ni EPUB.',
         'La coincidencia es exacta, sin búsqueda aproximada ni OCR. Los PDF escaneados sin capa de texto se identifican como tales.',
         'Usa API internas del lector de Zotero; una versión futura de Zotero puede requerir una actualización.',
       ],
       firstRun: [
         'Descarga el archivo .xpi. En Zotero, abre Herramientas y Complementos; en el menú del engranaje elige instalar desde un archivo y selecciónalo.',
-        'Añade la nueva versión del PDF al mismo elemento que la anterior.',
+        'Añade la nueva revisión PDF a tu biblioteca personal y selecciona ambos adjuntos PDF; pueden pertenecer a entradas distintas.',
         'En Herramientas, abre MarginCarry para transferir anotaciones PDF, comprueba el PDF antiguo y el nuevo y busca propuestas.',
         'Compara cada propuesta, acéptala u omítela, aplica las seleccionadas y confirma.',
       ],
@@ -342,7 +342,7 @@ export const es: ProjectTexts = {
     ],
     detail: {
       summary:
-        'Define un formulario mediante un esquema, publica una versión inmutable y recoge respuestas en una página alojada, un iframe o la API pública. Cada entrega de webhook se firma y registra con sus intentos y errores para poder seguir cada respuesta. Los datos permanecen en tu base PostgreSQL.',
+        'Define un formulario mediante un esquema, publica una versión inmutable y recoge respuestas en una página alojada, un iframe o la API pública. Cada entrega de webhook se firma y registra con sus intentos y errores para poder seguir cada respuesta. Los datos permanecen en tu base PostgreSQL. Puedes imprimir una respuesta individual o guardarla como PDF usando la versión publicada del formulario que contestó el participante.',
       audience: [
         'Equipos que quieren formularios en su infraestructura en lugar de un servicio SaaS.',
         'Desarrolladores que necesitan entrega de webhooks con reintentos y diagnóstico.',
@@ -462,7 +462,7 @@ export const es: ProjectTexts = {
     environment: 'Se ejecuta en ambos dispositivos; escritorio sin firmar, Android solo de prueba, iOS desde el código',
   },
   cineclue: {
-    task: 'Juego diario de deducción sobre cine: adivina una película por las personas, lugares y estudios que comparte.',
+    task: 'Adivinar películas en retos diarios, archivados y aleatorios, con estadísticas compartidas entre la web y Telegram Mini App.',
     environment: 'Navegador web',
   },
   harmonia: {
@@ -470,7 +470,7 @@ export const es: ProjectTexts = {
     environment: 'Autoalojado: Python 3.10–3.15 con PostgreSQL y Redis',
   },
   printwitness: {
-    task: 'Contrastar texto HTML, filas de tablas y enlaces requeridos con un PDF exportado o existente.',
+    task: 'Comprobar texto PDF, tablas, enlaces y destinos del índice; comparar regiones de imagen seleccionadas mediante la CLI.',
     environment: 'App de escritorio independiente (incluye Chromium); sin firmar',
   },
   txnstage: {
@@ -484,7 +484,8 @@ export const es: ProjectTexts = {
   },
   parquetscope: {
     task: 'Ve qué archivos y rangos de bytes lee DuckDB de Parquet por HTTP y compara consultas o estructuras.',
-    environment: 'CLI de Python 3.10+ con interfaz de navegador local; requiere configurar DuckDB httpfs una vez',
+    environment:
+      'CLI de Python 3.10–3.15 con interfaz de navegador local; requiere configurar DuckDB httpfs; Python 3.15 necesita herramientas de compilación C++',
   },
   'gha-cache-audit': {
     task: 'Encuentra claves de caché y prefijos de restauración de GitHub Actions que pueden reutilizar archivos incompatibles.',
@@ -492,7 +493,7 @@ export const es: ProjectTexts = {
   },
   samebyte: {
     task: 'Comprueba que un workflow de GitHub Actions prueba, analiza y despliega exactamente los mismos bytes de la imagen de contenedor.',
-    environment: 'CLI de Node.js 22+, instalada desde el archivo de la versión',
+    environment: 'CLI de Node.js 22+ desde el archivo de la versión o GitHub Action',
   },
   lockcone: {
     task: 'Revisar cambios de pnpm lockfile entre commits de Git, siguiendo dependencias, catálogos, parches, overrides y contextos de pares.',
@@ -504,11 +505,12 @@ export const es: ProjectTexts = {
   },
   cancellens: {
     task: 'Convierte errores de cancelación de asyncio en pruebas reproducibles que comprueban que se liberan los recursos.',
-    environment: 'Biblioteca de CPython 3.10–3.14 para pruebas de asyncio; no requiere un complemento de pytest',
+    environment: 'Biblioteca de CPython 3.10–3.15 para pruebas asyncio; modo opcional de cancelación CancelScope de AnyIO 4',
   },
   crondelta: {
-    task: 'Comparar ejecuciones cron antes de cambiar un motor Python o JavaScript, su versión o su base de zonas horarias.',
-    environment: 'CLI de Python 3.10–3.15 con uv; las comparaciones JavaScript también necesitan Node.js y cron-parser',
+    task: 'Comparar ejecuciones cron de motores Python, JavaScript y Go antes de cambiar el motor, la versión o la base de zonas horarias.',
+    environment:
+      'CLI de Python 3.10–3.15 con uv; JavaScript necesita Node.js y cron-parser, las comparaciones Go un ejecutable precompilado',
   },
   stalefill: {
     task: 'Reproduce carreras de cache-aside en las que datos obsoletos reaparecen en Redis o Valkey tras una actualización.',
@@ -532,7 +534,7 @@ export const es: ProjectTexts = {
   },
   idbshift: {
     task: 'Probar actualizaciones, reversiones y recuperación de migraciones abortadas de IndexedDB, incluso con pestañas antiguas y nuevas abiertas a la vez.',
-    environment: 'Node.js 24.22.1+ de la rama 24.x, npm 11.19.1 y Playwright Chromium; se ejecuta desde el código',
+    environment: 'Node.js 24.22.1 (24.x), npm 11.19.1 y Playwright Chromium, Firefox o WebKit; ejecución desde el código fuente',
   },
   watchconverge: {
     task: 'Comprobar que un índice de archivos coincide con el disco tras guardar, renombrar y borrar, y reducir fallos a escenarios reproducibles.',
@@ -575,7 +577,7 @@ export const es: ProjectTexts = {
         },
       ],
       limitations: [
-        'Acepta UTF-8 OTLP JSON sin comprimir con contadores Sum enteros y monótonos e histogramas de duración HTTP compatibles con límites de intervalos explícitos, hasta 5 MiB por archivo. No es un backend de métricas en vivo ni un evaluador general de SLO.',
+        'Acepta UTF-8 OTLP JSON sin comprimir con contadores Sum enteros y monótonos, histogramas de duración HTTP compatibles con límites explícitos e histogramas exponenciales delta para analizar solicitudes lentas por ruta, hasta 5 MiB por archivo. No es un backend de métricas en vivo ni un evaluador general de SLO.',
         'Las ventanas acumulativas requieren instantáneas completas coincidentes, atribución estable e inicios conocidos sin cambios, sin reinicios ni recuentos decrecientes.',
         'Hay que confirmar los supuestos sobre el origen. Un archivo no demuestra que el procesamiento haya conservado todos los recuentos y puntos de desbordamiento.',
       ],
@@ -590,7 +592,7 @@ export const es: ProjectTexts = {
     },
   },
   colophon: {
-    task: 'Mantener una biblioteca, una cola de lectura, un historial y estadísticas en notas normales de Obsidian.',
+    task: 'Mantener biblioteca, progreso, cola e historial de lectura con estadísticas en notas normales de Obsidian.',
     environment: 'Obsidian 1.9.10+ y Dataview con consultas JavaScript; probado en macOS',
   },
   inkdoze: {
@@ -598,7 +600,7 @@ export const es: ProjectTexts = {
     environment: 'Navegador moderno; las imágenes se procesan en el dispositivo; las pantallas propias dependen del lector y del firmware',
   },
   rangeprobe: {
-    task: 'Comprobar respuestas HTTP a rangos de bytes y comparar descargas parciales con un archivo local para diagnosticar fallos de búsqueda y reanudación.',
+    task: 'Comprobar descargas parciales HTTP, reanudación condicional y rangos de bytes multipart con un archivo local de referencia.',
     environment: 'CLI autónoma para macOS, Linux y Windows (amd64/arm64); página de navegador servida localmente',
   },
   agentkcal: {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "GitHub REST API: GET /repos/{owner}/{repo}/releases",
-  "checkedAt": "2026-11-11T19:41:55.348Z",
+  "checkedAt": "2026-12-03T08:24:44.687Z",
   "repos": {
     "0then0/agentkcal": {
       "repo": "0then0/agentkcal",
@@ -13,75 +13,75 @@
       "repo": "0then0/batterybridge",
       "htmlUrl": "https://github.com/0then0/batterybridge",
       "latestStable": {
-        "tag": "v0.4.0",
-        "name": "BatteryBridge v0.4.0",
-        "htmlUrl": "https://github.com/0then0/batterybridge/releases/tag/v0.4.0",
-        "publishedAt": "2026-10-31T13:49:53Z",
+        "tag": "v0.4.3",
+        "name": "BatteryBridge v0.4.3",
+        "htmlUrl": "https://github.com/0then0/batterybridge/releases/tag/v0.4.3",
+        "publishedAt": "2026-11-15T19:31:47Z",
         "prerelease": false,
         "assets": [
           {
             "name": "BatteryBridge-linux-x86_64.deb",
-            "size": 7287948,
+            "size": 7299066,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.0/BatteryBridge-linux-x86_64.deb",
-            "digest": "sha256:d832f443f2842c01638ba2208ddba4c7dcc0930330107ec0c64c60b06343b1a0",
-            "updatedAt": "2026-10-31T13:49:51Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-linux-x86_64.deb",
+            "digest": "sha256:bc0bb1676af993598e2f6aee60e16a137eda97d67eccd90c5ce89957b6a02a8c",
+            "updatedAt": "2026-11-15T19:31:45Z"
           },
           {
             "name": "BatteryBridge-linux-x86_64.rpm",
-            "size": 9621294,
+            "size": 9641923,
             "contentType": "application/x-rpm",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.0/BatteryBridge-linux-x86_64.rpm",
-            "digest": "sha256:ea64d59e0cab9dd27e31e1ef201a845cca0e48610926dfee964c72b8df0f426b",
-            "updatedAt": "2026-10-31T13:49:52Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-linux-x86_64.rpm",
+            "digest": "sha256:94fe09e7103576ab767260541336a1f9e7f4751ff961f6109a956ad27aeb3101",
+            "updatedAt": "2026-11-15T19:31:45Z"
           },
           {
             "name": "batterybridge-linux-x86_64.tar.gz",
-            "size": 26636198,
+            "size": 26687995,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.0/batterybridge-linux-x86_64.tar.gz",
-            "digest": "sha256:0f9df898aff23953961eb41e9360b193fd090efe26c469b20b0a655bc08948c5",
-            "updatedAt": "2026-10-31T13:49:53Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-linux-x86_64.tar.gz",
+            "digest": "sha256:65f4470be8b09e012f6aab6a7c668f0d7b8aea359be92197f482bdf63b57719d",
+            "updatedAt": "2026-11-15T19:31:46Z"
           },
           {
             "name": "BatteryBridge-macos-universal.pkg",
-            "size": 13251448,
+            "size": 13280936,
             "contentType": "application/x-xar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.0/BatteryBridge-macos-universal.pkg",
-            "digest": "sha256:2a08b232292b4ad1bfaaa072e01a141e51ef3b131d5ee01358b1fabddf5f9e12",
-            "updatedAt": "2026-10-31T13:49:52Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-macos-universal.pkg",
+            "digest": "sha256:1247494ae3a74021bd1c0f937bcfa3fddcc19a1feaa47db056e957777a220314",
+            "updatedAt": "2026-11-15T19:31:46Z"
           },
           {
             "name": "batterybridge-macos-universal.tar.gz",
-            "size": 22485892,
+            "size": 22542435,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.0/batterybridge-macos-universal.tar.gz",
-            "digest": "sha256:dc9ff13782b42ee24872dfa7b2476b96b1dc4d98fa939fd5dfac6790e08b107b",
-            "updatedAt": "2026-10-31T13:49:53Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-macos-universal.tar.gz",
+            "digest": "sha256:cd385180946c8df9456c1193ad79ac345afd2dd278dec9b5ea9ba7165ac24597",
+            "updatedAt": "2026-11-15T19:31:47Z"
           },
           {
             "name": "BatteryBridge-windows-x86_64-setup.exe",
-            "size": 6444466,
+            "size": 6460083,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.0/BatteryBridge-windows-x86_64-setup.exe",
-            "digest": "sha256:c29cd2f62fcd36e3752c10083c31249175af5753859402e4bb20bee173a25351",
-            "updatedAt": "2026-10-31T13:49:51Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-windows-x86_64-setup.exe",
+            "digest": "sha256:049106189985c532ee1001e1602017cdd46d9aec56270636a719d333218241e9",
+            "updatedAt": "2026-11-15T19:31:45Z"
           },
           {
             "name": "batterybridge-windows-x86_64.zip",
-            "size": 16105361,
+            "size": 16146508,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.0/batterybridge-windows-x86_64.zip",
-            "digest": "sha256:3814574ce7fd08461d599364751d23bef1e4fdd6d324153e1ce38d47311634aa",
-            "updatedAt": "2026-10-31T13:49:52Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-windows-x86_64.zip",
+            "digest": "sha256:86a8c02d016425c823bc0dd51983fa70b76377aa415f99e7cb90b87481dd92db",
+            "updatedAt": "2026-11-15T19:31:47Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 701,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.0/SHA256SUMS.txt",
-            "digest": "sha256:e53ed2c110cf0c4a716c17c2e16f3e34ab10ece1b3dfb0c8b506910c385f5ab5",
-            "updatedAt": "2026-10-31T13:49:51Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/SHA256SUMS.txt",
+            "digest": "sha256:3a5a60a1c9a7c5ff411c10a5bc552697467233b8a1dd72f789f028dce338ace9",
+            "updatedAt": "2026-11-15T19:31:45Z"
           }
         ]
       },
@@ -129,275 +129,275 @@
       "repo": "0then0/cambridge-dictionary-audio",
       "htmlUrl": "https://github.com/0then0/cambridge-dictionary-audio",
       "latestStable": {
-        "tag": "v1.0.1",
-        "name": "v1.0.1",
-        "htmlUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/tag/v1.0.1",
-        "publishedAt": "2026-10-31T11:21:20Z",
+        "tag": "v1.4.0",
+        "name": "v1.4.0",
+        "htmlUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/tag/v1.4.0",
+        "publishedAt": "2026-12-02T19:25:16Z",
         "prerelease": false,
         "assets": [
           {
             "name": "android-artifacts.json",
             "size": 265,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/android-artifacts.json",
-            "digest": "sha256:020f97471de60c29bb63e42d158f8803c55addd24b54ff3629c2abab21668b73",
-            "updatedAt": "2026-10-31T11:21:09Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-artifacts.json",
+            "digest": "sha256:d75fdd657199bd6889cf6a9d936fc89e7b488a341d91fdc1901ce70bb9ccb54a",
+            "updatedAt": "2026-12-02T19:25:05Z"
           },
           {
             "name": "android-INSTALL.md",
             "size": 10796,
             "contentType": "text/markdown; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/android-INSTALL.md",
-            "digest": "sha256:400e21ef32c52877395b734e9333ee09aa3e36bafecfe1cd98c41b8844681acb",
-            "updatedAt": "2026-10-31T11:21:09Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-INSTALL.md",
+            "digest": "sha256:5fa2af521f9f633de5384f0d9761c1092d73b23bfb7ac58d953c7035967fd97a",
+            "updatedAt": "2026-12-02T19:25:05Z"
           },
           {
             "name": "android-SHA256SUMS.txt",
             "size": 612,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/android-SHA256SUMS.txt",
-            "digest": "sha256:9696d216cc7c23a74b5a7e22976e651ed53d3d5a2ad95c0d40c6421e608dd445",
-            "updatedAt": "2026-10-31T11:21:09Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-SHA256SUMS.txt",
+            "digest": "sha256:fba9a24da7f8477c4d246a64a2fb2ceb52a73af3c2f1752f636500224ab759fa",
+            "updatedAt": "2026-12-02T19:25:05Z"
           },
           {
             "name": "android-signature.txt",
             "size": 103,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/android-signature.txt",
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-signature.txt",
             "digest": "sha256:3d0aa51c57dafc42eb2b9a2341e2b69e8c54be75f940bac2a0eb567565fc6aed",
-            "updatedAt": "2026-10-31T11:21:09Z"
+            "updatedAt": "2026-12-02T19:25:05Z"
           },
           {
             "name": "android-source-and-relink-materials.tar.gz",
-            "size": 1866082,
+            "size": 1856862,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/android-source-and-relink-materials.tar.gz",
-            "digest": "sha256:b4bf384cb6a8c962b64925fe022c63b7c7e2363a35a60f80563f014b89562cd1",
-            "updatedAt": "2026-10-31T11:21:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-source-and-relink-materials.tar.gz",
+            "digest": "sha256:08776b0ec8000e6d1dbbd1eaadfc0f2c29736960fafa359757e4e2d37ee12b2c",
+            "updatedAt": "2026-12-02T19:25:05Z"
           },
           {
-            "name": "cambridge_dictionary_audio-1.0.1-py3-none-any.whl",
-            "size": 132656,
+            "name": "cambridge_dictionary_audio-1.4.0-py3-none-any.whl",
+            "size": 149443,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge_dictionary_audio-1.0.1-py3-none-any.whl",
-            "digest": "sha256:c7ca21f37b259f5242d6eefaaf5cace7e010f051419c924b8369bde9ccd5cee7",
-            "updatedAt": "2026-10-31T11:21:17Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge_dictionary_audio-1.4.0-py3-none-any.whl",
+            "digest": "sha256:bbfe14768e79d702c379a50c0a10d5cdb0940c808547fee5d3bf087add3bef6b",
+            "updatedAt": "2026-12-02T19:25:13Z"
           },
           {
-            "name": "cambridge_dictionary_audio-1.0.1.tar.gz",
-            "size": 167374,
+            "name": "cambridge_dictionary_audio-1.4.0.tar.gz",
+            "size": 200219,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge_dictionary_audio-1.0.1.tar.gz",
-            "digest": "sha256:d06ff8902f740ea2115eaf6cc1da6326489dbcc9f561995c19503283d1130991",
-            "updatedAt": "2026-10-31T11:21:17Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge_dictionary_audio-1.4.0.tar.gz",
+            "digest": "sha256:466735bdfd4f61abfd96cf96b6ebd4371156d925224035ca1542e6411c1459ea",
+            "updatedAt": "2026-12-02T19:25:13Z"
           },
           {
-            "name": "cambridge-audio-1.0.1-android-debug-TEST-ONLY.apk",
-            "size": 32595782,
+            "name": "cambridge-audio-1.4.0-android-debug-TEST-ONLY.apk",
+            "size": 32596604,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-audio-1.0.1-android-debug-TEST-ONLY.apk",
-            "digest": "sha256:2e0a421c852eea217c8de4a1cdb697c6955b0f4d131b632d46362ca0ea614198",
-            "updatedAt": "2026-10-31T11:21:11Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-1.4.0-android-debug-TEST-ONLY.apk",
+            "digest": "sha256:472d399f0cdfdb6864e01642960a70f6a999c228f07889cb4f86264b5149b38b",
+            "updatedAt": "2026-12-02T19:25:07Z"
           },
           {
-            "name": "cambridge-audio-1.0.1-android-unsigned-NOT-INSTALLABLE.apk",
-            "size": 25360056,
+            "name": "cambridge-audio-1.4.0-android-unsigned-NOT-INSTALLABLE.apk",
+            "size": 25360800,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-audio-1.0.1-android-unsigned-NOT-INSTALLABLE.apk",
-            "digest": "sha256:143b37ed0fab85062bf27375a6cfb1878563740c26a3508c45a47838c5ab8e6e",
-            "updatedAt": "2026-10-31T11:21:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-1.4.0-android-unsigned-NOT-INSTALLABLE.apk",
+            "digest": "sha256:c1d67ae23ffab8eb612a52b3891d58a8cc838cc8d1205d1b62d1f318a0b5ef5d",
+            "updatedAt": "2026-12-02T19:25:07Z"
           },
           {
-            "name": "cambridge-audio-1.0.1-ios-device-unsigned-REQUIRES-SIGNING.tar.gz",
-            "size": 2238751,
+            "name": "cambridge-audio-1.4.0-ios-device-unsigned-REQUIRES-SIGNING.tar.gz",
+            "size": 2197125,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-audio-1.0.1-ios-device-unsigned-REQUIRES-SIGNING.tar.gz",
-            "digest": "sha256:1efc6ae3d522958c27658a16a48852ba4afa43eacb8fa18bab67f6a6da58ea10",
-            "updatedAt": "2026-10-31T11:21:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-1.4.0-ios-device-unsigned-REQUIRES-SIGNING.tar.gz",
+            "digest": "sha256:bdecedd56a386047c09ca097fd2441085f0a4c42e14b92641d088de4c7b75f1f",
+            "updatedAt": "2026-12-02T19:25:06Z"
           },
           {
-            "name": "cambridge-audio-1.0.1-ios-simulator-NOT-FOR-DEVICE.tar.gz",
-            "size": 8933935,
+            "name": "cambridge-audio-1.4.0-ios-simulator-NOT-FOR-DEVICE.tar.gz",
+            "size": 8916596,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-audio-1.0.1-ios-simulator-NOT-FOR-DEVICE.tar.gz",
-            "digest": "sha256:6e2890d9d7de30eaf804a3befa2067d2c918993d4324f5a32ef99a5fcef04986",
-            "updatedAt": "2026-10-31T11:21:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-1.4.0-ios-simulator-NOT-FOR-DEVICE.tar.gz",
+            "digest": "sha256:cfc447fe30bfecbfcd2f9bf66c4e183edb5fb7b733cef2b6b5d93b2314766e18",
+            "updatedAt": "2026-12-02T19:25:06Z"
           },
           {
-            "name": "cambridge-audio-chrome-1.0.1.zip",
-            "size": 25642,
+            "name": "cambridge-audio-chrome-1.4.0.zip",
+            "size": 24373,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-audio-chrome-1.0.1.zip",
-            "digest": "sha256:795c838657d48fce1e8584a05c4b51e75afb10902c2faefd850d1ae64aab1c2d",
-            "updatedAt": "2026-10-31T11:21:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-chrome-1.4.0.zip",
+            "digest": "sha256:43cca95bb4610abb0cbc85d5c0aa4c7e75182fffd501cba26cd9d3c1a7d905f5",
+            "updatedAt": "2026-12-02T19:25:06Z"
           },
           {
-            "name": "cambridge-audio-firefox-1.0.1.zip",
-            "size": 25741,
+            "name": "cambridge-audio-firefox-1.4.0.zip",
+            "size": 24469,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-audio-firefox-1.0.1.zip",
-            "digest": "sha256:c7ecbf40337565fc38f6a0bbfaf77f4ca2243e5a03627270c2d90aade9a6e616",
-            "updatedAt": "2026-10-31T11:21:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-firefox-1.4.0.zip",
+            "digest": "sha256:12a19cef8685889b0f9f69fec2d30af5d53b18ab6026cd79d40a88a0e5742474",
+            "updatedAt": "2026-12-02T19:25:06Z"
           },
           {
-            "name": "cambridge-dictionary-audio_1.0.1_amd64.deb",
-            "size": 76858902,
+            "name": "cambridge-dictionary-audio_1.4.0_amd64.deb",
+            "size": 76941186,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio_1.0.1_amd64.deb",
-            "digest": "sha256:171575c2d2f44c1bcdd5076aa2efb2fef5ded95b0da898ee06366ba25ef89ea2",
-            "updatedAt": "2026-10-31T11:21:19Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio_1.4.0_amd64.deb",
+            "digest": "sha256:2071d6087eeadbf8c1ec809093d3465595453b94543cbfa2a1ab80247ba3c62a",
+            "updatedAt": "2026-12-02T19:25:15Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-1.x86_64.rpm",
-            "size": 95353110,
+            "name": "cambridge-dictionary-audio-1.4.0-1.x86_64.rpm",
+            "size": 95462339,
             "contentType": "application/x-rpm",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-1.x86_64.rpm",
-            "digest": "sha256:722e69971bc88daf8eb3c2a161cc17306fcf069bfb8e973f6b7f78d88310aac2",
-            "updatedAt": "2026-10-31T11:21:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-1.x86_64.rpm",
+            "digest": "sha256:2feda2cb3632693a31f346cbb20b141abefd7334a98a163b87b924e897732653",
+            "updatedAt": "2026-12-02T19:25:10Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-linux-x86_64-portable.tar.gz",
-            "size": 95229434,
+            "name": "cambridge-dictionary-audio-1.4.0-linux-x86_64-portable.tar.gz",
+            "size": 95324504,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-linux-x86_64-portable.tar.gz",
-            "digest": "sha256:230f20562d8d05066efaa066053366160aa25f64988e0d06e56dfcf1f4afcdbb",
-            "updatedAt": "2026-10-31T11:21:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-linux-x86_64-portable.tar.gz",
+            "digest": "sha256:7cc5eaf02418442a327b4249b2aac7dc9876e6137c3f4cdc41749311d7d617dc",
+            "updatedAt": "2026-12-02T19:25:12Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-macos-arm64.dmg",
-            "size": 57881687,
+            "name": "cambridge-dictionary-audio-1.4.0-macos-arm64.dmg",
+            "size": 58487990,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-macos-arm64.dmg",
-            "digest": "sha256:f721c951f3ef54f71a8dd5016ff38a67ff10c35d7289cb52ff110c6bd16bf9ec",
-            "updatedAt": "2026-10-31T11:21:14Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-arm64.dmg",
+            "digest": "sha256:cdde11b6f816745611626159121fde87fd21756cf797e464b235c6c79013f338",
+            "updatedAt": "2026-12-02T19:25:10Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-macos-arm64.pkg",
-            "size": 49952324,
+            "name": "cambridge-dictionary-audio-1.4.0-macos-arm64.pkg",
+            "size": 50099411,
             "contentType": "application/x-xar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-macos-arm64.pkg",
-            "digest": "sha256:14fafc2385ea6c2735f3e04751c6421e997960d17c266375d2a31e61ec226d1c",
-            "updatedAt": "2026-10-31T11:21:13Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-arm64.pkg",
+            "digest": "sha256:ee75440b796e8c461b3e943217a29034b55240349a0e3a2fdd3e4530b54312b5",
+            "updatedAt": "2026-12-02T19:25:09Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-macos-arm64.tar.gz",
-            "size": 49801579,
+            "name": "cambridge-dictionary-audio-1.4.0-macos-arm64.tar.gz",
+            "size": 49947030,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-macos-arm64.tar.gz",
-            "digest": "sha256:6410944de879b53f4d307824148f59f90a188ed2facd22e02b3dcf0053fa8522",
-            "updatedAt": "2026-10-31T11:21:13Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-arm64.tar.gz",
+            "digest": "sha256:0395c5d02d184d86ceb461c9a193402449f2b6d704179f5523217d57ff5a341c",
+            "updatedAt": "2026-12-02T19:25:10Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-macos-x86_64.dmg",
-            "size": 61956261,
+            "name": "cambridge-dictionary-audio-1.4.0-macos-x86_64.dmg",
+            "size": 62035289,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-macos-x86_64.dmg",
-            "digest": "sha256:2b627da4545b68edeff272935424435fd86056c45e4463bded3d980cfc4c637a",
-            "updatedAt": "2026-10-31T11:21:17Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-x86_64.dmg",
+            "digest": "sha256:bfde0481d450642f7455549bbb1ad78aef4b571db013a17520e2b8d46d634e03",
+            "updatedAt": "2026-12-02T19:25:11Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-macos-x86_64.pkg",
-            "size": 53408155,
+            "name": "cambridge-dictionary-audio-1.4.0-macos-x86_64.pkg",
+            "size": 53486959,
             "contentType": "application/x-xar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-macos-x86_64.pkg",
-            "digest": "sha256:33288d6e5521b298417b4d15220936db21e010d87c022312dd04fd3392ee89cc",
-            "updatedAt": "2026-10-31T11:21:16Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-x86_64.pkg",
+            "digest": "sha256:343204e43d0c5491128b158f3d55d07b862db347ae5e27a22454bda8d477f935",
+            "updatedAt": "2026-12-02T19:25:13Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-macos-x86_64.tar.gz",
-            "size": 53157920,
+            "name": "cambridge-dictionary-audio-1.4.0-macos-x86_64.tar.gz",
+            "size": 53257644,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-macos-x86_64.tar.gz",
-            "digest": "sha256:79d96b9eb4acc50df66bfa95412717782aacd32e8bfd5c92ae5d66728fb4860e",
-            "updatedAt": "2026-10-31T11:21:16Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-x86_64.tar.gz",
+            "digest": "sha256:d83fec6c42f8b697d4a3d48feaaa4384b37cc0b0e6a5b550f6589f83b56a31e7",
+            "updatedAt": "2026-12-02T19:25:12Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-windows-x86_64-portable.zip",
-            "size": 66874632,
+            "name": "cambridge-dictionary-audio-1.4.0-windows-x86_64-portable.zip",
+            "size": 66908941,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-windows-x86_64-portable.zip",
-            "digest": "sha256:4656cf131bfe00ccc95e81ce0cb224ec5d749b0df49eb16b107a74941336dd5a",
-            "updatedAt": "2026-10-31T11:21:18Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-windows-x86_64-portable.zip",
+            "digest": "sha256:de7e2988f0e34b78c3f4a0ca3e08d7b5c047046bc5ef47be0d3b9567c200ab81",
+            "updatedAt": "2026-12-02T19:25:13Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.0.1-windows-x86_64-setup.exe",
-            "size": 46773211,
+            "name": "cambridge-dictionary-audio-1.4.0-windows-x86_64-setup.exe",
+            "size": 46738905,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/cambridge-dictionary-audio-1.0.1-windows-x86_64-setup.exe",
-            "digest": "sha256:b40dfb2105f91aa081f24b1f92a2080f1c1cc550c8824ca3597f70e51b882c0b",
-            "updatedAt": "2026-10-31T11:21:17Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-windows-x86_64-setup.exe",
+            "digest": "sha256:bb1df9a315c0e955e70f2c409c597d77263a43b96ddb75675e28825ea09c8046",
+            "updatedAt": "2026-12-02T19:25:13Z"
           },
           {
             "name": "ffmpeg-lame-sources-linux-x86_64.tar.gz",
-            "size": 13581104,
+            "size": 13575023,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/ffmpeg-lame-sources-linux-x86_64.tar.gz",
-            "digest": "sha256:19f1612e12b0687a0d66164f71c6970f196f5d33102e6c35f1e21f84fd5d79f5",
-            "updatedAt": "2026-10-31T11:21:18Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ffmpeg-lame-sources-linux-x86_64.tar.gz",
+            "digest": "sha256:969e5ab602e44d5dc48a0ed5f9a1a9670b05e84940d8f8234e41c7096e250b6a",
+            "updatedAt": "2026-12-02T19:25:14Z"
           },
           {
             "name": "ffmpeg-lame-sources-macos-arm64.tar.gz",
-            "size": 13574913,
+            "size": 13574925,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/ffmpeg-lame-sources-macos-arm64.tar.gz",
-            "digest": "sha256:423a86a3e95d59bded3d272d8ea4311c1ee9b1e8c42b1ddf5274f383a4f9b129",
-            "updatedAt": "2026-10-31T11:21:18Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ffmpeg-lame-sources-macos-arm64.tar.gz",
+            "digest": "sha256:b4a13c74ca9a566fcb8ad1023e2258c3df3fc552b20fa820a0d5fe68847e0684",
+            "updatedAt": "2026-12-02T19:25:15Z"
           },
           {
             "name": "ffmpeg-lame-sources-macos-x86_64.tar.gz",
-            "size": 13574935,
+            "size": 13574926,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/ffmpeg-lame-sources-macos-x86_64.tar.gz",
-            "digest": "sha256:49a823f205035ee74a7df19f64256c5a52192f2cf97a644515943fd7ea695660",
-            "updatedAt": "2026-10-31T11:21:18Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ffmpeg-lame-sources-macos-x86_64.tar.gz",
+            "digest": "sha256:4c3124d36846999ed469ba4a9190c225ae8db58ed9c83b688208270dbf5c59d4",
+            "updatedAt": "2026-12-02T19:25:15Z"
           },
           {
             "name": "ffmpeg-lame-sources-windows-x86_64.tar.gz",
-            "size": 13580927,
+            "size": 13580912,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/ffmpeg-lame-sources-windows-x86_64.tar.gz",
-            "digest": "sha256:c59a6fcfefdab81550b19538b532c01d524ff575525f689cdb206c926bc65f19",
-            "updatedAt": "2026-10-31T11:21:19Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ffmpeg-lame-sources-windows-x86_64.tar.gz",
+            "digest": "sha256:03d0acdfb8be0a80c5345b3f61656b81989c286fbc9253eb2acfdd5398b45f47",
+            "updatedAt": "2026-12-02T19:25:15Z"
           },
           {
             "name": "ios-artifacts.json",
             "size": 189,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/ios-artifacts.json",
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ios-artifacts.json",
             "digest": "sha256:eeae31a4059133eb88043fba9dea3eabb9de05390b12d5c697288cf4bbffda6d",
-            "updatedAt": "2026-10-31T11:21:19Z"
+            "updatedAt": "2026-12-02T19:25:15Z"
           },
           {
             "name": "ios-INSTALL.md",
             "size": 10796,
             "contentType": "text/markdown; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/ios-INSTALL.md",
-            "digest": "sha256:400e21ef32c52877395b734e9333ee09aa3e36bafecfe1cd98c41b8844681acb",
-            "updatedAt": "2026-10-31T11:21:18Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ios-INSTALL.md",
+            "digest": "sha256:5fa2af521f9f633de5384f0d9761c1092d73b23bfb7ac58d953c7035967fd97a",
+            "updatedAt": "2026-12-02T19:25:15Z"
           },
           {
             "name": "ios-SHA256SUMS.txt",
             "size": 527,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/ios-SHA256SUMS.txt",
-            "digest": "sha256:66b8b68c37d33b886e50b3673baf89e5483b089df66022da4abf3811c171ecb6",
-            "updatedAt": "2026-10-31T11:21:19Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ios-SHA256SUMS.txt",
+            "digest": "sha256:a7b1a056facf27ac620f1db68fb35b83ef0754ecf12a7c6eab0c2d7702828ff2",
+            "updatedAt": "2026-12-02T19:25:15Z"
           },
           {
             "name": "ios-source-and-relink-materials.tar.gz",
-            "size": 1795416,
+            "size": 1786033,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/ios-source-and-relink-materials.tar.gz",
-            "digest": "sha256:a8b2cf5e4caafb629ca33e616a39a78c24f5df2be886f07da5f2e8b3ac1e4507",
-            "updatedAt": "2026-10-31T11:21:19Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ios-source-and-relink-materials.tar.gz",
+            "digest": "sha256:e0d7967eac7a6d51b152d35dea14114f1a18ddf28edfb10bc54ee454ff9942e9",
+            "updatedAt": "2026-12-02T19:25:15Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 3458,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.0.1/SHA256SUMS.txt",
-            "digest": "sha256:ff58feff448bd7b89a353946d8732a9f06d5f08c727ac84731156862f6a8e242",
-            "updatedAt": "2026-10-31T11:21:09Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/SHA256SUMS.txt",
+            "digest": "sha256:f7e298eb447f5dc58b9a785df348e02d66becf8aa9742950731f0ae93e48c16e",
+            "updatedAt": "2026-12-02T19:25:05Z"
           }
         ]
       },
@@ -407,27 +407,27 @@
       "repo": "0then0/cancellens",
       "htmlUrl": "https://github.com/0then0/cancellens",
       "latestStable": {
-        "tag": "v0.1.0",
-        "name": "CancelLens v0.1.0",
-        "htmlUrl": "https://github.com/0then0/cancellens/releases/tag/v0.1.0",
-        "publishedAt": "2026-10-14T08:33:44Z",
+        "tag": "v0.2.0",
+        "name": "CancelLens v0.2.0",
+        "htmlUrl": "https://github.com/0then0/cancellens/releases/tag/v0.2.0",
+        "publishedAt": "2026-11-13T13:51:51Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "cancellens-0.1.0-py3-none-any.whl",
-            "size": 19151,
+            "name": "cancellens-0.2.0-py3-none-any.whl",
+            "size": 22842,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/cancellens/releases/download/v0.1.0/cancellens-0.1.0-py3-none-any.whl",
-            "digest": "sha256:e80118f7c3f232ebb3772731ed6a3eb0b91ee1d75fdc2fb31ad25e18182adabd",
-            "updatedAt": "2026-10-14T08:33:43Z"
+            "downloadUrl": "https://github.com/0then0/cancellens/releases/download/v0.2.0/cancellens-0.2.0-py3-none-any.whl",
+            "digest": "sha256:b155ef7551caeb1a217058da3d5359c3cf2cb421489f62322b97c537d83eedab",
+            "updatedAt": "2026-11-13T13:51:50Z"
           },
           {
-            "name": "cancellens-0.1.0.tar.gz",
-            "size": 104076,
+            "name": "cancellens-0.2.0.tar.gz",
+            "size": 232028,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cancellens/releases/download/v0.1.0/cancellens-0.1.0.tar.gz",
-            "digest": "sha256:51e972ddd6e4b188568603debca39f8618c96cacb5fbc7cab52d6e0c2521cbbf",
-            "updatedAt": "2026-10-14T08:33:43Z"
+            "downloadUrl": "https://github.com/0then0/cancellens/releases/download/v0.2.0/cancellens-0.2.0.tar.gz",
+            "digest": "sha256:bad6a8410b3c6e641b33458492e9301bf10f5428b8aef1d006859547b66143bc",
+            "updatedAt": "2026-11-13T13:51:50Z"
           }
         ]
       },
@@ -437,10 +437,10 @@
       "repo": "0then0/cineclue",
       "htmlUrl": "https://github.com/0then0/cineclue",
       "latestStable": {
-        "tag": "v0.1.0",
-        "name": "CineClue v0.1.0",
-        "htmlUrl": "https://github.com/0then0/cineclue/releases/tag/v0.1.0",
-        "publishedAt": "2026-10-23T14:42:30Z",
+        "tag": "v0.5.0",
+        "name": "CineClue v0.5.0",
+        "htmlUrl": "https://github.com/0then0/cineclue/releases/tag/v0.5.0",
+        "publishedAt": "2026-12-02T09:51:04Z",
         "prerelease": false,
         "assets": []
       },
@@ -450,27 +450,27 @@
       "repo": "0then0/collationdelta",
       "htmlUrl": "https://github.com/0then0/collationdelta",
       "latestStable": {
-        "tag": "v0.4.0",
-        "name": "v0.4.0",
-        "htmlUrl": "https://github.com/0then0/collationdelta/releases/tag/v0.4.0",
-        "publishedAt": "2026-11-07T19:19:13Z",
+        "tag": "v0.5.0",
+        "name": "v0.5.0",
+        "htmlUrl": "https://github.com/0then0/collationdelta/releases/tag/v0.5.0",
+        "publishedAt": "2026-11-19T21:29:21Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "collationdelta-0.4.0-py3-none-any.whl",
-            "size": 36357,
+            "name": "collationdelta-0.5.0-py3-none-any.whl",
+            "size": 36798,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/collationdelta/releases/download/v0.4.0/collationdelta-0.4.0-py3-none-any.whl",
-            "digest": "sha256:0f7bdfdba66739657b0eba570922b46c66c29f690ac77a7c104f11810ec32bf0",
-            "updatedAt": "2026-11-07T19:19:14Z"
+            "downloadUrl": "https://github.com/0then0/collationdelta/releases/download/v0.5.0/collationdelta-0.5.0-py3-none-any.whl",
+            "digest": "sha256:de5d24274bd852c9b10b8b0def90be8ce41d34bc90af4bcf625a3372db657da9",
+            "updatedAt": "2026-11-19T21:29:22Z"
           },
           {
-            "name": "collationdelta-0.4.0.tar.gz",
-            "size": 201184,
+            "name": "collationdelta-0.5.0.tar.gz",
+            "size": 213902,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/collationdelta/releases/download/v0.4.0/collationdelta-0.4.0.tar.gz",
-            "digest": "sha256:c5c6fe34683e2abdb8d56b19dc4d5b421e9f0498d6609dcdcbdc3773b39b1a8f",
-            "updatedAt": "2026-11-07T19:19:14Z"
+            "downloadUrl": "https://github.com/0then0/collationdelta/releases/download/v0.5.0/collationdelta-0.5.0.tar.gz",
+            "digest": "sha256:dd7cd4f7548fb4f3248058d118d16fd6066fb9ea3ec9fb2f580aee71f8858cea",
+            "updatedAt": "2026-11-19T21:29:23Z"
           }
         ]
       },
@@ -480,27 +480,27 @@
       "repo": "0then0/colophon",
       "htmlUrl": "https://github.com/0then0/colophon",
       "latestStable": {
-        "tag": "v0.4.0",
-        "name": "Colophon 0.4.0",
-        "htmlUrl": "https://github.com/0then0/colophon/releases/tag/v0.4.0",
-        "publishedAt": "2026-11-11T06:09:42Z",
+        "tag": "v0.10.0",
+        "name": "Colophon 0.10.0",
+        "htmlUrl": "https://github.com/0then0/colophon/releases/tag/v0.10.0",
+        "publishedAt": "2026-12-02T17:05:06Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "colophon-0.4.0.zip",
-            "size": 363162,
+            "name": "colophon-0.10.0.zip",
+            "size": 603369,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.4.0/colophon-0.4.0.zip",
-            "digest": "sha256:f6797ade9f38cae6eee23718a8c34307c2caaae7946e3fb564431f5ac9f3b1a2",
-            "updatedAt": "2026-11-11T06:09:41Z"
+            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.10.0/colophon-0.10.0.zip",
+            "digest": "sha256:2d34a739302776835001c23fc3d0ec1322c00e8d9d6943163c4e9b96885d4011",
+            "updatedAt": "2026-12-02T17:05:05Z"
           },
           {
-            "name": "colophon-0.4.0.zip.sha256",
-            "size": 85,
+            "name": "colophon-0.10.0.zip.sha256",
+            "size": 86,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.4.0/colophon-0.4.0.zip.sha256",
-            "digest": "sha256:b216043f1ad28f95c1f545efd7c0da8abebdd8d7bc464c68c0e219752afd59b0",
-            "updatedAt": "2026-11-11T06:09:41Z"
+            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.10.0/colophon-0.10.0.zip.sha256",
+            "digest": "sha256:0e270862a6919a9de5e7aac31b151e5da3800d461341987bbe4bcbc9bc3692d1",
+            "updatedAt": "2026-12-02T17:05:04Z"
           }
         ]
       },
@@ -510,10 +510,10 @@
       "repo": "0then0/crondelta",
       "htmlUrl": "https://github.com/0then0/crondelta",
       "latestStable": {
-        "tag": "v0.3.0",
-        "name": "CronDelta v0.3.0",
-        "htmlUrl": "https://github.com/0then0/crondelta/releases/tag/v0.3.0",
-        "publishedAt": "2026-11-07T20:50:53Z",
+        "tag": "v0.4.0",
+        "name": "CronDelta v0.4.0",
+        "htmlUrl": "https://github.com/0then0/crondelta/releases/tag/v0.4.0",
+        "publishedAt": "2026-11-20T09:55:38Z",
         "prerelease": false,
         "assets": []
       },
@@ -523,27 +523,27 @@
       "repo": "0then0/cursorproof",
       "htmlUrl": "https://github.com/0then0/cursorproof",
       "latestStable": {
-        "tag": "v0.3.0",
-        "name": "v0.3.0",
-        "htmlUrl": "https://github.com/0then0/cursorproof/releases/tag/v0.3.0",
-        "publishedAt": "2026-11-07T17:01:54Z",
+        "tag": "v0.4.0",
+        "name": "v0.4.0",
+        "htmlUrl": "https://github.com/0then0/cursorproof/releases/tag/v0.4.0",
+        "publishedAt": "2026-11-13T08:02:09Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "cursorproof-0.3.0-py3-none-any.whl",
-            "size": 38104,
+            "name": "cursorproof-0.4.0-py3-none-any.whl",
+            "size": 41280,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/cursorproof/releases/download/v0.3.0/cursorproof-0.3.0-py3-none-any.whl",
-            "digest": "sha256:1fe7ad508a3f4e769876b8493a400c01f5b2f022792963a908802cc70fd0d4e9",
-            "updatedAt": "2026-11-07T17:01:53Z"
+            "downloadUrl": "https://github.com/0then0/cursorproof/releases/download/v0.4.0/cursorproof-0.4.0-py3-none-any.whl",
+            "digest": "sha256:2d3068be511f9ead63f3f9b43c28d073ddac9de2f67ba5da777dfc4405cc84e8",
+            "updatedAt": "2026-11-13T08:02:09Z"
           },
           {
-            "name": "cursorproof-0.3.0.tar.gz",
-            "size": 135848,
+            "name": "cursorproof-0.4.0.tar.gz",
+            "size": 149532,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cursorproof/releases/download/v0.3.0/cursorproof-0.3.0.tar.gz",
-            "digest": "sha256:123b3209ef869464df45e1751ba6a0ae612e7c70497ef8bec041a640c99ed3b4",
-            "updatedAt": "2026-11-07T17:01:53Z"
+            "downloadUrl": "https://github.com/0then0/cursorproof/releases/download/v0.4.0/cursorproof-0.4.0.tar.gz",
+            "digest": "sha256:c879f5d2a452d344e3096db3ccbcd07788d16f8b68b188afe0732c1ccefcde1b",
+            "updatedAt": "2026-11-13T08:02:09Z"
           }
         ]
       },
@@ -596,35 +596,35 @@
       "repo": "0then0/form-forge",
       "htmlUrl": "https://github.com/0then0/form-forge",
       "latestStable": {
-        "tag": "v0.2.0",
-        "name": "Form Forge v0.2.0",
-        "htmlUrl": "https://github.com/0then0/form-forge/releases/tag/v0.2.0",
-        "publishedAt": "2026-10-18T16:47:15Z",
+        "tag": "v0.8.0",
+        "name": "Form Forge v0.8.0",
+        "htmlUrl": "https://github.com/0then0/form-forge/releases/tag/v0.8.0",
+        "publishedAt": "2026-12-01T17:56:07Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "form-forge-0.2.0.tar.gz",
-            "size": 380375,
+            "name": "form-forge-0.8.0.tar.gz",
+            "size": 457020,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.2.0/form-forge-0.2.0.tar.gz",
-            "digest": "sha256:3ab648dba04cdfb22c10cb59066731812d95238a58d65cf47fc28935c2dddba5",
-            "updatedAt": "2026-10-18T16:47:14Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/form-forge-0.8.0.tar.gz",
+            "digest": "sha256:01f4739e70779df1205f278db241dc97773b0cbaa07dcaae0029c4e00fe4caea",
+            "updatedAt": "2026-12-01T17:56:06Z"
           },
           {
             "name": "SHA256SUMS",
             "size": 168,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.2.0/SHA256SUMS",
-            "digest": "sha256:80ecd268179022cc2c95f2014664977440ed96b9a1af6dd9227a714f25a51018",
-            "updatedAt": "2026-10-18T16:47:14Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/SHA256SUMS",
+            "digest": "sha256:0d090c0750612a3bd3ac26c8f2bfeb11e2ec9e9b598e35d0919eddfc3570ff51",
+            "updatedAt": "2026-12-01T17:56:05Z"
           },
           {
             "name": "SOURCE.json",
-            "size": 34538,
+            "size": 39583,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.2.0/SOURCE.json",
-            "digest": "sha256:42d0ad8b30e84dfdc9258b2f35479f31fd703592b78e92d796490a9419d6a982",
-            "updatedAt": "2026-10-18T16:47:14Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/SOURCE.json",
+            "digest": "sha256:bee50e3c7614382f9042b089c831aad65d7240f274b8f1707b5ce301becb8933",
+            "updatedAt": "2026-12-01T17:56:05Z"
           }
         ]
       },
@@ -678,10 +678,10 @@
       "repo": "0then0/idbshift",
       "htmlUrl": "https://github.com/0then0/idbshift",
       "latestStable": {
-        "tag": "v0.3.0",
-        "name": "IDBShift v0.3.0",
-        "htmlUrl": "https://github.com/0then0/idbshift/releases/tag/v0.3.0",
-        "publishedAt": "2026-11-07T17:35:04Z",
+        "tag": "v0.4.0",
+        "name": "IDBShift v0.4.0",
+        "htmlUrl": "https://github.com/0then0/idbshift/releases/tag/v0.4.0",
+        "publishedAt": "2026-11-15T09:20:06Z",
         "prerelease": false,
         "assets": []
       },
@@ -690,7 +690,14 @@
     "0then0/inkdoze": {
       "repo": "0then0/inkdoze",
       "htmlUrl": "https://github.com/0then0/inkdoze",
-      "latestStable": null,
+      "latestStable": {
+        "tag": "v0.8.0",
+        "name": "InkDoze 0.8.0",
+        "htmlUrl": "https://github.com/0then0/inkdoze/releases/tag/v0.8.0",
+        "publishedAt": "2026-12-01T13:23:49Z",
+        "prerelease": false,
+        "assets": []
+      },
       "newerPrereleases": 0
     },
     "0then0/lanpair": {
@@ -807,27 +814,27 @@
       "repo": "0then0/lockcone",
       "htmlUrl": "https://github.com/0then0/lockcone",
       "latestStable": {
-        "tag": "v0.5.0",
-        "name": "LockCone v0.5.0",
-        "htmlUrl": "https://github.com/0then0/lockcone/releases/tag/v0.5.0",
-        "publishedAt": "2026-11-11T16:36:46Z",
+        "tag": "v0.6.0",
+        "name": "LockCone v0.6.0",
+        "htmlUrl": "https://github.com/0then0/lockcone/releases/tag/v0.6.0",
+        "publishedAt": "2026-11-21T16:01:37Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "lockcone-0.5.0.tgz",
-            "size": 159905,
+            "name": "lockcone-0.6.0.tgz",
+            "size": 166072,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/lockcone/releases/download/v0.5.0/lockcone-0.5.0.tgz",
-            "digest": "sha256:1293564aad538f6d53e6d9a58c668e7f729ab79e4c3fb3358dd47ad2850e66a4",
-            "updatedAt": "2026-11-11T16:36:46Z"
+            "downloadUrl": "https://github.com/0then0/lockcone/releases/download/v0.6.0/lockcone-0.6.0.tgz",
+            "digest": "sha256:6478bf369a7d556e7af177b344a8904d5be8ab16d7be7289b99e305ee5099014",
+            "updatedAt": "2026-11-21T16:01:36Z"
           },
           {
             "name": "SHA256SUMS",
             "size": 85,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/lockcone/releases/download/v0.5.0/SHA256SUMS",
-            "digest": "sha256:a0eecacfedee6c3873eca716e33f8eadc15b17ec7480bb2e373665b5b6d70308",
-            "updatedAt": "2026-11-11T16:36:46Z"
+            "downloadUrl": "https://github.com/0then0/lockcone/releases/download/v0.6.0/SHA256SUMS",
+            "digest": "sha256:6795e0ee5180945afe3020e96b2a3a178dd8dad7e1bc3712ee14c845db318293",
+            "updatedAt": "2026-11-21T16:01:36Z"
           }
         ]
       },
@@ -837,27 +844,27 @@
       "repo": "0then0/margincarry",
       "htmlUrl": "https://github.com/0then0/margincarry",
       "latestStable": {
-        "tag": "v0.3.0",
-        "name": "MarginCarry v0.3.0",
-        "htmlUrl": "https://github.com/0then0/margincarry/releases/tag/v0.3.0",
-        "publishedAt": "2026-11-06T21:47:18Z",
+        "tag": "v0.7.0",
+        "name": "MarginCarry v0.7.0",
+        "htmlUrl": "https://github.com/0then0/margincarry/releases/tag/v0.7.0",
+        "publishedAt": "2026-11-27T11:56:07Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "margincarry-0.3.0.xpi",
-            "size": 52475,
+            "name": "margincarry-0.7.0.xpi",
+            "size": 66349,
             "contentType": "application/x-xpinstall",
-            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.3.0/margincarry-0.3.0.xpi",
-            "digest": "sha256:5993b17de7d0377c5f55005017799ca77dd868e8d5b952c4f39e50ada18ff305",
-            "updatedAt": "2026-11-06T21:47:18Z"
+            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.7.0/margincarry-0.7.0.xpi",
+            "digest": "sha256:1c0ffb94274923013cfef8fc9d289e974c121b9b17b3b0ebfb0ec214fd78f6ce",
+            "updatedAt": "2026-11-27T11:56:07Z"
           },
           {
-            "name": "margincarry-0.3.0.xpi.sha256",
+            "name": "margincarry-0.7.0.xpi.sha256",
             "size": 88,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.3.0/margincarry-0.3.0.xpi.sha256",
-            "digest": "sha256:118383c40c06330066910be35564068a6a00a8c2178cea7bd5564ce3859f7afb",
-            "updatedAt": "2026-11-06T21:47:18Z"
+            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.7.0/margincarry-0.7.0.xpi.sha256",
+            "digest": "sha256:97d3a6522c00db25b3675578f00d5c300c187d12118f62ebb374e630f5363ffa",
+            "updatedAt": "2026-11-27T11:56:07Z"
           }
         ]
       },
@@ -867,27 +874,27 @@
       "repo": "0then0/overflowlens",
       "htmlUrl": "https://github.com/0then0/overflowlens",
       "latestStable": {
-        "tag": "v0.5.0",
-        "name": "OverflowLens v0.5.0",
-        "htmlUrl": "https://github.com/0then0/overflowlens/releases/tag/v0.5.0",
-        "publishedAt": "2026-11-08T09:24:45Z",
+        "tag": "v0.6.0",
+        "name": "OverflowLens v0.6.0",
+        "htmlUrl": "https://github.com/0then0/overflowlens/releases/tag/v0.6.0",
+        "publishedAt": "2026-11-17T21:15:30Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "overflowlens-0.5.0.zip",
-            "size": 116165,
+            "name": "overflowlens-0.6.0.zip",
+            "size": 121709,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/overflowlens/releases/download/v0.5.0/overflowlens-0.5.0.zip",
-            "digest": "sha256:59f392925304eaca50d861bed54a77183516b5a51064b1f856fd82485c0eaa6c",
-            "updatedAt": "2026-11-08T09:24:44Z"
+            "downloadUrl": "https://github.com/0then0/overflowlens/releases/download/v0.6.0/overflowlens-0.6.0.zip",
+            "digest": "sha256:9a78f5e708b8872d032244561d15f5c98d8e84ddd0214345c4f188f4b9ed234c",
+            "updatedAt": "2026-11-17T21:15:29Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 89,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/overflowlens/releases/download/v0.5.0/SHA256SUMS.txt",
-            "digest": "sha256:258a0b1909ddfea4ae24c7bba1ee80a0cd6a649a1991d8d2f99f9918f7d32853",
-            "updatedAt": "2026-11-08T09:24:44Z"
+            "downloadUrl": "https://github.com/0then0/overflowlens/releases/download/v0.6.0/SHA256SUMS.txt",
+            "digest": "sha256:c026f850d3dc1d0623590703f6e8c54814bed5975703405a0badce0c9b620f62",
+            "updatedAt": "2026-11-17T21:15:29Z"
           }
         ]
       },
@@ -897,27 +904,27 @@
       "repo": "0then0/parquetscope",
       "htmlUrl": "https://github.com/0then0/parquetscope",
       "latestStable": {
-        "tag": "v0.3.0",
-        "name": "v0.3.0",
-        "htmlUrl": "https://github.com/0then0/parquetscope/releases/tag/v0.3.0",
-        "publishedAt": "2026-11-07T10:15:30Z",
+        "tag": "v0.6.0",
+        "name": "ParquetScope v0.6.0",
+        "htmlUrl": "https://github.com/0then0/parquetscope/releases/tag/v0.6.0",
+        "publishedAt": "2026-12-03T08:11:51Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "parquetscope-0.3.0-py3-none-any.whl",
-            "size": 308855,
+            "name": "parquetscope-0.6.0-py3-none-any.whl",
+            "size": 323227,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/parquetscope/releases/download/v0.3.0/parquetscope-0.3.0-py3-none-any.whl",
-            "digest": "sha256:4a7e6d5ef4c2e2f1c1c4ffac955609fd0bbff4b562a1ebee4a1c47cdd0fabfcf",
-            "updatedAt": "2026-11-07T10:15:29Z"
+            "downloadUrl": "https://github.com/0then0/parquetscope/releases/download/v0.6.0/parquetscope-0.6.0-py3-none-any.whl",
+            "digest": "sha256:ce4a8990742c35f0555bcb03200f9cbffc4d1f0104a13c409308786ef2ca5ada",
+            "updatedAt": "2026-12-03T08:11:50Z"
           },
           {
-            "name": "parquetscope-0.3.0.tar.gz",
-            "size": 6352484,
+            "name": "parquetscope-0.6.0.tar.gz",
+            "size": 7542561,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/parquetscope/releases/download/v0.3.0/parquetscope-0.3.0.tar.gz",
-            "digest": "sha256:6e41ceb7ed403daf06612abe6b1721b270fd920fd8d72600b4b5d60631bf4d5d",
-            "updatedAt": "2026-11-07T10:15:30Z"
+            "downloadUrl": "https://github.com/0then0/parquetscope/releases/download/v0.6.0/parquetscope-0.6.0.tar.gz",
+            "digest": "sha256:0c918ce1855ee1d62ab6003050eb15d0529f63150f19d411e262d2a38ad2e43a",
+            "updatedAt": "2026-12-03T08:11:50Z"
           }
         ]
       },
@@ -927,83 +934,83 @@
       "repo": "0then0/printwitness",
       "htmlUrl": "https://github.com/0then0/printwitness",
       "latestStable": {
-        "tag": "v0.2.0",
-        "name": "PrintWitness v0.2.0",
-        "htmlUrl": "https://github.com/0then0/printwitness/releases/tag/v0.2.0",
-        "publishedAt": "2026-11-08T08:54:29Z",
+        "tag": "v0.5.0",
+        "name": "PrintWitness v0.5.0",
+        "htmlUrl": "https://github.com/0then0/printwitness/releases/tag/v0.5.0",
+        "publishedAt": "2026-12-02T21:45:48Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "PrintWitness-0.2.0-darwin-arm64.dmg",
-            "size": 187572216,
+            "name": "PrintWitness-0.5.0-darwin-arm64.dmg",
+            "size": 190943151,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/PrintWitness-0.2.0-darwin-arm64.dmg",
-            "digest": "sha256:ae7a2a0113d0752249b16d2eb63e8ec984ffd56b3799310cf0f165d834484414",
-            "updatedAt": "2026-11-08T08:54:10Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-arm64.dmg",
+            "digest": "sha256:2f804c18be97a70602424369f6b697417dd4ebc88b8376c44e5b45b27013f2be",
+            "updatedAt": "2026-12-02T21:45:21Z"
           },
           {
-            "name": "PrintWitness-0.2.0-darwin-arm64.zip",
-            "size": 166229161,
+            "name": "PrintWitness-0.5.0-darwin-arm64.zip",
+            "size": 168813384,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/PrintWitness-0.2.0-darwin-arm64.zip",
-            "digest": "sha256:24aafec0f6231442c76d0a633527120d2c2bc514e132eb0fe87c9bc85fabe777",
-            "updatedAt": "2026-11-08T08:54:08Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-arm64.zip",
+            "digest": "sha256:341f83863101c614a523311de17627cd4991cb3da9bcc29c591a80b03ae2a873",
+            "updatedAt": "2026-12-02T21:45:11Z"
           },
           {
-            "name": "PrintWitness-0.2.0-darwin-x64.dmg",
-            "size": 197468274,
+            "name": "PrintWitness-0.5.0-darwin-x64.dmg",
+            "size": 199962472,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/PrintWitness-0.2.0-darwin-x64.dmg",
-            "digest": "sha256:ad83e7889b8af01d1b9d61661f2c472e7c6aec5bd971e14b03ccfd3355c576b2",
-            "updatedAt": "2026-11-08T08:54:13Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-x64.dmg",
+            "digest": "sha256:64f3b864e7d718cfe899a9e6ecccc2ce8eb666d021bacdf605029ef49018860d",
+            "updatedAt": "2026-12-02T21:45:26Z"
           },
           {
-            "name": "PrintWitness-0.2.0-darwin-x64.zip",
-            "size": 173081918,
+            "name": "PrintWitness-0.5.0-darwin-x64.zip",
+            "size": 176333225,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/PrintWitness-0.2.0-darwin-x64.zip",
-            "digest": "sha256:759b902566a8fabfe757f301e4d14b3e30925849330623eaf43b14632b72d3a8",
-            "updatedAt": "2026-11-08T08:54:08Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-x64.zip",
+            "digest": "sha256:8038d3b90c22d16aade10532f3c0df0bf3f8efe52620ccac0e44ba43543a1cb7",
+            "updatedAt": "2026-12-02T21:45:14Z"
           },
           {
-            "name": "PrintWitness-0.2.0-linux-x64.deb",
-            "size": 143466526,
+            "name": "PrintWitness-0.5.0-linux-x64.deb",
+            "size": 148292336,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/PrintWitness-0.2.0-linux-x64.deb",
-            "digest": "sha256:78dee521828471ea19e69c0807dbc083ee30a79ad4581d6cc198bad2f31732c5",
-            "updatedAt": "2026-11-08T08:54:03Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-linux-x64.deb",
+            "digest": "sha256:3b28bbf99ec1e1622b2281d8e773e62e80f106faf52a8924342116d7390de8d7",
+            "updatedAt": "2026-12-02T21:45:06Z"
           },
           {
-            "name": "PrintWitness-0.2.0-linux-x64.tar.gz",
-            "size": 190534019,
+            "name": "PrintWitness-0.5.0-linux-x64.tar.gz",
+            "size": 197103524,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/PrintWitness-0.2.0-linux-x64.tar.gz",
-            "digest": "sha256:a9e1af77f86fadcfddf687a751acc6aed6596c54d42c8eed9eb6e426453ed469",
-            "updatedAt": "2026-11-08T08:54:20Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-linux-x64.tar.gz",
+            "digest": "sha256:13895c35b7499135dd0ea8c6a0624120242bc18c634ed15fae28b68976fbe85b",
+            "updatedAt": "2026-12-02T21:45:42Z"
           },
           {
-            "name": "PrintWitness-0.2.0-win32-x64-setup.exe",
-            "size": 132081301,
+            "name": "PrintWitness-0.5.0-win32-x64-setup.exe",
+            "size": 136860732,
             "contentType": "application/x-msdownload",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/PrintWitness-0.2.0-win32-x64-setup.exe",
-            "digest": "sha256:de7be38e6a0d54d4c27e7c05b55a7d602bc5373fe68293289e4d4b915d3bc19e",
-            "updatedAt": "2026-11-08T08:54:24Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-win32-x64-setup.exe",
+            "digest": "sha256:3da28fa009fd66b55b3eb8339a3f93942c04d956e49fcad75c101124e3841a42",
+            "updatedAt": "2026-12-02T21:45:41Z"
           },
           {
-            "name": "PrintWitness-0.2.0-win32-x64.zip",
-            "size": 191135004,
+            "name": "PrintWitness-0.5.0-win32-x64.zip",
+            "size": 197848169,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/PrintWitness-0.2.0-win32-x64.zip",
-            "digest": "sha256:b77ddb2691dd147e61fe283d01d7a3530f109d7d515af8822fd6f9a111c21f6b",
-            "updatedAt": "2026-11-08T08:54:27Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-win32-x64.zip",
+            "digest": "sha256:255270fd64f46eedbc7ff9329103f4c33e1f8a8e55e679361365ca445d566b35",
+            "updatedAt": "2026-12-02T21:45:46Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 809,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.2.0/SHA256SUMS.txt",
-            "digest": "sha256:ae9dc64fafa0df2860a200aaf0e1943500e07d4f9046e1c3ee1fa7fb98c331fd",
-            "updatedAt": "2026-11-08T08:54:12Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/SHA256SUMS.txt",
+            "digest": "sha256:54d7713c9300d874b2b69fe190dfe7c7fdc75e77908f056e2af2b9d413e854e1",
+            "updatedAt": "2026-12-02T21:45:22Z"
           }
         ]
       },
@@ -1091,67 +1098,67 @@
       "repo": "0then0/rangeprobe",
       "htmlUrl": "https://github.com/0then0/rangeprobe",
       "latestStable": {
-        "tag": "v0.2.0",
-        "name": "RangeProbe 0.2.0",
-        "htmlUrl": "https://github.com/0then0/rangeprobe/releases/tag/v0.2.0",
-        "publishedAt": "2026-11-07T11:36:36Z",
+        "tag": "v0.4.0",
+        "name": "RangeProbe 0.4.0",
+        "htmlUrl": "https://github.com/0then0/rangeprobe/releases/tag/v0.4.0",
+        "publishedAt": "2026-11-19T20:41:17Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "rangeprobe_0.2.0_darwin_amd64.tar.gz",
-            "size": 3799532,
+            "name": "rangeprobe_0.4.0_darwin_amd64.tar.gz",
+            "size": 3857596,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.2.0/rangeprobe_0.2.0_darwin_amd64.tar.gz",
-            "digest": "sha256:db6f42ce1e009aeb2629ecf8e0e601f44d1cbd316351f59bd9f8ffabd3fd6321",
-            "updatedAt": "2026-11-07T11:36:03Z"
+            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.4.0/rangeprobe_0.4.0_darwin_amd64.tar.gz",
+            "digest": "sha256:33a878bd0de10f5eb9414e9d34dd24d70c0a913da1e6547afab462dc31fa124f",
+            "updatedAt": "2026-11-19T20:40:48Z"
           },
           {
-            "name": "rangeprobe_0.2.0_darwin_arm64.tar.gz",
-            "size": 3493543,
+            "name": "rangeprobe_0.4.0_darwin_arm64.tar.gz",
+            "size": 3547869,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.2.0/rangeprobe_0.2.0_darwin_arm64.tar.gz",
-            "digest": "sha256:8c6c5dfb09219c6ce6d398bf190533b9ecdc3385f9b39be55b254d202e2b5292",
-            "updatedAt": "2026-11-07T11:36:03Z"
+            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.4.0/rangeprobe_0.4.0_darwin_arm64.tar.gz",
+            "digest": "sha256:b5e27a2313313cebf10b672f5c2995d4a29e5b3dd94ad63b2b2f8a988b5c6e96",
+            "updatedAt": "2026-11-19T20:40:49Z"
           },
           {
-            "name": "rangeprobe_0.2.0_linux_amd64.tar.gz",
-            "size": 3731037,
+            "name": "rangeprobe_0.4.0_linux_amd64.tar.gz",
+            "size": 3786825,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.2.0/rangeprobe_0.2.0_linux_amd64.tar.gz",
-            "digest": "sha256:2f9ccc63d42fd8740c45ebeda7cb87c1898310a590b3e52342409ac5f1ce97e9",
-            "updatedAt": "2026-11-07T11:36:03Z"
+            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.4.0/rangeprobe_0.4.0_linux_amd64.tar.gz",
+            "digest": "sha256:6f952340e61a81a7f26f1e5702c80edb20bc2ced136e388fb9a943e2e3fcf993",
+            "updatedAt": "2026-11-19T20:40:48Z"
           },
           {
-            "name": "rangeprobe_0.2.0_linux_arm64.tar.gz",
-            "size": 3358776,
+            "name": "rangeprobe_0.4.0_linux_arm64.tar.gz",
+            "size": 3410639,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.2.0/rangeprobe_0.2.0_linux_arm64.tar.gz",
-            "digest": "sha256:824ab1b83820c00a0921c79b6f6562ae43cc75cb4fb2df22908806071b611187",
-            "updatedAt": "2026-11-07T11:36:03Z"
+            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.4.0/rangeprobe_0.4.0_linux_arm64.tar.gz",
+            "digest": "sha256:0ac75e0a8fde656ef0621a032f02ebc4b2c6a962ac15f18b1faade95897d23d9",
+            "updatedAt": "2026-11-19T20:40:48Z"
           },
           {
-            "name": "rangeprobe_0.2.0_windows_amd64.zip",
-            "size": 3844718,
+            "name": "rangeprobe_0.4.0_windows_amd64.zip",
+            "size": 3902020,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.2.0/rangeprobe_0.2.0_windows_amd64.zip",
-            "digest": "sha256:97eeb3e5db0b068ed590b2574562ac9c16ac8a6f3670bc135ce4c39d8f42c54d",
-            "updatedAt": "2026-11-07T11:36:04Z"
+            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.4.0/rangeprobe_0.4.0_windows_amd64.zip",
+            "digest": "sha256:6d0996cdb4e7415115d0ae7550eb2edf7728dde710f6eb95901e509ba32f793b",
+            "updatedAt": "2026-11-19T20:40:49Z"
           },
           {
-            "name": "rangeprobe_0.2.0_windows_arm64.zip",
-            "size": 3422333,
+            "name": "rangeprobe_0.4.0_windows_arm64.zip",
+            "size": 3469329,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.2.0/rangeprobe_0.2.0_windows_arm64.zip",
-            "digest": "sha256:fb36c8bb10dbd43c627b34411463849fe7e0892ee5bfbaedad1c65a32cb9af0d",
-            "updatedAt": "2026-11-07T11:36:04Z"
+            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.4.0/rangeprobe_0.4.0_windows_arm64.zip",
+            "digest": "sha256:99440b00f81f65f1f1630cf54a4513f2abfd7fce94a961b5eb4f3185510fd57f",
+            "updatedAt": "2026-11-19T20:40:49Z"
           },
           {
             "name": "SHA256SUMS",
             "size": 612,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.2.0/SHA256SUMS",
-            "digest": "sha256:15c20f6f174124b8737b77b2c533a482a3a07056359ba216ac039f2427704fb7",
-            "updatedAt": "2026-11-07T11:36:03Z"
+            "downloadUrl": "https://github.com/0then0/rangeprobe/releases/download/v0.4.0/SHA256SUMS",
+            "digest": "sha256:31d0cc2c0cfe0be8e7bef1f77ba58631df3046336e557f21a074ff88a62c6e72",
+            "updatedAt": "2026-11-19T20:40:48Z"
           }
         ]
       },
@@ -1161,27 +1168,27 @@
       "repo": "0then0/samebyte",
       "htmlUrl": "https://github.com/0then0/samebyte",
       "latestStable": {
-        "tag": "v0.1.2",
-        "name": "v0.1.2",
-        "htmlUrl": "https://github.com/0then0/samebyte/releases/tag/v0.1.2",
-        "publishedAt": "2026-10-30T13:12:26Z",
+        "tag": "v0.3.0",
+        "name": "v0.3.0",
+        "htmlUrl": "https://github.com/0then0/samebyte/releases/tag/v0.3.0",
+        "publishedAt": "2026-11-21T13:46:56Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "samebyte-0.1.2.tgz",
-            "size": 32538,
+            "name": "samebyte-0.3.0.tgz",
+            "size": 45345,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/samebyte/releases/download/v0.1.2/samebyte-0.1.2.tgz",
-            "digest": "sha256:f11068188bbbbe05c435b96631d25cadc937a629609450ac18036f937de8a312",
-            "updatedAt": "2026-10-30T13:12:26Z"
+            "downloadUrl": "https://github.com/0then0/samebyte/releases/download/v0.3.0/samebyte-0.3.0.tgz",
+            "digest": "sha256:14820b8ce61b212992e37074ca21a499326f10c461502b3231606a012400dfc6",
+            "updatedAt": "2026-11-21T13:46:55Z"
           },
           {
             "name": "SHA256SUMS",
             "size": 85,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/samebyte/releases/download/v0.1.2/SHA256SUMS",
-            "digest": "sha256:5c1fae9c8b42bc85b8140055254fc1b9d967c412bb5776e7eb06f9023b949428",
-            "updatedAt": "2026-10-30T13:12:26Z"
+            "downloadUrl": "https://github.com/0then0/samebyte/releases/download/v0.3.0/SHA256SUMS",
+            "digest": "sha256:a0d6310d90f52d5c1f81f22e70e79531f825963a1896f7dc63e84ea45505af75",
+            "updatedAt": "2026-11-21T13:46:55Z"
           }
         ]
       },
@@ -1191,115 +1198,115 @@
       "repo": "0then0/spacemosaic",
       "htmlUrl": "https://github.com/0then0/spacemosaic",
       "latestStable": {
-        "tag": "v0.3.3",
-        "name": "SpaceMosaic v0.3.3",
-        "htmlUrl": "https://github.com/0then0/spacemosaic/releases/tag/v0.3.3",
-        "publishedAt": "2026-11-07T14:56:20Z",
+        "tag": "v0.3.6",
+        "name": "SpaceMosaic v0.3.6",
+        "htmlUrl": "https://github.com/0then0/spacemosaic/releases/tag/v0.3.6",
+        "publishedAt": "2026-12-02T11:07:55Z",
         "prerelease": false,
         "assets": [
           {
             "name": "android-release-metadata.json",
             "size": 262,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/android-release-metadata.json",
-            "digest": "sha256:acd151fff95c750e2e637cf2ded9865200d3220bf1a3c7d38724b79631aee745",
-            "updatedAt": "2026-11-07T14:56:10Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/android-release-metadata.json",
+            "digest": "sha256:a3cfe93a25cdf41c6a2129b4b785b967d2e66e37bcf7e7a12a5280fe8c86eafc",
+            "updatedAt": "2026-12-02T11:07:50Z"
           },
           {
             "name": "SHA256SUMS",
             "size": 1132,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/SHA256SUMS",
-            "digest": "sha256:148c1dbbc34e606fa87e90de9df4bc8d782fb41bdc9080de96267f8aa7fa6391",
-            "updatedAt": "2026-11-07T14:56:10Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/SHA256SUMS",
+            "digest": "sha256:5e0f3abfb37d3a1e25cce534f171e54e0b979c78ab028e6195968900969caf21",
+            "updatedAt": "2026-12-02T11:07:50Z"
           },
           {
             "name": "spacemosaic-darwin-arm64.dmg",
-            "size": 11548670,
+            "size": 11616885,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-darwin-arm64.dmg",
-            "digest": "sha256:83b25a4d4c4b942243ddf6996789409a186a15f033a322dd794932c924264e5d",
-            "updatedAt": "2026-11-07T14:56:13Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-darwin-arm64.dmg",
+            "digest": "sha256:20b5c7f8ee742403feed27ea471a5b9eb8892b7010bb76f373f4479e88810d21",
+            "updatedAt": "2026-12-02T11:05:40Z"
           },
           {
             "name": "spacemosaic-darwin-arm64.zip",
-            "size": 9825832,
+            "size": 9890285,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-darwin-arm64.zip",
-            "digest": "sha256:caec85cc51ff4aa2efd965f723bef3878efcc23b20c442f13f34bf75c2e0c1e9",
-            "updatedAt": "2026-11-07T14:56:13Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-darwin-arm64.zip",
+            "digest": "sha256:727cad229b2902d736dc26cd910aa27db9a7435ef2e90d71e85f37fe6bdced32",
+            "updatedAt": "2026-12-02T11:05:40Z"
           },
           {
             "name": "spacemosaic-device.zip",
-            "size": 11098031,
+            "size": 11129399,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-device.zip",
-            "digest": "sha256:38289304887314fa604ffc0789ddf285f1a4cd9ecb369d2bc973131692ab3eab",
-            "updatedAt": "2026-11-07T14:56:13Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-device.zip",
+            "digest": "sha256:08ca7a1e96477fc5f3c3fa8364b58101b718f72326b1eae58c65550011fe15cf",
+            "updatedAt": "2026-12-02T11:05:40Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.deb",
-            "size": 9705680,
+            "size": 9751534,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-linux-x86_64.deb",
-            "digest": "sha256:e00f1bd5da260295d6a7c868cb16c0a029c7b34b780627037101affa3413fca9",
-            "updatedAt": "2026-11-07T14:56:13Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.deb",
+            "digest": "sha256:5bf52a9e6cd9d2efb0e262f1eb670430b571c7de60f14988640ea0ae8b573032",
+            "updatedAt": "2026-12-02T11:05:40Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.tar.gz",
-            "size": 12047369,
+            "size": 12102411,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-linux-x86_64.tar.gz",
-            "digest": "sha256:7c3f4e5515a80566d6e0384bc7a04b6dcc8da9f7a9d8770203e93cbdba3cc74d",
-            "updatedAt": "2026-11-07T14:56:13Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.tar.gz",
+            "digest": "sha256:e64b537c5ac3f715827b3dc480e1b6a128de2dd0201c62f7c03dee7521ab33bd",
+            "updatedAt": "2026-12-02T11:05:40Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.zip",
-            "size": 12094532,
+            "size": 12153378,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-linux-x86_64.zip",
-            "digest": "sha256:9103664ce37770a747da6e42b5612c57768ccbfb23630938968d4e01ef6718ac",
-            "updatedAt": "2026-11-07T14:56:15Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.zip",
+            "digest": "sha256:ccc9a02a1d1b2b7b3b13ed9e53e691dcacaf34c9384d6383d1fc402615128b0b",
+            "updatedAt": "2026-12-02T11:05:42Z"
           },
           {
             "name": "spacemosaic-release.apk",
-            "size": 44459150,
+            "size": 44597302,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-release.apk",
-            "digest": "sha256:d23985f35492118cc837279dc85fdb5411060539d5c0431f222ede3477c3124b",
-            "updatedAt": "2026-11-07T14:56:19Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-release.apk",
+            "digest": "sha256:2386889b988269545ad2501e5f8698fdd8a8b6a1b852f6229ab17161340d4219",
+            "updatedAt": "2026-12-02T11:07:53Z"
           },
           {
             "name": "spacemosaic-simulator.zip",
-            "size": 11248212,
+            "size": 11281133,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-simulator.zip",
-            "digest": "sha256:0caed5b8925193898a2fd9633bad59a555ca14585264c0d9eb67ff01571441a2",
-            "updatedAt": "2026-11-07T14:56:16Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-simulator.zip",
+            "digest": "sha256:a766b6ac9fc3c4cb98dbf2c44278e8683ef7c15bfb1bd789d8c7f824dce33599",
+            "updatedAt": "2026-12-02T11:05:42Z"
           },
           {
             "name": "spacemosaic-source.zip",
-            "size": 6784924,
+            "size": 6813455,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-source.zip",
-            "digest": "sha256:460e0fcdf5c80f80550ed6bbf3509cec27d8add9f9a48fd271558ffc27b8b925",
-            "updatedAt": "2026-11-07T14:56:16Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-source.zip",
+            "digest": "sha256:a4a6d012586797784175627a5340c37577b5731bf6a19bbfddc4cb6f5ef894ed",
+            "updatedAt": "2026-12-02T10:58:48Z"
           },
           {
             "name": "spacemosaic-windows-amd64-setup.exe",
-            "size": 9504440,
+            "size": 9543361,
             "contentType": "application/x-msdownload",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-windows-amd64-setup.exe",
-            "digest": "sha256:06c8cc70a3a2065a1915feeb492c96f08b8ce13f885cc860b14d0734f41d892c",
-            "updatedAt": "2026-11-07T14:56:16Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-windows-amd64-setup.exe",
+            "digest": "sha256:4fb986a0db7b444373ff7498848e65294043eee310c7c714f2e2af1e97ce9446",
+            "updatedAt": "2026-12-02T11:05:42Z"
           },
           {
             "name": "spacemosaic-windows-amd64.zip",
-            "size": 9824151,
+            "size": 9881750,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.3/spacemosaic-windows-amd64.zip",
-            "digest": "sha256:65794b731be586b9318bff2232a6e1b91a8aaa33622007d3e185b71afa8ac5b4",
-            "updatedAt": "2026-11-07T14:56:17Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-windows-amd64.zip",
+            "digest": "sha256:aacd73a2254b78a1b14b0a6341433e8da1192d4450e0c0dc7d32c85aea2a4772",
+            "updatedAt": "2026-12-02T11:05:42Z"
           }
         ]
       },
@@ -1371,107 +1378,107 @@
       "repo": "0then0/txnstage",
       "htmlUrl": "https://github.com/0then0/txnstage",
       "latestStable": {
-        "tag": "v0.3.0",
-        "name": "TxnStage v0.3.0",
-        "htmlUrl": "https://github.com/0then0/txnstage/releases/tag/v0.3.0",
-        "publishedAt": "2026-11-11T15:40:08Z",
+        "tag": "v0.4.1",
+        "name": "TxnStage v0.4.1",
+        "htmlUrl": "https://github.com/0then0/txnstage/releases/tag/v0.4.1",
+        "publishedAt": "2026-11-23T18:56:26Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "txnstage-0.3.0-linux-x86_64.environment.json",
+            "name": "txnstage-0.4.1-linux-x86_64.environment.json",
             "size": 1712,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-linux-x86_64.environment.json",
-            "digest": "sha256:bf6df8f62f57c41f52ded456b0e6c9242d150e92e6e86a84e4d9e822f9b81fe0",
-            "updatedAt": "2026-11-11T15:39:40Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-linux-x86_64.environment.json",
+            "digest": "sha256:16f1aa5bb628bd0a6700665e1d2fc6b84ef2bee74e3579e0ddf75511f3862b86",
+            "updatedAt": "2026-11-23T18:56:20Z"
           },
           {
-            "name": "txnstage-0.3.0-linux-x86_64.tar.gz",
-            "size": 3462952,
+            "name": "txnstage-0.4.1-linux-x86_64.tar.gz",
+            "size": 3505174,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-linux-x86_64.tar.gz",
-            "digest": "sha256:4cee62cd5ff01d14e2eb51e0adaa234ecd509d27175f2e4d03cbcf5d1179d8d7",
-            "updatedAt": "2026-11-11T15:39:41Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-linux-x86_64.tar.gz",
+            "digest": "sha256:657d4fd89b736308305ac6e286de96176e7ea17a75fe00ea6c358a078e1b958a",
+            "updatedAt": "2026-11-23T18:56:21Z"
           },
           {
-            "name": "txnstage-0.3.0-linux-x86_64.tar.gz.sha256",
+            "name": "txnstage-0.4.1-linux-x86_64.tar.gz.sha256",
             "size": 101,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-linux-x86_64.tar.gz.sha256",
-            "digest": "sha256:bb682efaa6fc7f35d8541d2a738df1845fba655e9c9fc17dba73b07c2d2af1ec",
-            "updatedAt": "2026-11-11T15:39:40Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-linux-x86_64.tar.gz.sha256",
+            "digest": "sha256:1d9e4f9bbe18b8b636e04a1015a9b121249e6f0cef86879c8bad2e04757f2e80",
+            "updatedAt": "2026-11-23T18:56:20Z"
           },
           {
-            "name": "txnstage-0.3.0-macos-arm64.environment.json",
+            "name": "txnstage-0.4.1-macos-arm64.environment.json",
             "size": 1715,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-macos-arm64.environment.json",
-            "digest": "sha256:9324b621d37d9b43125aee5ba5225f2328aa8c1f6b82e5d48ebfbb0e2ed24834",
-            "updatedAt": "2026-11-11T15:39:40Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-macos-arm64.environment.json",
+            "digest": "sha256:6e3e18d8068e54495982064e02778be0652980fe94ee6a9e94cf58a05437ddd4",
+            "updatedAt": "2026-11-23T18:56:20Z"
           },
           {
-            "name": "txnstage-0.3.0-macos-arm64.tar.gz",
-            "size": 3221395,
+            "name": "txnstage-0.4.1-macos-arm64.tar.gz",
+            "size": 3263260,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-macos-arm64.tar.gz",
-            "digest": "sha256:3b1643502360316a9ca8a7d6306b4137639d81bfaae66b9bf1ba99eb00488c80",
-            "updatedAt": "2026-11-11T15:39:41Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-macos-arm64.tar.gz",
+            "digest": "sha256:e3669de5ec1f0183df2ad530751d099c42ef243a05bbc6c1729e8d3cc22f8c22",
+            "updatedAt": "2026-11-23T18:56:21Z"
           },
           {
-            "name": "txnstage-0.3.0-macos-arm64.tar.gz.sha256",
+            "name": "txnstage-0.4.1-macos-arm64.tar.gz.sha256",
             "size": 100,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-macos-arm64.tar.gz.sha256",
-            "digest": "sha256:c5a0e6e2c2848cd9672b52c9c957ed0bb77d8073c767d48368f51af821ade593",
-            "updatedAt": "2026-11-11T15:39:41Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-macos-arm64.tar.gz.sha256",
+            "digest": "sha256:5fdf1a041047db970ecdc300a7f9b2d6916898e1e7799ca133df4172415a5e76",
+            "updatedAt": "2026-11-23T18:56:21Z"
           },
           {
-            "name": "txnstage-0.3.0-macos-x86_64.environment.json",
+            "name": "txnstage-0.4.1-macos-x86_64.environment.json",
             "size": 1714,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-macos-x86_64.environment.json",
-            "digest": "sha256:4e23839828ff4f13f539c906e3ba7abd5083bef875a970bd04ce16e379df9a87",
-            "updatedAt": "2026-11-11T15:39:41Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-macos-x86_64.environment.json",
+            "digest": "sha256:77eba036f8a945cf2789624993191cc53a813a6af98d619297474ccd0f94edc3",
+            "updatedAt": "2026-11-23T18:56:21Z"
           },
           {
-            "name": "txnstage-0.3.0-macos-x86_64.tar.gz",
-            "size": 3334472,
+            "name": "txnstage-0.4.1-macos-x86_64.tar.gz",
+            "size": 3368096,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-macos-x86_64.tar.gz",
-            "digest": "sha256:41e05479212e764d2c5398db044bd2225808adbf67091091f59eb827a1a86c44",
-            "updatedAt": "2026-11-11T15:39:41Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-macos-x86_64.tar.gz",
+            "digest": "sha256:a153d4d560a1eb7b48cb16e77339ecffd72af33c7de3f8b8bcb9de4e243033e5",
+            "updatedAt": "2026-11-23T18:56:22Z"
           },
           {
-            "name": "txnstage-0.3.0-macos-x86_64.tar.gz.sha256",
+            "name": "txnstage-0.4.1-macos-x86_64.tar.gz.sha256",
             "size": 101,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-macos-x86_64.tar.gz.sha256",
-            "digest": "sha256:3f56a2f0fb363a1402b1dc9f00fea31ec521050498714e460f5e0d704d9afcf5",
-            "updatedAt": "2026-11-11T15:39:41Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-macos-x86_64.tar.gz.sha256",
+            "digest": "sha256:cdf2bbe5bbaa19f0424cc91ee3efe0de9cc6defb259158230dea7aa16b97a7f9",
+            "updatedAt": "2026-11-23T18:56:22Z"
           },
           {
-            "name": "txnstage-0.3.0-windows-x86_64.environment.json",
+            "name": "txnstage-0.4.1-windows-x86_64.environment.json",
             "size": 1769,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-windows-x86_64.environment.json",
-            "digest": "sha256:99c1f64a83703c6bdee2c338076763bf004b7f5fa86e55d82252c9bbc5f18f9c",
-            "updatedAt": "2026-11-11T15:39:42Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-windows-x86_64.environment.json",
+            "digest": "sha256:c113ee8bb75106001ee44c3fd75cb48be7d543bf9384a77162167aeb3e715995",
+            "updatedAt": "2026-11-23T18:56:22Z"
           },
           {
-            "name": "txnstage-0.3.0-windows-x86_64.zip",
-            "size": 3470250,
+            "name": "txnstage-0.4.1-windows-x86_64.zip",
+            "size": 3527484,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-windows-x86_64.zip",
-            "digest": "sha256:f5a521966d5ed1d50702b8200f617d5401efcb46c435c2501d01f7fd9b0a112a",
-            "updatedAt": "2026-11-11T15:39:42Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-windows-x86_64.zip",
+            "digest": "sha256:a9b99486e48ed14a7b25d08a01c22263ad04d7a2cd4a6920a6c5cb9450cc8813",
+            "updatedAt": "2026-11-23T18:56:23Z"
           },
           {
-            "name": "txnstage-0.3.0-windows-x86_64.zip.sha256",
+            "name": "txnstage-0.4.1-windows-x86_64.zip.sha256",
             "size": 101,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.3.0/txnstage-0.3.0-windows-x86_64.zip.sha256",
-            "digest": "sha256:961473242ea34a46ccbd53df1dc9336ddb1deda82bb6c3bc1127b7564f0c0c0a",
-            "updatedAt": "2026-11-11T15:39:42Z"
+            "downloadUrl": "https://github.com/0then0/txnstage/releases/download/v0.4.1/txnstage-0.4.1-windows-x86_64.zip.sha256",
+            "digest": "sha256:511aa34ca911ffebfe3ab1573600b729f0788b07841390c60b3342b0fc0fa74a",
+            "updatedAt": "2026-11-23T18:56:22Z"
           }
         ]
       },

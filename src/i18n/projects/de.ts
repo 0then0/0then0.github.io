@@ -104,7 +104,7 @@ export const de: ProjectTexts = {
       'Android- und iOS-Builds sind nur für Tests und Entwicklung veröffentlicht: Die Android-APKs sind ein Debug-Build und ein nicht signierter Build, die iOS-Archive brauchen eine eigene Signatur. Als reguläre Installation werden sie hier nicht angeboten.',
     detail: {
       summary:
-        'Suche ein englisches Wort oder eine Wendung, wähle die Bedeutung, höre die amerikanische oder britische Aufnahme und speichere sie als MP3. Gespeicherte Wörter bilden eine kleine Offline-Sammlung, die sich als fertiges Anki-Deck mit Audio exportieren lässt. Das Werkzeug ist unabhängig und kein offizielles Cambridge-Produkt; für Wörterbuchinhalte gelten die Bedingungen der Cambridge-Website.',
+        'Suche ein englisches Wort oder eine Wendung, wähle die Bedeutung, höre die amerikanische oder britische Aufnahme und speichere sie als MP3. Gespeicherte Wörter bilden eine kleine Offline-Sammlung, die sich als fertiges Anki-Deck mit Audio exportieren lässt. Das Werkzeug ist unabhängig und kein offizielles Cambridge-Produkt; für Wörterbuchinhalte gelten die Bedingungen der Cambridge-Website. Mit .cda-Sicherungen lässt sich die Sammlung zwischen Desktop- und Mobil-Apps übertragen.',
       audience: [
         'Englischlernende, die eigene Anki-Decks erstellen.',
         'Lehrkräfte, die Hörmaterial mit amerikanischen und britischen Varianten vorbereiten.',
@@ -207,7 +207,7 @@ export const de: ProjectTexts = {
       scenarios: [
         {
           title: 'Markierungen in Version 2 übertragen',
-          text: 'Hänge das neue PDF an denselben Zotero-Eintrag, öffne MarginCarry und nimm passende Vorschläge an. Kommentare, Farben und Tags werden mitkopiert.',
+          text: 'Wähle die alten und neuen PDF-Anhänge in deiner persönlichen Bibliothek, auch bei verschiedenen Einträgen. Öffne MarginCarry und prüfe die Vorschläge; Kommentare, Farben und Tags werden mitkopiert.',
         },
         {
           title: 'Änderungen erkennen',
@@ -235,14 +235,14 @@ export const de: ProjectTexts = {
         },
       ],
       limitations: [
-        'Nur native Markierungen und Unterstreichungen auf einer Seite. Freihand-, Bild-, Notiz- und mehrseitige Anmerkungen werden nicht übertragen.',
-        'Nur persönliche Bibliotheken und zwei PDF-Anhänge desselben Eintrags. Keine Gruppenbibliotheken oder EPUBs.',
+        'Überträgt Markierungen und Unterstreichungen auf einer oder zwei benachbarten Seiten. Kopfzeilen, Fußzeilen oder Seitenzahlen dazwischen können den Transfer verhindern. Freihand-, Bild-, Notizannotationen und längere Auswahlen werden nicht übertragen.',
+        'Zwei ausgewählte lokale PDFs in derselben beschreibbaren persönlichen Bibliothek. Sie dürfen zu verschiedenen Einträgen gehören; Gruppenbibliotheken, Transfers zwischen Bibliotheken und EPUB werden nicht unterstützt.',
         'Exakter Abgleich ohne unscharfe Suche oder OCR. Gescannte PDFs ohne Textebene werden entsprechend gemeldet.',
         'Verwendet interne Zotero-Reader-APIs; eine künftige Zotero-Version kann ein Update erfordern.',
       ],
       firstRun: [
         'Lade die .xpi-Datei herunter. Öffne in Zotero die Erweiterungsverwaltung unter Extras, wähle im Zahnradmenü die Installation aus einer Datei und öffne sie.',
-        'Füge die neue PDF-Fassung demselben Eintrag wie die alte hinzu.',
+        'Füge die neue PDF-Fassung deiner persönlichen Bibliothek hinzu und wähle beide PDF-Anhänge aus; sie dürfen zu verschiedenen Einträgen gehören.',
         'Öffne unter Extras den PDF-Anmerkungstransfer von MarginCarry, prüfe altes und neues PDF und suche Vorschläge.',
         'Vergleiche jeden Vorschlag, nimm ihn an oder überspringe ihn, wende die Auswahl an und bestätige.',
       ],
@@ -347,7 +347,7 @@ export const de: ProjectTexts = {
     ],
     detail: {
       summary:
-        'Definiere ein Formular als Schema, veröffentliche eine unveränderliche Version und sammle Antworten über eine gehostete Seite, ein iframe oder die öffentliche API. Jede Webhook-Zustellung wird signiert und mit Versuchen und Fehlern protokolliert, damit sich jede Antwort verfolgen lässt. Daten bleiben in deiner PostgreSQL-Datenbank.',
+        'Definiere ein Formular als Schema, veröffentliche eine unveränderliche Version und sammle Antworten über eine gehostete Seite, ein iframe oder die öffentliche API. Jede Webhook-Zustellung wird signiert und mit Versuchen und Fehlern protokolliert, damit sich jede Antwort verfolgen lässt. Daten bleiben in deiner PostgreSQL-Datenbank. Eine einzelne Antwort lässt sich anhand der beantworteten veröffentlichten Formularversion drucken oder als PDF speichern.',
       audience: [
         'Teams, die Formulare auf eigener Infrastruktur statt bei einem SaaS-Anbieter betreiben möchten.',
         'Entwickler, die Webhook-Zustellung mit Wiederholungen und Diagnose benötigen.',
@@ -466,7 +466,7 @@ export const de: ProjectTexts = {
     environment: 'Läuft auf beiden Geräten; Desktop-Builds nicht signiert, Android nur Test-Builds, iOS aus dem Quellcode',
   },
   cineclue: {
-    task: 'Tägliches Film-Ratespiel: einen Film über gemeinsame Personen, Orte und Studios erraten.',
+    task: 'Filme in täglichen, archivierten und zufälligen Rätseln erraten, mit gemeinsamen Statistiken auf der Website und in der Telegram Mini App.',
     environment: 'Webbrowser',
   },
   harmonia: {
@@ -474,7 +474,7 @@ export const de: ProjectTexts = {
     environment: 'Selbst gehostet: Python 3.10–3.15 mit PostgreSQL und Redis',
   },
   printwitness: {
-    task: 'Benötigte HTML-Texte, Tabellenzeilen und Links mit einem exportierten oder vorhandenen PDF abgleichen.',
+    task: 'PDF-Text, Tabellen, Links und Inhaltsverzeichnisziele prüfen; ausgewählte Bildbereiche über die CLI vergleichen.',
     environment: 'Eigenständige Desktop-App (mit Chromium); nicht signiert',
   },
   txnstage: {
@@ -488,7 +488,8 @@ export const de: ProjectTexts = {
   },
   parquetscope: {
     task: 'Prüfe, welche Dateien und Bytebereiche DuckDB aus Parquet über HTTP liest, und vergleiche Abfragen oder Dateistrukturen.',
-    environment: 'CLI für Python 3.10+ mit lokaler Browseroberfläche; einmalige Einrichtung von DuckDB httpfs erforderlich',
+    environment:
+      'CLI für Python 3.10–3.15 mit lokaler Browseroberfläche; DuckDB-httpfs-Einrichtung erforderlich; Python 3.15 benötigt C++-Build-Werkzeuge',
   },
   'gha-cache-audit': {
     task: 'Cache-Schlüssel und Wiederherstellungspräfixe in GitHub Actions finden, die inkompatible Dateien wiederverwenden können.',
@@ -496,7 +497,7 @@ export const de: ProjectTexts = {
   },
   samebyte: {
     task: 'Prüfen, ob ein GitHub-Actions-Workflow dieselben Bytes eines Container-Images testet, scannt und ausliefert.',
-    environment: 'CLI für Node.js 22+, Installation aus dem Release-Archiv',
+    environment: 'CLI für Node.js 22+ aus dem Release-Archiv oder GitHub Action',
   },
   lockcone: {
     task: 'pnpm-Lockfile-Änderungen zwischen Git-Commits prüfen und Abhängigkeiten, Kataloge, Patches, Overrides und Peer-Kontexte verfolgen.',
@@ -508,11 +509,11 @@ export const de: ProjectTexts = {
   },
   cancellens: {
     task: 'Abbruchfehler in asyncio in wiederholbare Tests verwandeln, die prüfen, ob Ressourcen freigegeben werden.',
-    environment: 'Bibliothek für CPython 3.10–3.14 für asyncio-Tests; kein pytest-Plugin erforderlich',
+    environment: 'Bibliothek für CPython 3.10–3.15 für asyncio-Tests; optionaler Modus für CancelScope-Abbrüche mit AnyIO 4',
   },
   crondelta: {
-    task: 'Cron-Ausführungen vor dem Wechsel einer Python- oder JavaScript-Engine, ihrer Version oder Zeitzonendatenbank vergleichen.',
-    environment: 'CLI für Python 3.10–3.15 mit uv; JavaScript-Vergleiche benötigen auch Node.js und cron-parser',
+    task: 'Cron-Ausführungen von Python-, JavaScript- und Go-Engines vor einem Wechsel von Engine, Version oder Zeitzonendatenbank vergleichen.',
+    environment: 'CLI für Python 3.10–3.15 mit uv; JavaScript benötigt Node.js und cron-parser, Go-Vergleiche einen vorab gebauten Worker',
   },
   stalefill: {
     task: 'Cache-Aside-Wettläufe reproduzieren, bei denen veraltete Daten nach einem Update in Redis oder Valkey wieder auftauchen.',
@@ -536,7 +537,7 @@ export const de: ProjectTexts = {
   },
   idbshift: {
     task: 'IndexedDB-Upgrades, Rollbacks und die Wiederherstellung nach abgebrochenen Migrationen testen, auch bei gleichzeitig geöffneten alten und neuen Anwendungstabs.',
-    environment: 'Node.js 24.22.1+ innerhalb von 24.x, npm 11.19.1 und Playwright Chromium; Ausführung aus dem Quellcode',
+    environment: 'Node.js 24.22.1 (24.x), npm 11.19.1 und Playwright Chromium, Firefox oder WebKit; Ausführung aus dem Quellcode',
   },
   watchconverge: {
     task: 'Prüfen, ob ein Dateiindex nach Speichern, Umbenennen und Löschen zur Festplatte passt, und Fehler auf wiederholbare Szenarien verkleinern.',
@@ -579,7 +580,7 @@ export const de: ProjectTexts = {
         },
       ],
       limitations: [
-        'Akzeptiert unkomprimiertes UTF-8-OTLP-JSON mit monotonen ganzzahligen Sum-Zählern und unterstützten HTTP-Dauerhistogrammen mit expliziten Bucket-Grenzen, bis 5 MiB pro Datei. Kein Backend für Live-Metriken und keine allgemeine SLO-Auswertung.',
+        'Akzeptiert unkomprimiertes UTF-8-OTLP-JSON mit monotonen ganzzahligen Sum-Zählern, unterstützten HTTP-Dauerhistogrammen mit expliziten Grenzen und exponentiellen Delta-Histogrammen für den Anteil langsamer Anfragen einer Route, bis 5 MiB pro Datei. Kein Backend für Live-Metriken und keine allgemeine SLO-Auswertung.',
         'Kumulative Fenster erfordern passende vollständige Snapshots mit stabiler Zuordnung, bekannten unveränderten Startzeiten, ohne Resets oder fallende Zähler.',
         'Annahmen zur Herkunft müssen bestätigt werden. Eine Datei beweist nicht, dass die Verarbeitung alle Zählwerte und Überlaufpunkte erhalten hat.',
       ],
@@ -594,7 +595,7 @@ export const de: ProjectTexts = {
     },
   },
   colophon: {
-    task: 'Eine Buchbibliothek, Leseliste, Lesehistorie und Statistiken in gewöhnlichen Obsidian-Notizen führen.',
+    task: 'Buchbibliothek, Lesefortschritt, Leseliste, Historie und Statistiken in gewöhnlichen Obsidian-Notizen führen.',
     environment: 'Obsidian 1.9.10+ und Dataview mit JavaScript-Abfragen; unter macOS getestet',
   },
   inkdoze: {
@@ -602,7 +603,7 @@ export const de: ProjectTexts = {
     environment: 'Moderner Browser; Bildverarbeitung bleibt auf dem Gerät; eigene Ruhebildschirme hängen von Gerät und Firmware ab',
   },
   rangeprobe: {
-    task: 'HTTP-Antworten auf Bytebereichsanfragen prüfen und Teil-Downloads mit einer lokalen Datei vergleichen, um Fehler beim Springen und Fortsetzen zu finden.',
+    task: 'HTTP-Teilübertragungen, bedingtes Fortsetzen und Multipart-Bytebereiche mit einer lokalen Referenzdatei prüfen.',
     environment: 'Eigenständige CLI für macOS, Linux und Windows (amd64/arm64); Browserseite über einen lokalen Server',
   },
   agentkcal: {
