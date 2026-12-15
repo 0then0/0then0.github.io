@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "GitHub REST API: GET /repos/{owner}/{repo}/releases",
-  "checkedAt": "2026-12-03T08:24:44.687Z",
+  "checkedAt": "2026-12-15T01:41:38.975Z",
   "repos": {
     "0then0/agentkcal": {
       "repo": "0then0/agentkcal",
@@ -13,75 +13,75 @@
       "repo": "0then0/batterybridge",
       "htmlUrl": "https://github.com/0then0/batterybridge",
       "latestStable": {
-        "tag": "v0.4.3",
-        "name": "BatteryBridge v0.4.3",
-        "htmlUrl": "https://github.com/0then0/batterybridge/releases/tag/v0.4.3",
-        "publishedAt": "2026-11-15T19:31:47Z",
+        "tag": "v0.4.4",
+        "name": "BatteryBridge v0.4.4",
+        "htmlUrl": "https://github.com/0then0/batterybridge/releases/tag/v0.4.4",
+        "publishedAt": "2026-12-04T22:41:32Z",
         "prerelease": false,
         "assets": [
           {
             "name": "BatteryBridge-linux-x86_64.deb",
-            "size": 7299066,
+            "size": 7300948,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-linux-x86_64.deb",
-            "digest": "sha256:bc0bb1676af993598e2f6aee60e16a137eda97d67eccd90c5ce89957b6a02a8c",
-            "updatedAt": "2026-11-15T19:31:45Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.4/BatteryBridge-linux-x86_64.deb",
+            "digest": "sha256:3648d29e609d0e3da56339dd7534ba6f6a92e8155bd7984fb6d5fa667765a8d8",
+            "updatedAt": "2026-12-04T22:41:31Z"
           },
           {
             "name": "BatteryBridge-linux-x86_64.rpm",
-            "size": 9641923,
+            "size": 9643235,
             "contentType": "application/x-rpm",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-linux-x86_64.rpm",
-            "digest": "sha256:94fe09e7103576ab767260541336a1f9e7f4751ff961f6109a956ad27aeb3101",
-            "updatedAt": "2026-11-15T19:31:45Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.4/BatteryBridge-linux-x86_64.rpm",
+            "digest": "sha256:4646e686ab0958c3f8f44d1ac34f8eebf2c0ee1919e92c2656589edc7d7fa538",
+            "updatedAt": "2026-12-04T22:41:31Z"
           },
           {
             "name": "batterybridge-linux-x86_64.tar.gz",
-            "size": 26687995,
+            "size": 26690590,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-linux-x86_64.tar.gz",
-            "digest": "sha256:65f4470be8b09e012f6aab6a7c668f0d7b8aea359be92197f482bdf63b57719d",
-            "updatedAt": "2026-11-15T19:31:46Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.4/batterybridge-linux-x86_64.tar.gz",
+            "digest": "sha256:140c8ffc42e557c6a1ed171d471b406dbc6d0667580d5288366459272e121b54",
+            "updatedAt": "2026-12-04T22:41:32Z"
           },
           {
             "name": "BatteryBridge-macos-universal.pkg",
-            "size": 13280936,
+            "size": 13286186,
             "contentType": "application/x-xar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-macos-universal.pkg",
-            "digest": "sha256:1247494ae3a74021bd1c0f937bcfa3fddcc19a1feaa47db056e957777a220314",
-            "updatedAt": "2026-11-15T19:31:46Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.4/BatteryBridge-macos-universal.pkg",
+            "digest": "sha256:20e19f7ed8f13327f22f2b43b91ffa7bc49efb8f9b9d86ea3348a518ccf5a6a6",
+            "updatedAt": "2026-12-04T22:41:31Z"
           },
           {
             "name": "batterybridge-macos-universal.tar.gz",
-            "size": 22542435,
+            "size": 22547787,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-macos-universal.tar.gz",
-            "digest": "sha256:cd385180946c8df9456c1193ad79ac345afd2dd278dec9b5ea9ba7165ac24597",
-            "updatedAt": "2026-11-15T19:31:47Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.4/batterybridge-macos-universal.tar.gz",
+            "digest": "sha256:2fc30d0ba4b992abf0a6dc0d5f0a645c3df85ba63a7b9b4ed7e05c407158d602",
+            "updatedAt": "2026-12-04T22:41:32Z"
           },
           {
             "name": "BatteryBridge-windows-x86_64-setup.exe",
-            "size": 6460083,
+            "size": 6460908,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-windows-x86_64-setup.exe",
-            "digest": "sha256:049106189985c532ee1001e1602017cdd46d9aec56270636a719d333218241e9",
-            "updatedAt": "2026-11-15T19:31:45Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.4/BatteryBridge-windows-x86_64-setup.exe",
+            "digest": "sha256:7914fe854a892aaebd887638b42eedbc998b2e36705ed5fa16e0420adf36da15",
+            "updatedAt": "2026-12-04T22:41:31Z"
           },
           {
             "name": "batterybridge-windows-x86_64.zip",
-            "size": 16146508,
+            "size": 16148593,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-windows-x86_64.zip",
-            "digest": "sha256:86a8c02d016425c823bc0dd51983fa70b76377aa415f99e7cb90b87481dd92db",
-            "updatedAt": "2026-11-15T19:31:47Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.4/batterybridge-windows-x86_64.zip",
+            "digest": "sha256:8cee7da98cbd520119495675055700dff6b6df69858e7857e2e2c1990768a1ca",
+            "updatedAt": "2026-12-04T22:41:32Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 701,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/SHA256SUMS.txt",
-            "digest": "sha256:3a5a60a1c9a7c5ff411c10a5bc552697467233b8a1dd72f789f028dce338ace9",
-            "updatedAt": "2026-11-15T19:31:45Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.4/SHA256SUMS.txt",
+            "digest": "sha256:2d16e5d5b71f7e3456e6cc39dda02a3a071cc913dc60272f172a708621eb5e37",
+            "updatedAt": "2026-12-04T22:41:30Z"
           }
         ]
       },
@@ -437,10 +437,10 @@
       "repo": "0then0/cineclue",
       "htmlUrl": "https://github.com/0then0/cineclue",
       "latestStable": {
-        "tag": "v0.5.0",
-        "name": "CineClue v0.5.0",
-        "htmlUrl": "https://github.com/0then0/cineclue/releases/tag/v0.5.0",
-        "publishedAt": "2026-12-02T09:51:04Z",
+        "tag": "v0.6.0",
+        "name": "CineClue v0.6.0",
+        "htmlUrl": "https://github.com/0then0/cineclue/releases/tag/v0.6.0",
+        "publishedAt": "2026-12-05T12:02:01Z",
         "prerelease": false,
         "assets": []
       },
@@ -480,27 +480,27 @@
       "repo": "0then0/colophon",
       "htmlUrl": "https://github.com/0then0/colophon",
       "latestStable": {
-        "tag": "v0.10.0",
-        "name": "Colophon 0.10.0",
-        "htmlUrl": "https://github.com/0then0/colophon/releases/tag/v0.10.0",
-        "publishedAt": "2026-12-02T17:05:06Z",
+        "tag": "v0.12.0",
+        "name": "Colophon 0.12.0",
+        "htmlUrl": "https://github.com/0then0/colophon/releases/tag/v0.12.0",
+        "publishedAt": "2026-12-12T09:18:35Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "colophon-0.10.0.zip",
-            "size": 603369,
+            "name": "colophon-0.12.0.zip",
+            "size": 643207,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.10.0/colophon-0.10.0.zip",
-            "digest": "sha256:2d34a739302776835001c23fc3d0ec1322c00e8d9d6943163c4e9b96885d4011",
-            "updatedAt": "2026-12-02T17:05:05Z"
+            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.12.0/colophon-0.12.0.zip",
+            "digest": "sha256:5ae521e27763a45138bfd5bd55b73a34bd1cb89bd47e8892287b6a8f14d86009",
+            "updatedAt": "2026-12-12T09:18:34Z"
           },
           {
-            "name": "colophon-0.10.0.zip.sha256",
+            "name": "colophon-0.12.0.zip.sha256",
             "size": 86,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.10.0/colophon-0.10.0.zip.sha256",
-            "digest": "sha256:0e270862a6919a9de5e7aac31b151e5da3800d461341987bbe4bcbc9bc3692d1",
-            "updatedAt": "2026-12-02T17:05:04Z"
+            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.12.0/colophon-0.12.0.zip.sha256",
+            "digest": "sha256:2d81e8983e50dda06c4a86063743d957cfc67414b7c9b374a40f2b0cb1dcef45",
+            "updatedAt": "2026-12-12T09:18:33Z"
           }
         ]
       },
@@ -596,35 +596,35 @@
       "repo": "0then0/form-forge",
       "htmlUrl": "https://github.com/0then0/form-forge",
       "latestStable": {
-        "tag": "v0.8.0",
-        "name": "Form Forge v0.8.0",
-        "htmlUrl": "https://github.com/0then0/form-forge/releases/tag/v0.8.0",
-        "publishedAt": "2026-12-01T17:56:07Z",
+        "tag": "v0.10.0",
+        "name": "Form Forge v0.10.0",
+        "htmlUrl": "https://github.com/0then0/form-forge/releases/tag/v0.10.0",
+        "publishedAt": "2026-12-05T10:49:52Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "form-forge-0.8.0.tar.gz",
-            "size": 457020,
+            "name": "form-forge-0.10.0.tar.gz",
+            "size": 558096,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/form-forge-0.8.0.tar.gz",
-            "digest": "sha256:01f4739e70779df1205f278db241dc97773b0cbaa07dcaae0029c4e00fe4caea",
-            "updatedAt": "2026-12-01T17:56:06Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.10.0/form-forge-0.10.0.tar.gz",
+            "digest": "sha256:0ea53db5e44772e82b2a34c2877b9f6378703d9218cbd9fe560e7fdbc8b44b19",
+            "updatedAt": "2026-12-05T10:49:51Z"
           },
           {
             "name": "SHA256SUMS",
-            "size": 168,
+            "size": 169,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/SHA256SUMS",
-            "digest": "sha256:0d090c0750612a3bd3ac26c8f2bfeb11e2ec9e9b598e35d0919eddfc3570ff51",
-            "updatedAt": "2026-12-01T17:56:05Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.10.0/SHA256SUMS",
+            "digest": "sha256:7084cfc22201e0fc68ab707d8ee856d0136431578d53b7c637e84b250001b13e",
+            "updatedAt": "2026-12-05T10:49:51Z"
           },
           {
             "name": "SOURCE.json",
-            "size": 39583,
+            "size": 41397,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/SOURCE.json",
-            "digest": "sha256:bee50e3c7614382f9042b089c831aad65d7240f274b8f1707b5ce301becb8933",
-            "updatedAt": "2026-12-01T17:56:05Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.10.0/SOURCE.json",
+            "digest": "sha256:369df5e3f9476a3d0516ffbbcb574a816921716ee0692a51eaf58220d525139e",
+            "updatedAt": "2026-12-05T10:49:51Z"
           }
         ]
       },
@@ -691,10 +691,10 @@
       "repo": "0then0/inkdoze",
       "htmlUrl": "https://github.com/0then0/inkdoze",
       "latestStable": {
-        "tag": "v0.8.0",
-        "name": "InkDoze 0.8.0",
-        "htmlUrl": "https://github.com/0then0/inkdoze/releases/tag/v0.8.0",
-        "publishedAt": "2026-12-01T13:23:49Z",
+        "tag": "v0.9.0",
+        "name": "InkDoze 0.9.0",
+        "htmlUrl": "https://github.com/0then0/inkdoze/releases/tag/v0.9.0",
+        "publishedAt": "2026-12-11T21:45:10Z",
         "prerelease": false,
         "assets": []
       },
@@ -844,27 +844,27 @@
       "repo": "0then0/margincarry",
       "htmlUrl": "https://github.com/0then0/margincarry",
       "latestStable": {
-        "tag": "v0.7.0",
-        "name": "MarginCarry v0.7.0",
-        "htmlUrl": "https://github.com/0then0/margincarry/releases/tag/v0.7.0",
-        "publishedAt": "2026-11-27T11:56:07Z",
+        "tag": "v0.8.0",
+        "name": "MarginCarry v0.8.0",
+        "htmlUrl": "https://github.com/0then0/margincarry/releases/tag/v0.8.0",
+        "publishedAt": "2026-12-03T16:00:46Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "margincarry-0.7.0.xpi",
-            "size": 66349,
+            "name": "margincarry-0.8.0.xpi",
+            "size": 67719,
             "contentType": "application/x-xpinstall",
-            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.7.0/margincarry-0.7.0.xpi",
-            "digest": "sha256:1c0ffb94274923013cfef8fc9d289e974c121b9b17b3b0ebfb0ec214fd78f6ce",
-            "updatedAt": "2026-11-27T11:56:07Z"
+            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.8.0/margincarry-0.8.0.xpi",
+            "digest": "sha256:cdd6470e66420c22323c476d8e87a9d2c0ff6d88f6de9783fa8a9e207001fbfe",
+            "updatedAt": "2026-12-03T16:00:45Z"
           },
           {
-            "name": "margincarry-0.7.0.xpi.sha256",
+            "name": "margincarry-0.8.0.xpi.sha256",
             "size": 88,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.7.0/margincarry-0.7.0.xpi.sha256",
-            "digest": "sha256:97d3a6522c00db25b3675578f00d5c300c187d12118f62ebb374e630f5363ffa",
-            "updatedAt": "2026-11-27T11:56:07Z"
+            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.8.0/margincarry-0.8.0.xpi.sha256",
+            "digest": "sha256:2d6cb54a9103f08c72eb810617368c838bd2c520eb45a51489496906fa6ccb08",
+            "updatedAt": "2026-12-03T16:00:46Z"
           }
         ]
       },
@@ -934,83 +934,83 @@
       "repo": "0then0/printwitness",
       "htmlUrl": "https://github.com/0then0/printwitness",
       "latestStable": {
-        "tag": "v0.5.0",
-        "name": "PrintWitness v0.5.0",
-        "htmlUrl": "https://github.com/0then0/printwitness/releases/tag/v0.5.0",
-        "publishedAt": "2026-12-02T21:45:48Z",
+        "tag": "v0.6.0",
+        "name": "PrintWitness v0.6.0",
+        "htmlUrl": "https://github.com/0then0/printwitness/releases/tag/v0.6.0",
+        "publishedAt": "2026-12-11T22:31:28Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "PrintWitness-0.5.0-darwin-arm64.dmg",
-            "size": 190943151,
+            "name": "PrintWitness-0.6.0-darwin-arm64.dmg",
+            "size": 190944133,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-arm64.dmg",
-            "digest": "sha256:2f804c18be97a70602424369f6b697417dd4ebc88b8376c44e5b45b27013f2be",
-            "updatedAt": "2026-12-02T21:45:21Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/PrintWitness-0.6.0-darwin-arm64.dmg",
+            "digest": "sha256:bf0a7ffca764f92a191dfa9f0a1976141edf8c1244c2adc6ef97575ca99c3ba7",
+            "updatedAt": "2026-12-11T22:30:21Z"
           },
           {
-            "name": "PrintWitness-0.5.0-darwin-arm64.zip",
-            "size": 168813384,
+            "name": "PrintWitness-0.6.0-darwin-arm64.zip",
+            "size": 168814207,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-arm64.zip",
-            "digest": "sha256:341f83863101c614a523311de17627cd4991cb3da9bcc29c591a80b03ae2a873",
-            "updatedAt": "2026-12-02T21:45:11Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/PrintWitness-0.6.0-darwin-arm64.zip",
+            "digest": "sha256:84411cc8a250ccd081ef13820091744e1b5b08478a490e5df25f4c58cd7d944e",
+            "updatedAt": "2026-12-11T22:30:19Z"
           },
           {
-            "name": "PrintWitness-0.5.0-darwin-x64.dmg",
-            "size": 199962472,
+            "name": "PrintWitness-0.6.0-darwin-x64.dmg",
+            "size": 199590418,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-x64.dmg",
-            "digest": "sha256:64f3b864e7d718cfe899a9e6ecccc2ce8eb666d021bacdf605029ef49018860d",
-            "updatedAt": "2026-12-02T21:45:26Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/PrintWitness-0.6.0-darwin-x64.dmg",
+            "digest": "sha256:0625c26d76be3f1a00e88f86a2b999d973a4ff61f87821190e6c73d635eb22f7",
+            "updatedAt": "2026-12-11T22:30:22Z"
           },
           {
-            "name": "PrintWitness-0.5.0-darwin-x64.zip",
-            "size": 176333225,
+            "name": "PrintWitness-0.6.0-darwin-x64.zip",
+            "size": 176334048,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-x64.zip",
-            "digest": "sha256:8038d3b90c22d16aade10532f3c0df0bf3f8efe52620ccac0e44ba43543a1cb7",
-            "updatedAt": "2026-12-02T21:45:14Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/PrintWitness-0.6.0-darwin-x64.zip",
+            "digest": "sha256:0c349148682d11788c5c394010499a0cb8cb868bb91b07d78ea95fa35d5f2e8d",
+            "updatedAt": "2026-12-11T22:30:20Z"
           },
           {
-            "name": "PrintWitness-0.5.0-linux-x64.deb",
-            "size": 148292336,
+            "name": "PrintWitness-0.6.0-linux-x64.deb",
+            "size": 148292226,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-linux-x64.deb",
-            "digest": "sha256:3b28bbf99ec1e1622b2281d8e773e62e80f106faf52a8924342116d7390de8d7",
-            "updatedAt": "2026-12-02T21:45:06Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/PrintWitness-0.6.0-linux-x64.deb",
+            "digest": "sha256:6253cdcc41e033a2c7121bc9ef5fb02048297a133a6073157abd589fb53b2d98",
+            "updatedAt": "2026-12-11T22:30:16Z"
           },
           {
-            "name": "PrintWitness-0.5.0-linux-x64.tar.gz",
-            "size": 197103524,
+            "name": "PrintWitness-0.6.0-linux-x64.tar.gz",
+            "size": 197100838,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-linux-x64.tar.gz",
-            "digest": "sha256:13895c35b7499135dd0ea8c6a0624120242bc18c634ed15fae28b68976fbe85b",
-            "updatedAt": "2026-12-02T21:45:42Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/PrintWitness-0.6.0-linux-x64.tar.gz",
+            "digest": "sha256:05ade495136bade12f19e0264611eb594562d6ff6717db4c6d1c71a79689ee28",
+            "updatedAt": "2026-12-11T22:30:34Z"
           },
           {
-            "name": "PrintWitness-0.5.0-win32-x64-setup.exe",
-            "size": 136860732,
+            "name": "PrintWitness-0.6.0-win32-x64-setup.exe",
+            "size": 136866387,
             "contentType": "application/x-msdownload",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-win32-x64-setup.exe",
-            "digest": "sha256:3da28fa009fd66b55b3eb8339a3f93942c04d956e49fcad75c101124e3841a42",
-            "updatedAt": "2026-12-02T21:45:41Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/PrintWitness-0.6.0-win32-x64-setup.exe",
+            "digest": "sha256:751da28d63ed5da659732bf631921590199838102a1787bcf54b2487acab5b8d",
+            "updatedAt": "2026-12-11T22:30:36Z"
           },
           {
-            "name": "PrintWitness-0.5.0-win32-x64.zip",
-            "size": 197848169,
+            "name": "PrintWitness-0.6.0-win32-x64.zip",
+            "size": 197848990,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-win32-x64.zip",
-            "digest": "sha256:255270fd64f46eedbc7ff9329103f4c33e1f8a8e55e679361365ca445d566b35",
-            "updatedAt": "2026-12-02T21:45:46Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/PrintWitness-0.6.0-win32-x64.zip",
+            "digest": "sha256:4b941046ccfa66cceaac2c661a3df191f935838dfdda862c2cbf253e60c720e5",
+            "updatedAt": "2026-12-11T22:30:43Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 809,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/SHA256SUMS.txt",
-            "digest": "sha256:54d7713c9300d874b2b69fe190dfe7c7fdc75e77908f056e2af2b9d413e854e1",
-            "updatedAt": "2026-12-02T21:45:22Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.6.0/SHA256SUMS.txt",
+            "digest": "sha256:f328ee86e2eefc0f6954bb6f54ae6630b4be7e19065db86dd992f483274d5ee4",
+            "updatedAt": "2026-12-11T22:30:22Z"
           }
         ]
       },
@@ -1198,115 +1198,115 @@
       "repo": "0then0/spacemosaic",
       "htmlUrl": "https://github.com/0then0/spacemosaic",
       "latestStable": {
-        "tag": "v0.3.6",
-        "name": "SpaceMosaic v0.3.6",
-        "htmlUrl": "https://github.com/0then0/spacemosaic/releases/tag/v0.3.6",
-        "publishedAt": "2026-12-02T11:07:55Z",
+        "tag": "v0.3.8",
+        "name": "SpaceMosaic v0.3.8",
+        "htmlUrl": "https://github.com/0then0/spacemosaic/releases/tag/v0.3.8",
+        "publishedAt": "2026-12-07T09:07:06Z",
         "prerelease": false,
         "assets": [
           {
             "name": "android-release-metadata.json",
             "size": 262,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/android-release-metadata.json",
-            "digest": "sha256:a3cfe93a25cdf41c6a2129b4b785b967d2e66e37bcf7e7a12a5280fe8c86eafc",
-            "updatedAt": "2026-12-02T11:07:50Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/android-release-metadata.json",
+            "digest": "sha256:9b2cb19ef3eb4aa881290e67ec6b427787b2800535945f2f303d59f82f4a3edb",
+            "updatedAt": "2026-12-07T09:06:42Z"
           },
           {
             "name": "SHA256SUMS",
             "size": 1132,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/SHA256SUMS",
-            "digest": "sha256:5e0f3abfb37d3a1e25cce534f171e54e0b979c78ab028e6195968900969caf21",
-            "updatedAt": "2026-12-02T11:07:50Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/SHA256SUMS",
+            "digest": "sha256:240073249eb77ffa7ef61e3a73ad439028c5af7605a69da2dc6ae7c4f49816f1",
+            "updatedAt": "2026-12-07T09:06:42Z"
           },
           {
             "name": "spacemosaic-darwin-arm64.dmg",
-            "size": 11616885,
+            "size": 11615177,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-darwin-arm64.dmg",
-            "digest": "sha256:20b5c7f8ee742403feed27ea471a5b9eb8892b7010bb76f373f4479e88810d21",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-darwin-arm64.dmg",
+            "digest": "sha256:18ee8d120293fc130e7a9b8d6c1232de6e637bad48aaba85125ffbf5a490c2b7",
+            "updatedAt": "2026-12-07T09:06:43Z"
           },
           {
             "name": "spacemosaic-darwin-arm64.zip",
-            "size": 9890285,
+            "size": 9890646,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-darwin-arm64.zip",
-            "digest": "sha256:727cad229b2902d736dc26cd910aa27db9a7435ef2e90d71e85f37fe6bdced32",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-darwin-arm64.zip",
+            "digest": "sha256:dd62a9ad5d54a78c770b08dbce5bc2544799decd008f0286631969d73dddd2fb",
+            "updatedAt": "2026-12-07T09:06:43Z"
           },
           {
             "name": "spacemosaic-device.zip",
-            "size": 11129399,
+            "size": 11131197,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-device.zip",
-            "digest": "sha256:08ca7a1e96477fc5f3c3fa8364b58101b718f72326b1eae58c65550011fe15cf",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-device.zip",
+            "digest": "sha256:b29505ba28b704ede2f3e7c29d408914d5f8e0b8f2e248e4490f342d876ed63c",
+            "updatedAt": "2026-12-07T09:06:43Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.deb",
-            "size": 9751534,
+            "size": 9750102,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.deb",
-            "digest": "sha256:5bf52a9e6cd9d2efb0e262f1eb670430b571c7de60f14988640ea0ae8b573032",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-linux-x86_64.deb",
+            "digest": "sha256:1691d18fa87eb2426d915be12c277ea3543e9c8069828372b47c54e5f4570a66",
+            "updatedAt": "2026-12-07T09:06:43Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.tar.gz",
-            "size": 12102411,
+            "size": 12100715,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.tar.gz",
-            "digest": "sha256:e64b537c5ac3f715827b3dc480e1b6a128de2dd0201c62f7c03dee7521ab33bd",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-linux-x86_64.tar.gz",
+            "digest": "sha256:59d9f59b7a692a748776f15b1765d1a3ddf2a41ab6727ba45e12c2d21ad20e61",
+            "updatedAt": "2026-12-07T09:06:43Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.zip",
-            "size": 12153378,
+            "size": 12152937,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.zip",
-            "digest": "sha256:ccc9a02a1d1b2b7b3b13ed9e53e691dcacaf34c9384d6383d1fc402615128b0b",
-            "updatedAt": "2026-12-02T11:05:42Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-linux-x86_64.zip",
+            "digest": "sha256:94bdc4fd706e224f8ed1dcf20de56d4908edc9c6233a5914a57bfb07733c30f8",
+            "updatedAt": "2026-12-07T09:06:44Z"
           },
           {
             "name": "spacemosaic-release.apk",
-            "size": 44597302,
+            "size": 44617430,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-release.apk",
-            "digest": "sha256:2386889b988269545ad2501e5f8698fdd8a8b6a1b852f6229ab17161340d4219",
-            "updatedAt": "2026-12-02T11:07:53Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-release.apk",
+            "digest": "sha256:bfaa672fcee5cb0adeb62beed2cb30ed5d2be7ad03227cd350cdec6407f6baf9",
+            "updatedAt": "2026-12-07T09:06:46Z"
           },
           {
             "name": "spacemosaic-simulator.zip",
-            "size": 11281133,
+            "size": 11283342,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-simulator.zip",
-            "digest": "sha256:a766b6ac9fc3c4cb98dbf2c44278e8683ef7c15bfb1bd789d8c7f824dce33599",
-            "updatedAt": "2026-12-02T11:05:42Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-simulator.zip",
+            "digest": "sha256:b4a3bd2f75bfc5a1ab3892d13c61f81baeaa6ab3606f566c7f8e88f7596e3474",
+            "updatedAt": "2026-12-07T09:06:45Z"
           },
           {
             "name": "spacemosaic-source.zip",
-            "size": 6813455,
+            "size": 6812622,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-source.zip",
-            "digest": "sha256:a4a6d012586797784175627a5340c37577b5731bf6a19bbfddc4cb6f5ef894ed",
-            "updatedAt": "2026-12-02T10:58:48Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-source.zip",
+            "digest": "sha256:01d80d293a872adbf6c664a240b4f465ad4169370bce05fecaffcd6c90a5f4a2",
+            "updatedAt": "2026-12-07T09:06:45Z"
           },
           {
             "name": "spacemosaic-windows-amd64-setup.exe",
-            "size": 9543361,
+            "size": 9546507,
             "contentType": "application/x-msdownload",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-windows-amd64-setup.exe",
-            "digest": "sha256:4fb986a0db7b444373ff7498848e65294043eee310c7c714f2e2af1e97ce9446",
-            "updatedAt": "2026-12-02T11:05:42Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-windows-amd64-setup.exe",
+            "digest": "sha256:e31eb6076b64fda74ae97a86b37abf50c9d4edffc2ff03f7c82dd316da101ab1",
+            "updatedAt": "2026-12-07T09:06:45Z"
           },
           {
             "name": "spacemosaic-windows-amd64.zip",
-            "size": 9881750,
+            "size": 9883706,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-windows-amd64.zip",
-            "digest": "sha256:aacd73a2254b78a1b14b0a6341433e8da1192d4450e0c0dc7d32c85aea2a4772",
-            "updatedAt": "2026-12-02T11:05:42Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.8/spacemosaic-windows-amd64.zip",
+            "digest": "sha256:62f797b4a1cd36c03d22a0d7eb5885102173ccda656bdd3e2eff840ee5ac91d2",
+            "updatedAt": "2026-12-07T09:06:46Z"
           }
         ]
       },
