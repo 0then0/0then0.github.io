@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "GitHub REST API: GET /repos/{owner}/{repo}/releases",
-  "checkedAt": "2026-12-03T08:24:44.687Z",
+  "checkedAt": "2026-12-28T16:38:38.075Z",
   "repos": {
     "0then0/agentkcal": {
       "repo": "0then0/agentkcal",
@@ -13,75 +13,75 @@
       "repo": "0then0/batterybridge",
       "htmlUrl": "https://github.com/0then0/batterybridge",
       "latestStable": {
-        "tag": "v0.4.3",
-        "name": "BatteryBridge v0.4.3",
-        "htmlUrl": "https://github.com/0then0/batterybridge/releases/tag/v0.4.3",
-        "publishedAt": "2026-11-15T19:31:47Z",
+        "tag": "v0.5.0",
+        "name": "BatteryBridge v0.5.0",
+        "htmlUrl": "https://github.com/0then0/batterybridge/releases/tag/v0.5.0",
+        "publishedAt": "2026-12-27T14:55:13Z",
         "prerelease": false,
         "assets": [
           {
             "name": "BatteryBridge-linux-x86_64.deb",
-            "size": 7299066,
+            "size": 7299784,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-linux-x86_64.deb",
-            "digest": "sha256:bc0bb1676af993598e2f6aee60e16a137eda97d67eccd90c5ce89957b6a02a8c",
-            "updatedAt": "2026-11-15T19:31:45Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.5.0/BatteryBridge-linux-x86_64.deb",
+            "digest": "sha256:cd411ca2d04102d85711dc29376193e533b001e18bf8986506cac8a7df6d757d",
+            "updatedAt": "2026-12-27T14:55:00Z"
           },
           {
             "name": "BatteryBridge-linux-x86_64.rpm",
-            "size": 9641923,
+            "size": 9628133,
             "contentType": "application/x-rpm",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-linux-x86_64.rpm",
-            "digest": "sha256:94fe09e7103576ab767260541336a1f9e7f4751ff961f6109a956ad27aeb3101",
-            "updatedAt": "2026-11-15T19:31:45Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.5.0/BatteryBridge-linux-x86_64.rpm",
+            "digest": "sha256:2d05cf7763418c50bcbb049586230f0c5a2b9707016aea05b8ee8957a0dcfc25",
+            "updatedAt": "2026-12-27T14:55:00Z"
           },
           {
             "name": "batterybridge-linux-x86_64.tar.gz",
-            "size": 26687995,
+            "size": 26662032,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-linux-x86_64.tar.gz",
-            "digest": "sha256:65f4470be8b09e012f6aab6a7c668f0d7b8aea359be92197f482bdf63b57719d",
-            "updatedAt": "2026-11-15T19:31:46Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.5.0/batterybridge-linux-x86_64.tar.gz",
+            "digest": "sha256:d623adcc07c824e5c2db3df304927e050b3e057a628ac4e547729ca14ee23705",
+            "updatedAt": "2026-12-27T14:55:06Z"
           },
           {
             "name": "BatteryBridge-macos-universal.pkg",
-            "size": 13280936,
+            "size": 13391683,
             "contentType": "application/x-xar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-macos-universal.pkg",
-            "digest": "sha256:1247494ae3a74021bd1c0f937bcfa3fddcc19a1feaa47db056e957777a220314",
-            "updatedAt": "2026-11-15T19:31:46Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.5.0/BatteryBridge-macos-universal.pkg",
+            "digest": "sha256:e0ea23c7012850c2e39c5a8aec87d176b5e83464386831b451705c56d7b020fd",
+            "updatedAt": "2026-12-27T14:55:00Z"
           },
           {
             "name": "batterybridge-macos-universal.tar.gz",
-            "size": 22542435,
+            "size": 22685216,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-macos-universal.tar.gz",
-            "digest": "sha256:cd385180946c8df9456c1193ad79ac345afd2dd278dec9b5ea9ba7165ac24597",
-            "updatedAt": "2026-11-15T19:31:47Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.5.0/batterybridge-macos-universal.tar.gz",
+            "digest": "sha256:0f7c195f7fbb37d7fdd2e8671f5119d45cc08e62e4b895d3b9412462fc1d77c0",
+            "updatedAt": "2026-12-27T14:55:13Z"
           },
           {
             "name": "BatteryBridge-windows-x86_64-setup.exe",
-            "size": 6460083,
+            "size": 6436346,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/BatteryBridge-windows-x86_64-setup.exe",
-            "digest": "sha256:049106189985c532ee1001e1602017cdd46d9aec56270636a719d333218241e9",
-            "updatedAt": "2026-11-15T19:31:45Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.5.0/BatteryBridge-windows-x86_64-setup.exe",
+            "digest": "sha256:35f19c1c6acc7354c8587e40040162456a3ad18e61f8eeaf2a9534d3b448a370",
+            "updatedAt": "2026-12-27T14:55:00Z"
           },
           {
             "name": "batterybridge-windows-x86_64.zip",
-            "size": 16146508,
+            "size": 16054013,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/batterybridge-windows-x86_64.zip",
-            "digest": "sha256:86a8c02d016425c823bc0dd51983fa70b76377aa415f99e7cb90b87481dd92db",
-            "updatedAt": "2026-11-15T19:31:47Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.5.0/batterybridge-windows-x86_64.zip",
+            "digest": "sha256:90c5e8181e32f3e2948e236f909b7182f24c25a2d0784b18a0de929573b89a5b",
+            "updatedAt": "2026-12-27T14:55:02Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 701,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.4.3/SHA256SUMS.txt",
-            "digest": "sha256:3a5a60a1c9a7c5ff411c10a5bc552697467233b8a1dd72f789f028dce338ace9",
-            "updatedAt": "2026-11-15T19:31:45Z"
+            "downloadUrl": "https://github.com/0then0/batterybridge/releases/download/v0.5.0/SHA256SUMS.txt",
+            "digest": "sha256:dd4871dd762810c5eabb0f8494d79ab16c4ff5980d018d3d17d655fbd5eb854c",
+            "updatedAt": "2026-12-27T14:54:59Z"
           }
         ]
       },
@@ -129,275 +129,275 @@
       "repo": "0then0/cambridge-dictionary-audio",
       "htmlUrl": "https://github.com/0then0/cambridge-dictionary-audio",
       "latestStable": {
-        "tag": "v1.4.0",
-        "name": "v1.4.0",
-        "htmlUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/tag/v1.4.0",
-        "publishedAt": "2026-12-02T19:25:16Z",
+        "tag": "v1.5.0",
+        "name": "v1.5.0",
+        "htmlUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/tag/v1.5.0",
+        "publishedAt": "2026-12-19T08:05:06Z",
         "prerelease": false,
         "assets": [
           {
             "name": "android-artifacts.json",
             "size": 265,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-artifacts.json",
-            "digest": "sha256:d75fdd657199bd6889cf6a9d936fc89e7b488a341d91fdc1901ce70bb9ccb54a",
-            "updatedAt": "2026-12-02T19:25:05Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/android-artifacts.json",
+            "digest": "sha256:4efaf3b216b50c6450c70c4f5312176e55777bf5cefa72fcaf1a135c69ca5aad",
+            "updatedAt": "2026-12-19T08:04:53Z"
           },
           {
             "name": "android-INSTALL.md",
             "size": 10796,
             "contentType": "text/markdown; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-INSTALL.md",
-            "digest": "sha256:5fa2af521f9f633de5384f0d9761c1092d73b23bfb7ac58d953c7035967fd97a",
-            "updatedAt": "2026-12-02T19:25:05Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/android-INSTALL.md",
+            "digest": "sha256:a1271e52be570c45a38c76d8f4f484396113776593934e75482ec6b111288f6a",
+            "updatedAt": "2026-12-19T08:04:53Z"
           },
           {
             "name": "android-SHA256SUMS.txt",
             "size": 612,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-SHA256SUMS.txt",
-            "digest": "sha256:fba9a24da7f8477c4d246a64a2fb2ceb52a73af3c2f1752f636500224ab759fa",
-            "updatedAt": "2026-12-02T19:25:05Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/android-SHA256SUMS.txt",
+            "digest": "sha256:56c69913433029ee2b315f0e588fd5b0f74e5e16101b2d6de0f4de15583b99d9",
+            "updatedAt": "2026-12-19T08:04:53Z"
           },
           {
             "name": "android-signature.txt",
             "size": 103,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-signature.txt",
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/android-signature.txt",
             "digest": "sha256:3d0aa51c57dafc42eb2b9a2341e2b69e8c54be75f940bac2a0eb567565fc6aed",
-            "updatedAt": "2026-12-02T19:25:05Z"
+            "updatedAt": "2026-12-19T08:04:53Z"
           },
           {
             "name": "android-source-and-relink-materials.tar.gz",
-            "size": 1856862,
+            "size": 1863228,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/android-source-and-relink-materials.tar.gz",
-            "digest": "sha256:08776b0ec8000e6d1dbbd1eaadfc0f2c29736960fafa359757e4e2d37ee12b2c",
-            "updatedAt": "2026-12-02T19:25:05Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/android-source-and-relink-materials.tar.gz",
+            "digest": "sha256:0af16730b867de7b3b5a8b2432e1066973a417586f27bad26b3ca0f8b43d9024",
+            "updatedAt": "2026-12-19T08:04:54Z"
           },
           {
-            "name": "cambridge_dictionary_audio-1.4.0-py3-none-any.whl",
-            "size": 149443,
+            "name": "cambridge_dictionary_audio-1.5.0-py3-none-any.whl",
+            "size": 149442,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge_dictionary_audio-1.4.0-py3-none-any.whl",
-            "digest": "sha256:bbfe14768e79d702c379a50c0a10d5cdb0940c808547fee5d3bf087add3bef6b",
-            "updatedAt": "2026-12-02T19:25:13Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge_dictionary_audio-1.5.0-py3-none-any.whl",
+            "digest": "sha256:680c7f10c4850340e57958ecbfd763e3209680cdc296f6aa409afc5b6931a138",
+            "updatedAt": "2026-12-19T08:05:02Z"
           },
           {
-            "name": "cambridge_dictionary_audio-1.4.0.tar.gz",
-            "size": 200219,
+            "name": "cambridge_dictionary_audio-1.5.0.tar.gz",
+            "size": 200222,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge_dictionary_audio-1.4.0.tar.gz",
-            "digest": "sha256:466735bdfd4f61abfd96cf96b6ebd4371156d925224035ca1542e6411c1459ea",
-            "updatedAt": "2026-12-02T19:25:13Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge_dictionary_audio-1.5.0.tar.gz",
+            "digest": "sha256:0e8607ab619ac20f6d9232e08666d67284541e937b90f21fc7b4252e409b265e",
+            "updatedAt": "2026-12-19T08:05:02Z"
           },
           {
-            "name": "cambridge-audio-1.4.0-android-debug-TEST-ONLY.apk",
-            "size": 32596604,
+            "name": "cambridge-audio-1.5.0-android-debug-TEST-ONLY.apk",
+            "size": 32612988,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-1.4.0-android-debug-TEST-ONLY.apk",
-            "digest": "sha256:472d399f0cdfdb6864e01642960a70f6a999c228f07889cb4f86264b5149b38b",
-            "updatedAt": "2026-12-02T19:25:07Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-audio-1.5.0-android-debug-TEST-ONLY.apk",
+            "digest": "sha256:1085c85d2f0ebe406b2b915b283b0f10cb48269ae030a79908126a99666847ba",
+            "updatedAt": "2026-12-19T08:04:55Z"
           },
           {
-            "name": "cambridge-audio-1.4.0-android-unsigned-NOT-INSTALLABLE.apk",
-            "size": 25360800,
+            "name": "cambridge-audio-1.5.0-android-unsigned-NOT-INSTALLABLE.apk",
+            "size": 25377184,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-1.4.0-android-unsigned-NOT-INSTALLABLE.apk",
-            "digest": "sha256:c1d67ae23ffab8eb612a52b3891d58a8cc838cc8d1205d1b62d1f318a0b5ef5d",
-            "updatedAt": "2026-12-02T19:25:07Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-audio-1.5.0-android-unsigned-NOT-INSTALLABLE.apk",
+            "digest": "sha256:bd90149a1cc5921738c23bf0484840ee3a52e3f6b64d137b047597ac42e011e6",
+            "updatedAt": "2026-12-19T08:04:55Z"
           },
           {
-            "name": "cambridge-audio-1.4.0-ios-device-unsigned-REQUIRES-SIGNING.tar.gz",
-            "size": 2197125,
+            "name": "cambridge-audio-1.5.0-ios-device-unsigned-REQUIRES-SIGNING.tar.gz",
+            "size": 2213373,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-1.4.0-ios-device-unsigned-REQUIRES-SIGNING.tar.gz",
-            "digest": "sha256:bdecedd56a386047c09ca097fd2441085f0a4c42e14b92641d088de4c7b75f1f",
-            "updatedAt": "2026-12-02T19:25:06Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-audio-1.5.0-ios-device-unsigned-REQUIRES-SIGNING.tar.gz",
+            "digest": "sha256:5219d0db0d89e3a13652e86b7027046e5a76a72712b74684806ecf5309dc9377",
+            "updatedAt": "2026-12-19T08:04:54Z"
           },
           {
-            "name": "cambridge-audio-1.4.0-ios-simulator-NOT-FOR-DEVICE.tar.gz",
-            "size": 8916596,
+            "name": "cambridge-audio-1.5.0-ios-simulator-NOT-FOR-DEVICE.tar.gz",
+            "size": 8947248,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-1.4.0-ios-simulator-NOT-FOR-DEVICE.tar.gz",
-            "digest": "sha256:cfc447fe30bfecbfcd2f9bf66c4e183edb5fb7b733cef2b6b5d93b2314766e18",
-            "updatedAt": "2026-12-02T19:25:06Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-audio-1.5.0-ios-simulator-NOT-FOR-DEVICE.tar.gz",
+            "digest": "sha256:7077a8a08cdc97812f28068587cb1c75ec4e51603c0cedf9d689c61ff607a75e",
+            "updatedAt": "2026-12-19T08:04:55Z"
           },
           {
-            "name": "cambridge-audio-chrome-1.4.0.zip",
+            "name": "cambridge-audio-chrome-1.5.0.zip",
             "size": 24373,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-chrome-1.4.0.zip",
-            "digest": "sha256:43cca95bb4610abb0cbc85d5c0aa4c7e75182fffd501cba26cd9d3c1a7d905f5",
-            "updatedAt": "2026-12-02T19:25:06Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-audio-chrome-1.5.0.zip",
+            "digest": "sha256:6bf4108ebf6327432e6a9499724639c3190677f0744534313ea7da13a52130c8",
+            "updatedAt": "2026-12-19T08:04:55Z"
           },
           {
-            "name": "cambridge-audio-firefox-1.4.0.zip",
+            "name": "cambridge-audio-firefox-1.5.0.zip",
             "size": 24469,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-audio-firefox-1.4.0.zip",
-            "digest": "sha256:12a19cef8685889b0f9f69fec2d30af5d53b18ab6026cd79d40a88a0e5742474",
-            "updatedAt": "2026-12-02T19:25:06Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-audio-firefox-1.5.0.zip",
+            "digest": "sha256:8395162a13bdf3b50c5c653336ccd77f611ebb71c380159d58d534060e3cad97",
+            "updatedAt": "2026-12-19T08:04:55Z"
           },
           {
-            "name": "cambridge-dictionary-audio_1.4.0_amd64.deb",
-            "size": 76941186,
+            "name": "cambridge-dictionary-audio_1.5.0_amd64.deb",
+            "size": 76914424,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio_1.4.0_amd64.deb",
-            "digest": "sha256:2071d6087eeadbf8c1ec809093d3465595453b94543cbfa2a1ab80247ba3c62a",
-            "updatedAt": "2026-12-02T19:25:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio_1.5.0_amd64.deb",
+            "digest": "sha256:aa81c6dc50c6f5db986dc2063a64db2175b49f65d52c3014033e7d62f8238fd6",
+            "updatedAt": "2026-12-19T08:05:05Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-1.x86_64.rpm",
-            "size": 95462339,
+            "name": "cambridge-dictionary-audio-1.5.0-1.x86_64.rpm",
+            "size": 95469971,
             "contentType": "application/x-rpm",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-1.x86_64.rpm",
-            "digest": "sha256:2feda2cb3632693a31f346cbb20b141abefd7334a98a163b87b924e897732653",
-            "updatedAt": "2026-12-02T19:25:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-1.x86_64.rpm",
+            "digest": "sha256:13d70da39f0d2182318cbc92c0187fd2e5b13733e971320b44b62993b95232be",
+            "updatedAt": "2026-12-19T08:05:00Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-linux-x86_64-portable.tar.gz",
-            "size": 95324504,
+            "name": "cambridge-dictionary-audio-1.5.0-linux-x86_64-portable.tar.gz",
+            "size": 95337375,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-linux-x86_64-portable.tar.gz",
-            "digest": "sha256:7cc5eaf02418442a327b4249b2aac7dc9876e6137c3f4cdc41749311d7d617dc",
-            "updatedAt": "2026-12-02T19:25:12Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-linux-x86_64-portable.tar.gz",
+            "digest": "sha256:ce305786906f5d125f769a973cd527ebe9529f20a19b21a6b0be8e4ca5b0a5ee",
+            "updatedAt": "2026-12-19T08:05:00Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-macos-arm64.dmg",
-            "size": 58487990,
+            "name": "cambridge-dictionary-audio-1.5.0-macos-arm64.dmg",
+            "size": 58650749,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-arm64.dmg",
-            "digest": "sha256:cdde11b6f816745611626159121fde87fd21756cf797e464b235c6c79013f338",
-            "updatedAt": "2026-12-02T19:25:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-macos-arm64.dmg",
+            "digest": "sha256:7e2ab7876f4f020115fe0700e4a88b34bf9893d6118c6254601fa7208c7c9248",
+            "updatedAt": "2026-12-19T08:04:58Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-macos-arm64.pkg",
-            "size": 50099411,
+            "name": "cambridge-dictionary-audio-1.5.0-macos-arm64.pkg",
+            "size": 50125924,
             "contentType": "application/x-xar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-arm64.pkg",
-            "digest": "sha256:ee75440b796e8c461b3e943217a29034b55240349a0e3a2fdd3e4530b54312b5",
-            "updatedAt": "2026-12-02T19:25:09Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-macos-arm64.pkg",
+            "digest": "sha256:5d7ffb0752b4813e376524e67da5851b0e414c23662a190daec03265641059cd",
+            "updatedAt": "2026-12-19T08:04:59Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-macos-arm64.tar.gz",
-            "size": 49947030,
+            "name": "cambridge-dictionary-audio-1.5.0-macos-arm64.tar.gz",
+            "size": 49986463,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-arm64.tar.gz",
-            "digest": "sha256:0395c5d02d184d86ceb461c9a193402449f2b6d704179f5523217d57ff5a341c",
-            "updatedAt": "2026-12-02T19:25:10Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-macos-arm64.tar.gz",
+            "digest": "sha256:0081155c5843fa8ff9f56b3188a82e7c2b827d25afcbeb130dfad71d268ad55e",
+            "updatedAt": "2026-12-19T08:04:58Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-macos-x86_64.dmg",
-            "size": 62035289,
+            "name": "cambridge-dictionary-audio-1.5.0-macos-x86_64.dmg",
+            "size": 62034969,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-x86_64.dmg",
-            "digest": "sha256:bfde0481d450642f7455549bbb1ad78aef4b571db013a17520e2b8d46d634e03",
-            "updatedAt": "2026-12-02T19:25:11Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-macos-x86_64.dmg",
+            "digest": "sha256:0b50b128ed9f46ef9d9569097008b519f090eb2f4d2022a8452b3b8d48fd8e35",
+            "updatedAt": "2026-12-19T08:05:01Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-macos-x86_64.pkg",
-            "size": 53486959,
+            "name": "cambridge-dictionary-audio-1.5.0-macos-x86_64.pkg",
+            "size": 53486810,
             "contentType": "application/x-xar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-x86_64.pkg",
-            "digest": "sha256:343204e43d0c5491128b158f3d55d07b862db347ae5e27a22454bda8d477f935",
-            "updatedAt": "2026-12-02T19:25:13Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-macos-x86_64.pkg",
+            "digest": "sha256:6b7c4d087e7283b749481967618d8152e35bcb42a709b34c1e593d2b9696bd3d",
+            "updatedAt": "2026-12-19T08:05:01Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-macos-x86_64.tar.gz",
-            "size": 53257644,
+            "name": "cambridge-dictionary-audio-1.5.0-macos-x86_64.tar.gz",
+            "size": 53256025,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-macos-x86_64.tar.gz",
-            "digest": "sha256:d83fec6c42f8b697d4a3d48feaaa4384b37cc0b0e6a5b550f6589f83b56a31e7",
-            "updatedAt": "2026-12-02T19:25:12Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-macos-x86_64.tar.gz",
+            "digest": "sha256:cfc56d33aeee2cf17d910206944927ca262708bdc6541e838f37840483465479",
+            "updatedAt": "2026-12-19T08:05:01Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-windows-x86_64-portable.zip",
-            "size": 66908941,
+            "name": "cambridge-dictionary-audio-1.5.0-windows-x86_64-portable.zip",
+            "size": 66969003,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-windows-x86_64-portable.zip",
-            "digest": "sha256:de7e2988f0e34b78c3f4a0ca3e08d7b5c047046bc5ef47be0d3b9567c200ab81",
-            "updatedAt": "2026-12-02T19:25:13Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-windows-x86_64-portable.zip",
+            "digest": "sha256:34afcc2786cdb2d16c7a6c1f3101637b31dbbc16c8531fdd2901ecf230416132",
+            "updatedAt": "2026-12-19T08:05:03Z"
           },
           {
-            "name": "cambridge-dictionary-audio-1.4.0-windows-x86_64-setup.exe",
-            "size": 46738905,
+            "name": "cambridge-dictionary-audio-1.5.0-windows-x86_64-setup.exe",
+            "size": 46958955,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/cambridge-dictionary-audio-1.4.0-windows-x86_64-setup.exe",
-            "digest": "sha256:bb1df9a315c0e955e70f2c409c597d77263a43b96ddb75675e28825ea09c8046",
-            "updatedAt": "2026-12-02T19:25:13Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/cambridge-dictionary-audio-1.5.0-windows-x86_64-setup.exe",
+            "digest": "sha256:0e16a72eef9310a9412d8f0e7cb97b5ebe9e17b4e32c7719bf16f4d7be074ce8",
+            "updatedAt": "2026-12-19T08:05:02Z"
           },
           {
             "name": "ffmpeg-lame-sources-linux-x86_64.tar.gz",
-            "size": 13575023,
+            "size": 13576331,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ffmpeg-lame-sources-linux-x86_64.tar.gz",
-            "digest": "sha256:969e5ab602e44d5dc48a0ed5f9a1a9670b05e84940d8f8234e41c7096e250b6a",
-            "updatedAt": "2026-12-02T19:25:14Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/ffmpeg-lame-sources-linux-x86_64.tar.gz",
+            "digest": "sha256:3bfc10e28d92ec267af83b3316b1c207e2832fb058a6d5145b6b24dd016d08b5",
+            "updatedAt": "2026-12-19T08:05:04Z"
           },
           {
             "name": "ffmpeg-lame-sources-macos-arm64.tar.gz",
-            "size": 13574925,
+            "size": 13574926,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ffmpeg-lame-sources-macos-arm64.tar.gz",
-            "digest": "sha256:b4a13c74ca9a566fcb8ad1023e2258c3df3fc552b20fa820a0d5fe68847e0684",
-            "updatedAt": "2026-12-02T19:25:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/ffmpeg-lame-sources-macos-arm64.tar.gz",
+            "digest": "sha256:7748e1854c729102eee80f614fbeba891208d6c99041ad07008f33c46cb4aec6",
+            "updatedAt": "2026-12-19T08:05:04Z"
           },
           {
             "name": "ffmpeg-lame-sources-macos-x86_64.tar.gz",
-            "size": 13574926,
+            "size": 13574928,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ffmpeg-lame-sources-macos-x86_64.tar.gz",
-            "digest": "sha256:4c3124d36846999ed469ba4a9190c225ae8db58ed9c83b688208270dbf5c59d4",
-            "updatedAt": "2026-12-02T19:25:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/ffmpeg-lame-sources-macos-x86_64.tar.gz",
+            "digest": "sha256:55c648ade84a4e32aeaa412005cb089142d0fb0742b65e6c8f8769d30428acd7",
+            "updatedAt": "2026-12-19T08:05:04Z"
           },
           {
             "name": "ffmpeg-lame-sources-windows-x86_64.tar.gz",
-            "size": 13580912,
+            "size": 13580923,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ffmpeg-lame-sources-windows-x86_64.tar.gz",
-            "digest": "sha256:03d0acdfb8be0a80c5345b3f61656b81989c286fbc9253eb2acfdd5398b45f47",
-            "updatedAt": "2026-12-02T19:25:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/ffmpeg-lame-sources-windows-x86_64.tar.gz",
+            "digest": "sha256:d47247f729dfff0856c39986ddd2efb554101c6ef8df432a2d62968b476cdf0a",
+            "updatedAt": "2026-12-19T08:05:05Z"
           },
           {
             "name": "ios-artifacts.json",
             "size": 189,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ios-artifacts.json",
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/ios-artifacts.json",
             "digest": "sha256:eeae31a4059133eb88043fba9dea3eabb9de05390b12d5c697288cf4bbffda6d",
-            "updatedAt": "2026-12-02T19:25:15Z"
+            "updatedAt": "2026-12-19T08:05:05Z"
           },
           {
             "name": "ios-INSTALL.md",
             "size": 10796,
             "contentType": "text/markdown; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ios-INSTALL.md",
-            "digest": "sha256:5fa2af521f9f633de5384f0d9761c1092d73b23bfb7ac58d953c7035967fd97a",
-            "updatedAt": "2026-12-02T19:25:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/ios-INSTALL.md",
+            "digest": "sha256:a1271e52be570c45a38c76d8f4f484396113776593934e75482ec6b111288f6a",
+            "updatedAt": "2026-12-19T08:05:04Z"
           },
           {
             "name": "ios-SHA256SUMS.txt",
             "size": 527,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ios-SHA256SUMS.txt",
-            "digest": "sha256:a7b1a056facf27ac620f1db68fb35b83ef0754ecf12a7c6eab0c2d7702828ff2",
-            "updatedAt": "2026-12-02T19:25:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/ios-SHA256SUMS.txt",
+            "digest": "sha256:72b69a7584053f4efaa73ab2808ba0351fe74210c9167c6c369e469c992e677a",
+            "updatedAt": "2026-12-19T08:05:05Z"
           },
           {
             "name": "ios-source-and-relink-materials.tar.gz",
-            "size": 1786033,
+            "size": 1792584,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/ios-source-and-relink-materials.tar.gz",
-            "digest": "sha256:e0d7967eac7a6d51b152d35dea14114f1a18ddf28edfb10bc54ee454ff9942e9",
-            "updatedAt": "2026-12-02T19:25:15Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/ios-source-and-relink-materials.tar.gz",
+            "digest": "sha256:fe9d3b68e7cfeaca9a077e452c5d8a17f2163cca3eba1f96041383d34f1ba3ab",
+            "updatedAt": "2026-12-19T08:05:06Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 3458,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.4.0/SHA256SUMS.txt",
-            "digest": "sha256:f7e298eb447f5dc58b9a785df348e02d66becf8aa9742950731f0ae93e48c16e",
-            "updatedAt": "2026-12-02T19:25:05Z"
+            "downloadUrl": "https://github.com/0then0/cambridge-dictionary-audio/releases/download/v1.5.0/SHA256SUMS.txt",
+            "digest": "sha256:633ad0c27b929b1960c2ad6456b5d2a386b9a4510e07f530dbe5fc406cb10940",
+            "updatedAt": "2026-12-19T08:04:53Z"
           }
         ]
       },
@@ -437,10 +437,10 @@
       "repo": "0then0/cineclue",
       "htmlUrl": "https://github.com/0then0/cineclue",
       "latestStable": {
-        "tag": "v0.5.0",
-        "name": "CineClue v0.5.0",
-        "htmlUrl": "https://github.com/0then0/cineclue/releases/tag/v0.5.0",
-        "publishedAt": "2026-12-02T09:51:04Z",
+        "tag": "v0.8.0",
+        "name": "CineClue v0.8.0",
+        "htmlUrl": "https://github.com/0then0/cineclue/releases/tag/v0.8.0",
+        "publishedAt": "2026-12-27T07:36:04Z",
         "prerelease": false,
         "assets": []
       },
@@ -480,27 +480,43 @@
       "repo": "0then0/colophon",
       "htmlUrl": "https://github.com/0then0/colophon",
       "latestStable": {
-        "tag": "v0.10.0",
-        "name": "Colophon 0.10.0",
-        "htmlUrl": "https://github.com/0then0/colophon/releases/tag/v0.10.0",
-        "publishedAt": "2026-12-02T17:05:06Z",
+        "tag": "v0.15.0",
+        "name": "Colophon 0.15.0",
+        "htmlUrl": "https://github.com/0then0/colophon/releases/tag/v0.15.0",
+        "publishedAt": "2026-12-27T21:28:06Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "colophon-0.10.0.zip",
-            "size": 603369,
+            "name": "colophon-0.15.0.zip",
+            "size": 690666,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.10.0/colophon-0.10.0.zip",
-            "digest": "sha256:2d34a739302776835001c23fc3d0ec1322c00e8d9d6943163c4e9b96885d4011",
-            "updatedAt": "2026-12-02T17:05:05Z"
+            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.15.0/colophon-0.15.0.zip",
+            "digest": "sha256:bac9f3d7031a9c446a08716ac2216dfecd2793efa2312976958933ececb536e3",
+            "updatedAt": "2026-12-27T21:28:05Z"
           },
           {
-            "name": "colophon-0.10.0.zip.sha256",
+            "name": "colophon-0.15.0.zip.sha256",
             "size": 86,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.10.0/colophon-0.10.0.zip.sha256",
-            "digest": "sha256:0e270862a6919a9de5e7aac31b151e5da3800d461341987bbe4bcbc9bc3692d1",
-            "updatedAt": "2026-12-02T17:05:04Z"
+            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.15.0/colophon-0.15.0.zip.sha256",
+            "digest": "sha256:0fd361ff1a787f68617e4a9293a64e24eabc286e23872f221f956f3b73c6c2d9",
+            "updatedAt": "2026-12-27T21:28:04Z"
+          },
+          {
+            "name": "compress-book-covers.py",
+            "size": 10270,
+            "contentType": "application/octet-stream",
+            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.15.0/compress-book-covers.py",
+            "digest": "sha256:66517dc2467f5cbc63c0f057224bc8c5954d8daea383d7336e225e28844567ec",
+            "updatedAt": "2026-12-27T21:28:04Z"
+          },
+          {
+            "name": "compress-book-covers.py.sha256",
+            "size": 90,
+            "contentType": "application/octet-stream",
+            "downloadUrl": "https://github.com/0then0/colophon/releases/download/v0.15.0/compress-book-covers.py.sha256",
+            "digest": "sha256:bc4548fbde0b39e87bee5023fd23d66d420dd49e8e9e34e0fe6f92cd646c4970",
+            "updatedAt": "2026-12-27T21:28:04Z"
           }
         ]
       },
@@ -596,35 +612,35 @@
       "repo": "0then0/form-forge",
       "htmlUrl": "https://github.com/0then0/form-forge",
       "latestStable": {
-        "tag": "v0.8.0",
-        "name": "Form Forge v0.8.0",
-        "htmlUrl": "https://github.com/0then0/form-forge/releases/tag/v0.8.0",
-        "publishedAt": "2026-12-01T17:56:07Z",
+        "tag": "v0.13.0",
+        "name": "Form Forge v0.13.0",
+        "htmlUrl": "https://github.com/0then0/form-forge/releases/tag/v0.13.0",
+        "publishedAt": "2026-12-27T09:24:44Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "form-forge-0.8.0.tar.gz",
-            "size": 457020,
+            "name": "form-forge-0.13.0.tar.gz",
+            "size": 587995,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/form-forge-0.8.0.tar.gz",
-            "digest": "sha256:01f4739e70779df1205f278db241dc97773b0cbaa07dcaae0029c4e00fe4caea",
-            "updatedAt": "2026-12-01T17:56:06Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.13.0/form-forge-0.13.0.tar.gz",
+            "digest": "sha256:c6e570b480af966df4ba6b1c89ac3a4411305231778ee2ab27f753006e13d060",
+            "updatedAt": "2026-12-27T09:24:44Z"
           },
           {
             "name": "SHA256SUMS",
-            "size": 168,
+            "size": 169,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/SHA256SUMS",
-            "digest": "sha256:0d090c0750612a3bd3ac26c8f2bfeb11e2ec9e9b598e35d0919eddfc3570ff51",
-            "updatedAt": "2026-12-01T17:56:05Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.13.0/SHA256SUMS",
+            "digest": "sha256:506120b844d0cff0504971d03fafce09ce1112ec44104d3b65b83d99166a8f58",
+            "updatedAt": "2026-12-27T09:24:43Z"
           },
           {
             "name": "SOURCE.json",
-            "size": 39583,
+            "size": 42038,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.8.0/SOURCE.json",
-            "digest": "sha256:bee50e3c7614382f9042b089c831aad65d7240f274b8f1707b5ce301becb8933",
-            "updatedAt": "2026-12-01T17:56:05Z"
+            "downloadUrl": "https://github.com/0then0/form-forge/releases/download/v0.13.0/SOURCE.json",
+            "digest": "sha256:b257b09bd1d274bfdd846de402df37e5297944559364244edc9967ba0ba86d52",
+            "updatedAt": "2026-12-27T09:24:43Z"
           }
         ]
       },
@@ -691,10 +707,10 @@
       "repo": "0then0/inkdoze",
       "htmlUrl": "https://github.com/0then0/inkdoze",
       "latestStable": {
-        "tag": "v0.8.0",
-        "name": "InkDoze 0.8.0",
-        "htmlUrl": "https://github.com/0then0/inkdoze/releases/tag/v0.8.0",
-        "publishedAt": "2026-12-01T13:23:49Z",
+        "tag": "v0.11.0",
+        "name": "InkDoze 0.11.0",
+        "htmlUrl": "https://github.com/0then0/inkdoze/releases/tag/v0.11.0",
+        "publishedAt": "2026-12-26T17:48:24Z",
         "prerelease": false,
         "assets": []
       },
@@ -844,27 +860,27 @@
       "repo": "0then0/margincarry",
       "htmlUrl": "https://github.com/0then0/margincarry",
       "latestStable": {
-        "tag": "v0.7.0",
-        "name": "MarginCarry v0.7.0",
-        "htmlUrl": "https://github.com/0then0/margincarry/releases/tag/v0.7.0",
-        "publishedAt": "2026-11-27T11:56:07Z",
+        "tag": "v0.10.0",
+        "name": "MarginCarry v0.10.0",
+        "htmlUrl": "https://github.com/0then0/margincarry/releases/tag/v0.10.0",
+        "publishedAt": "2026-12-26T12:46:08Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "margincarry-0.7.0.xpi",
-            "size": 66349,
+            "name": "margincarry-0.10.0.xpi",
+            "size": 71787,
             "contentType": "application/x-xpinstall",
-            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.7.0/margincarry-0.7.0.xpi",
-            "digest": "sha256:1c0ffb94274923013cfef8fc9d289e974c121b9b17b3b0ebfb0ec214fd78f6ce",
-            "updatedAt": "2026-11-27T11:56:07Z"
+            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.10.0/margincarry-0.10.0.xpi",
+            "digest": "sha256:f4b96062f2e24f91f046585ccfa0d9657faf2901a7efa0402f34cc1222917151",
+            "updatedAt": "2026-12-26T12:46:07Z"
           },
           {
-            "name": "margincarry-0.7.0.xpi.sha256",
-            "size": 88,
+            "name": "margincarry-0.10.0.xpi.sha256",
+            "size": 89,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.7.0/margincarry-0.7.0.xpi.sha256",
-            "digest": "sha256:97d3a6522c00db25b3675578f00d5c300c187d12118f62ebb374e630f5363ffa",
-            "updatedAt": "2026-11-27T11:56:07Z"
+            "downloadUrl": "https://github.com/0then0/margincarry/releases/download/v0.10.0/margincarry-0.10.0.xpi.sha256",
+            "digest": "sha256:a2d6f7c7e1af917ff5f7cfec65c623945bb89e50acac174cba6965b512996a74",
+            "updatedAt": "2026-12-26T12:46:07Z"
           }
         ]
       },
@@ -904,27 +920,27 @@
       "repo": "0then0/parquetscope",
       "htmlUrl": "https://github.com/0then0/parquetscope",
       "latestStable": {
-        "tag": "v0.6.0",
-        "name": "ParquetScope v0.6.0",
-        "htmlUrl": "https://github.com/0then0/parquetscope/releases/tag/v0.6.0",
-        "publishedAt": "2026-12-03T08:11:51Z",
+        "tag": "v0.7.0",
+        "name": "ParquetScope v0.7.0",
+        "htmlUrl": "https://github.com/0then0/parquetscope/releases/tag/v0.7.0",
+        "publishedAt": "2026-12-25T18:09:19Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "parquetscope-0.6.0-py3-none-any.whl",
-            "size": 323227,
+            "name": "parquetscope-0.7.0-py3-none-any.whl",
+            "size": 324896,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/parquetscope/releases/download/v0.6.0/parquetscope-0.6.0-py3-none-any.whl",
-            "digest": "sha256:ce4a8990742c35f0555bcb03200f9cbffc4d1f0104a13c409308786ef2ca5ada",
-            "updatedAt": "2026-12-03T08:11:50Z"
+            "downloadUrl": "https://github.com/0then0/parquetscope/releases/download/v0.7.0/parquetscope-0.7.0-py3-none-any.whl",
+            "digest": "sha256:499ce94c57d430cbdc506e7a8164d61f83b97ecd23e3c6d547511380a3b7f414",
+            "updatedAt": "2026-12-25T18:09:16Z"
           },
           {
-            "name": "parquetscope-0.6.0.tar.gz",
-            "size": 7542561,
+            "name": "parquetscope-0.7.0.tar.gz",
+            "size": 7549886,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/parquetscope/releases/download/v0.6.0/parquetscope-0.6.0.tar.gz",
-            "digest": "sha256:0c918ce1855ee1d62ab6003050eb15d0529f63150f19d411e262d2a38ad2e43a",
-            "updatedAt": "2026-12-03T08:11:50Z"
+            "downloadUrl": "https://github.com/0then0/parquetscope/releases/download/v0.7.0/parquetscope-0.7.0.tar.gz",
+            "digest": "sha256:fbee6436d4c977913fdbd93451013790e31979fe64c2b655ee9e283d952bd761",
+            "updatedAt": "2026-12-25T18:09:17Z"
           }
         ]
       },
@@ -934,83 +950,83 @@
       "repo": "0then0/printwitness",
       "htmlUrl": "https://github.com/0then0/printwitness",
       "latestStable": {
-        "tag": "v0.5.0",
-        "name": "PrintWitness v0.5.0",
-        "htmlUrl": "https://github.com/0then0/printwitness/releases/tag/v0.5.0",
-        "publishedAt": "2026-12-02T21:45:48Z",
+        "tag": "v0.8.0",
+        "name": "PrintWitness v0.8.0",
+        "htmlUrl": "https://github.com/0then0/printwitness/releases/tag/v0.8.0",
+        "publishedAt": "2026-12-27T21:05:19Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "PrintWitness-0.5.0-darwin-arm64.dmg",
-            "size": 190943151,
+            "name": "PrintWitness-0.8.0-darwin-arm64.dmg",
+            "size": 190963568,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-arm64.dmg",
-            "digest": "sha256:2f804c18be97a70602424369f6b697417dd4ebc88b8376c44e5b45b27013f2be",
-            "updatedAt": "2026-12-02T21:45:21Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/PrintWitness-0.8.0-darwin-arm64.dmg",
+            "digest": "sha256:957f5248311f3487fbd00172a53cbcb9b5b6ff5573be212d13b246dcb6e66b19",
+            "updatedAt": "2026-12-27T21:04:54Z"
           },
           {
-            "name": "PrintWitness-0.5.0-darwin-arm64.zip",
-            "size": 168813384,
+            "name": "PrintWitness-0.8.0-darwin-arm64.zip",
+            "size": 168824771,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-arm64.zip",
-            "digest": "sha256:341f83863101c614a523311de17627cd4991cb3da9bcc29c591a80b03ae2a873",
-            "updatedAt": "2026-12-02T21:45:11Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/PrintWitness-0.8.0-darwin-arm64.zip",
+            "digest": "sha256:3421c9954e9b009e01465803f201092b49875bf53ebee38a523330aee49014af",
+            "updatedAt": "2026-12-27T21:04:41Z"
           },
           {
-            "name": "PrintWitness-0.5.0-darwin-x64.dmg",
-            "size": 199962472,
+            "name": "PrintWitness-0.8.0-darwin-x64.dmg",
+            "size": 199961270,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-x64.dmg",
-            "digest": "sha256:64f3b864e7d718cfe899a9e6ecccc2ce8eb666d021bacdf605029ef49018860d",
-            "updatedAt": "2026-12-02T21:45:26Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/PrintWitness-0.8.0-darwin-x64.dmg",
+            "digest": "sha256:fd21705102dd5eafea4bff62ab1f6d556bd7d73a092c9c597958c7e82d7726e1",
+            "updatedAt": "2026-12-27T21:04:57Z"
           },
           {
-            "name": "PrintWitness-0.5.0-darwin-x64.zip",
-            "size": 176333225,
+            "name": "PrintWitness-0.8.0-darwin-x64.zip",
+            "size": 176344612,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-darwin-x64.zip",
-            "digest": "sha256:8038d3b90c22d16aade10532f3c0df0bf3f8efe52620ccac0e44ba43543a1cb7",
-            "updatedAt": "2026-12-02T21:45:14Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/PrintWitness-0.8.0-darwin-x64.zip",
+            "digest": "sha256:d9c34cc5e59cabc64e6bfbd417ddfd9d4a8bc08f6222390a6c92c908611b0b2a",
+            "updatedAt": "2026-12-27T21:04:43Z"
           },
           {
-            "name": "PrintWitness-0.5.0-linux-x64.deb",
-            "size": 148292336,
+            "name": "PrintWitness-0.8.0-linux-x64.deb",
+            "size": 148337844,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-linux-x64.deb",
-            "digest": "sha256:3b28bbf99ec1e1622b2281d8e773e62e80f106faf52a8924342116d7390de8d7",
-            "updatedAt": "2026-12-02T21:45:06Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/PrintWitness-0.8.0-linux-x64.deb",
+            "digest": "sha256:07d8ce0fa633f105607265ca9b86b43d94fe9bfe674580388e7f4db730490289",
+            "updatedAt": "2026-12-27T21:04:47Z"
           },
           {
-            "name": "PrintWitness-0.5.0-linux-x64.tar.gz",
-            "size": 197103524,
+            "name": "PrintWitness-0.8.0-linux-x64.tar.gz",
+            "size": 197103138,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-linux-x64.tar.gz",
-            "digest": "sha256:13895c35b7499135dd0ea8c6a0624120242bc18c634ed15fae28b68976fbe85b",
-            "updatedAt": "2026-12-02T21:45:42Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/PrintWitness-0.8.0-linux-x64.tar.gz",
+            "digest": "sha256:f8960135513264bc3f4b9e98574a68361f4cc7230cc2cc011a8d3f872279989a",
+            "updatedAt": "2026-12-27T21:05:07Z"
           },
           {
-            "name": "PrintWitness-0.5.0-win32-x64-setup.exe",
-            "size": 136860732,
+            "name": "PrintWitness-0.8.0-win32-x64-setup.exe",
+            "size": 136908845,
             "contentType": "application/x-msdownload",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-win32-x64-setup.exe",
-            "digest": "sha256:3da28fa009fd66b55b3eb8339a3f93942c04d956e49fcad75c101124e3841a42",
-            "updatedAt": "2026-12-02T21:45:41Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/PrintWitness-0.8.0-win32-x64-setup.exe",
+            "digest": "sha256:e8cfdfcbae3624041c492307e0072105e5cfcc5ed0330cf548e0ef4d502869af",
+            "updatedAt": "2026-12-27T21:05:06Z"
           },
           {
-            "name": "PrintWitness-0.5.0-win32-x64.zip",
-            "size": 197848169,
+            "name": "PrintWitness-0.8.0-win32-x64.zip",
+            "size": 197859525,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/PrintWitness-0.5.0-win32-x64.zip",
-            "digest": "sha256:255270fd64f46eedbc7ff9329103f4c33e1f8a8e55e679361365ca445d566b35",
-            "updatedAt": "2026-12-02T21:45:46Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/PrintWitness-0.8.0-win32-x64.zip",
+            "digest": "sha256:9eaccf2c81221076fc4d08b77172c78b06da5399db6f62b8552a7ca85429c992",
+            "updatedAt": "2026-12-27T21:05:12Z"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 809,
             "contentType": "text/plain; charset=utf-8",
-            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.5.0/SHA256SUMS.txt",
-            "digest": "sha256:54d7713c9300d874b2b69fe190dfe7c7fdc75e77908f056e2af2b9d413e854e1",
-            "updatedAt": "2026-12-02T21:45:22Z"
+            "downloadUrl": "https://github.com/0then0/printwitness/releases/download/v0.8.0/SHA256SUMS.txt",
+            "digest": "sha256:5c9640959077a1eadd0ad1f7f931767a7f702da7f0ee1a8efc270b0a6bf20a76",
+            "updatedAt": "2026-12-27T21:04:55Z"
           }
         ]
       },
@@ -1198,115 +1214,115 @@
       "repo": "0then0/spacemosaic",
       "htmlUrl": "https://github.com/0then0/spacemosaic",
       "latestStable": {
-        "tag": "v0.3.6",
-        "name": "SpaceMosaic v0.3.6",
-        "htmlUrl": "https://github.com/0then0/spacemosaic/releases/tag/v0.3.6",
-        "publishedAt": "2026-12-02T11:07:55Z",
+        "tag": "v0.3.10",
+        "name": "SpaceMosaic v0.3.10",
+        "htmlUrl": "https://github.com/0then0/spacemosaic/releases/tag/v0.3.10",
+        "publishedAt": "2026-12-27T08:34:19Z",
         "prerelease": false,
         "assets": [
           {
             "name": "android-release-metadata.json",
-            "size": 262,
+            "size": 263,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/android-release-metadata.json",
-            "digest": "sha256:a3cfe93a25cdf41c6a2129b4b785b967d2e66e37bcf7e7a12a5280fe8c86eafc",
-            "updatedAt": "2026-12-02T11:07:50Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/android-release-metadata.json",
+            "digest": "sha256:e70bb98d921fd0cbb89b68430339068db50d7c23b01bb430e1de3e90f6a48422",
+            "updatedAt": "2026-12-27T08:34:06Z"
           },
           {
             "name": "SHA256SUMS",
             "size": 1132,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/SHA256SUMS",
-            "digest": "sha256:5e0f3abfb37d3a1e25cce534f171e54e0b979c78ab028e6195968900969caf21",
-            "updatedAt": "2026-12-02T11:07:50Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/SHA256SUMS",
+            "digest": "sha256:0eb704423475530c1419215f0499e5d4d48229a78ef7319d363a91ff38790255",
+            "updatedAt": "2026-12-27T08:34:06Z"
           },
           {
             "name": "spacemosaic-darwin-arm64.dmg",
-            "size": 11616885,
+            "size": 11661659,
             "contentType": "application/x-apple-diskimage",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-darwin-arm64.dmg",
-            "digest": "sha256:20b5c7f8ee742403feed27ea471a5b9eb8892b7010bb76f373f4479e88810d21",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-darwin-arm64.dmg",
+            "digest": "sha256:0d2e2a51f8dcf15fbb58f5fd63c1651f2f709a68c83d8cd447f12d85a9c973cf",
+            "updatedAt": "2026-12-27T04:04:13Z"
           },
           {
             "name": "spacemosaic-darwin-arm64.zip",
-            "size": 9890285,
+            "size": 9928825,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-darwin-arm64.zip",
-            "digest": "sha256:727cad229b2902d736dc26cd910aa27db9a7435ef2e90d71e85f37fe6bdced32",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-darwin-arm64.zip",
+            "digest": "sha256:7ed186b5ddf87ab823a6f26d9e092a1a53b61706f7dd173adb8a72f7180a22e8",
+            "updatedAt": "2026-12-27T04:04:10Z"
           },
           {
             "name": "spacemosaic-device.zip",
-            "size": 11129399,
+            "size": 11135107,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-device.zip",
-            "digest": "sha256:08ca7a1e96477fc5f3c3fa8364b58101b718f72326b1eae58c65550011fe15cf",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-device.zip",
+            "digest": "sha256:840da7d8accf52615a99ac379917a50540f381cc5069d35528b917c099080e47",
+            "updatedAt": "2026-12-27T04:04:22Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.deb",
-            "size": 9751534,
+            "size": 9788074,
             "contentType": "application/x-debian-package",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.deb",
-            "digest": "sha256:5bf52a9e6cd9d2efb0e262f1eb670430b571c7de60f14988640ea0ae8b573032",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-linux-x86_64.deb",
+            "digest": "sha256:e2a634358356889d3859eb1beb4f010a15ab3ac66b43220981f2a9ddd502dfcf",
+            "updatedAt": "2026-12-27T04:04:23Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.tar.gz",
-            "size": 12102411,
+            "size": 12146054,
             "contentType": "application/x-gtar",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.tar.gz",
-            "digest": "sha256:e64b537c5ac3f715827b3dc480e1b6a128de2dd0201c62f7c03dee7521ab33bd",
-            "updatedAt": "2026-12-02T11:05:40Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-linux-x86_64.tar.gz",
+            "digest": "sha256:328afc32c7baa82212438ddf8765c7c5696f1336e27349299d875730ca319dc7",
+            "updatedAt": "2026-12-27T04:04:10Z"
           },
           {
             "name": "spacemosaic-linux-x86_64.zip",
-            "size": 12153378,
+            "size": 12195837,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-linux-x86_64.zip",
-            "digest": "sha256:ccc9a02a1d1b2b7b3b13ed9e53e691dcacaf34c9384d6383d1fc402615128b0b",
-            "updatedAt": "2026-12-02T11:05:42Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-linux-x86_64.zip",
+            "digest": "sha256:d0384987bbf805368d1cd193fc952a281948ce52307a7ceb9e93566c03a55ee6",
+            "updatedAt": "2026-12-27T04:04:21Z"
           },
           {
             "name": "spacemosaic-release.apk",
-            "size": 44597302,
+            "size": 44627018,
             "contentType": "application/vnd.android.package-archive",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-release.apk",
-            "digest": "sha256:2386889b988269545ad2501e5f8698fdd8a8b6a1b852f6229ab17161340d4219",
-            "updatedAt": "2026-12-02T11:07:53Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-release.apk",
+            "digest": "sha256:313affd60e319fcc81a65a2cff6265f1d73c4803b4edb23001bab1dd4c4fd346",
+            "updatedAt": "2026-12-27T08:34:09Z"
           },
           {
             "name": "spacemosaic-simulator.zip",
-            "size": 11281133,
+            "size": 11288513,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-simulator.zip",
-            "digest": "sha256:a766b6ac9fc3c4cb98dbf2c44278e8683ef7c15bfb1bd789d8c7f824dce33599",
-            "updatedAt": "2026-12-02T11:05:42Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-simulator.zip",
+            "digest": "sha256:5df04fc47028ccaedef4b148848fd2ece363230852df7c6a77683fc7e4884667",
+            "updatedAt": "2026-12-27T04:04:13Z"
           },
           {
             "name": "spacemosaic-source.zip",
-            "size": 6813455,
+            "size": 6832869,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-source.zip",
-            "digest": "sha256:a4a6d012586797784175627a5340c37577b5731bf6a19bbfddc4cb6f5ef894ed",
-            "updatedAt": "2026-12-02T10:58:48Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-source.zip",
+            "digest": "sha256:d6d1b060e5b5e6ff811f8646c2ac6fcb2c3bce84142579e265cebafd7e599ee9",
+            "updatedAt": "2026-12-27T04:04:14Z"
           },
           {
             "name": "spacemosaic-windows-amd64-setup.exe",
-            "size": 9543361,
+            "size": 9547373,
             "contentType": "application/x-msdownload",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-windows-amd64-setup.exe",
-            "digest": "sha256:4fb986a0db7b444373ff7498848e65294043eee310c7c714f2e2af1e97ce9446",
-            "updatedAt": "2026-12-02T11:05:42Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-windows-amd64-setup.exe",
+            "digest": "sha256:6e21c0e7a5769d37b0d58fcf751d7410435cc895900e3fcd1d8da5c8160e8fba",
+            "updatedAt": "2026-12-27T04:04:17Z"
           },
           {
             "name": "spacemosaic-windows-amd64.zip",
-            "size": 9881750,
+            "size": 9885350,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.6/spacemosaic-windows-amd64.zip",
-            "digest": "sha256:aacd73a2254b78a1b14b0a6341433e8da1192d4450e0c0dc7d32c85aea2a4772",
-            "updatedAt": "2026-12-02T11:05:42Z"
+            "downloadUrl": "https://github.com/0then0/spacemosaic/releases/download/v0.3.10/spacemosaic-windows-amd64.zip",
+            "digest": "sha256:cef701e83b0a4071339fe0b01db7fc32f84e97b7154fe0ff41cbad305741c8df",
+            "updatedAt": "2026-12-27T04:04:27Z"
           }
         ]
       },
@@ -1488,131 +1504,131 @@
       "repo": "0then0/ultimate-geography",
       "htmlUrl": "https://github.com/0then0/ultimate-geography",
       "latestStable": {
-        "tag": "v2026.10.27",
-        "name": "Ultimate Geography 2026.10.27: pronunciation and territorial flags",
-        "htmlUrl": "https://github.com/0then0/ultimate-geography/releases/tag/v2026.10.27",
-        "publishedAt": "2026-10-27T16:08:54Z",
+        "tag": "v2026.12.26",
+        "name": "Ultimate Geography 2026.12.26: geography and pronunciation updates",
+        "htmlUrl": "https://github.com/0then0/ultimate-geography/releases/tag/v2026.12.26",
+        "publishedAt": "2026-12-26T20:14:14Z",
         "prerelease": false,
         "assets": [
           {
-            "name": "SHA256SUMS_2026.10.27",
+            "name": "SHA256SUMS_2026.12.26",
             "size": 2186,
             "contentType": "application/octet-stream",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/SHA256SUMS_2026.10.27",
-            "digest": "sha256:8a09e147d73b5690a8712a4c5da403ae5e0ac405004afdab91e5eb4b18d61762",
-            "updatedAt": "2026-10-27T16:07:51Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/SHA256SUMS_2026.12.26",
+            "digest": "sha256:67cb22d5cdcc081969c175662a3d2b36762a7a7b4064922a24efdf30aa92e819",
+            "updatedAt": "2026-12-26T20:14:08Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_DE.json",
+            "name": "Ultimate_Geography_2026.12.26_DE.json",
             "size": 244,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_DE.json",
-            "digest": "sha256:a3043a16ca9d529e0281648f8850cb4a3d2f65b282ecaf0547e18dc496c8dcdd",
-            "updatedAt": "2026-10-27T16:07:49Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_DE.json",
+            "digest": "sha256:8e0935b72d3df0f01ea5a5f353a7e667071c7b5d23a3a0803950b4cb3153fd67",
+            "updatedAt": "2026-12-26T20:14:04Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_DE.zip",
-            "size": 14198017,
+            "name": "Ultimate_Geography_2026.12.26_DE.zip",
+            "size": 14205007,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_DE.zip",
-            "digest": "sha256:32f2c68197f45d97de4c6bd89fcb74ea6c0b2e794a4e871e1c5000d54ddb643a",
-            "updatedAt": "2026-10-27T16:07:50Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_DE.zip",
+            "digest": "sha256:ba79fffcc0dc1d7a0a32d5066111ca26034a7e41c830908034130b74be81fbb3",
+            "updatedAt": "2026-12-26T20:14:03Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_EN.json",
+            "name": "Ultimate_Geography_2026.12.26_EN.json",
             "size": 244,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_EN.json",
-            "digest": "sha256:b4d5c052b62eb882fea7104cb01a051026ada4ad65e85ead91bb5e4bb68d0ae4",
-            "updatedAt": "2026-10-27T16:07:50Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_EN.json",
+            "digest": "sha256:5ba040c87ae6d1abf713a0c2961ae9c608e17841b85011356cefe5d502aaa4ba",
+            "updatedAt": "2026-12-26T20:14:05Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_EN.zip",
-            "size": 14192331,
+            "name": "Ultimate_Geography_2026.12.26_EN.zip",
+            "size": 14202594,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_EN.zip",
-            "digest": "sha256:617d9dcae660d316ac1f9c461b20e35c8d5f648797fa847984fd542c6aee6670",
-            "updatedAt": "2026-10-27T16:07:48Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_EN.zip",
+            "digest": "sha256:53a0a58f6e6888828e9485d2f03bf298dfe731bb1907019fe9063abad68e3755",
+            "updatedAt": "2026-12-26T20:14:02Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_ES.json",
+            "name": "Ultimate_Geography_2026.12.26_ES.json",
             "size": 244,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_ES.json",
-            "digest": "sha256:7c169f380b993bb73837bdcdceb15d72f34731dea89ff0736978602da2e38c09",
-            "updatedAt": "2026-10-27T16:07:50Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_ES.json",
+            "digest": "sha256:53855514e082252d673259112de04af993c0e408f3dd52f4058c45f5d6a98f1a",
+            "updatedAt": "2026-12-26T20:14:06Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_ES.zip",
-            "size": 14195566,
+            "name": "Ultimate_Geography_2026.12.26_ES.zip",
+            "size": 14202369,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_ES.zip",
-            "digest": "sha256:60f68c40ea892b3454f1f38ca48a8127fb028c52d21e30623f0bd82db52eea3f",
-            "updatedAt": "2026-10-27T16:07:49Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_ES.zip",
+            "digest": "sha256:59a79baa269c8917fee5b2ae437caada3727968442bff0fb92e77fb21bb93e30",
+            "updatedAt": "2026-12-26T20:14:02Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_FR.json",
+            "name": "Ultimate_Geography_2026.12.26_FR.json",
             "size": 244,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_FR.json",
-            "digest": "sha256:eafefe9c95b1f7150ea6d058e779e25e5c6fc1a29dd80129b335781a5f3f674b",
-            "updatedAt": "2026-10-27T16:07:50Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_FR.json",
+            "digest": "sha256:7c9f12f7e4761ec3877dc40bd4304776dd7fa0042b93335ce940cb9d89f39914",
+            "updatedAt": "2026-12-26T20:14:07Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_FR.zip",
-            "size": 14196532,
+            "name": "Ultimate_Geography_2026.12.26_FR.zip",
+            "size": 14202489,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_FR.zip",
-            "digest": "sha256:7e92b6d58d0844eb9771500adec5d1b4d37abfce43839812fa110105d203d9ea",
-            "updatedAt": "2026-10-27T16:07:48Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_FR.zip",
+            "digest": "sha256:09d4dad7b1c8e556e7b44b5ed7453ca01ca0ea2afb35b94714eb1d4a2820520f",
+            "updatedAt": "2026-12-26T20:14:13Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_JA.json",
+            "name": "Ultimate_Geography_2026.12.26_JA.json",
             "size": 244,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_JA.json",
-            "digest": "sha256:e9bee70f04ce8edfda9bf342de3fd38e34cc4ba6614cbbc6f8c2db604e9a22b7",
-            "updatedAt": "2026-10-27T16:07:51Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_JA.json",
+            "digest": "sha256:c08d4b5a09483eb944246ec5058464c9dd22a690a7a0def19f92361ddf989ae2",
+            "updatedAt": "2026-12-26T20:14:08Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_JA.zip",
-            "size": 14194305,
+            "name": "Ultimate_Geography_2026.12.26_JA.zip",
+            "size": 14200058,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_JA.zip",
-            "digest": "sha256:af3aa49ecd42e9fa66024114949b237119e48d89ad933318cbfe82daefcf8a71",
-            "updatedAt": "2026-10-27T16:07:48Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_JA.zip",
+            "digest": "sha256:438b3d36baa1f9a4a74cd7cfb068bd147abbbe0ddccf887f3eec5b2708c98509",
+            "updatedAt": "2026-12-26T20:14:12Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_PT-BR.json",
+            "name": "Ultimate_Geography_2026.12.26_PT-BR.json",
             "size": 247,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_PT-BR.json",
-            "digest": "sha256:d34fb878959b61f9e1dba5046c0e5c03694413a49be8970dce82b4b8cf39e1af",
-            "updatedAt": "2026-10-27T16:07:51Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_PT-BR.json",
+            "digest": "sha256:cd5c0bd1cfa76f3ec6d3bb5ab4af2955dc62c1665c89e06c38e81290cac2b004",
+            "updatedAt": "2026-12-26T20:14:08Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_PT-BR.zip",
-            "size": 14197457,
+            "name": "Ultimate_Geography_2026.12.26_PT-BR.zip",
+            "size": 14204378,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_PT-BR.zip",
-            "digest": "sha256:4203ca7e4c46e74bd3b133891f9f934790571f5b814cf5e66de1d7273a4f3f7a",
-            "updatedAt": "2026-10-27T16:07:51Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_PT-BR.zip",
+            "digest": "sha256:c0ddf537f67aadc49adeb4b7188fe7db1a1d0bac16e404cd5b79308d5e1d65d5",
+            "updatedAt": "2026-12-26T20:14:12Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_RU.json",
+            "name": "Ultimate_Geography_2026.12.26_RU.json",
             "size": 244,
             "contentType": "application/json",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_RU.json",
-            "digest": "sha256:32513c00744ad9ce9c4dbfba5915b77f869ba6c474a1b5e9b90377e15d65c15e",
-            "updatedAt": "2026-10-27T16:07:51Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_RU.json",
+            "digest": "sha256:42bc2e8fc230fe42f58e5c60088710804f6b6e865399fc4ab5a25f0be2da9a19",
+            "updatedAt": "2026-12-26T20:14:09Z"
           },
           {
-            "name": "Ultimate_Geography_2026.10.27_RU.zip",
-            "size": 14202195,
+            "name": "Ultimate_Geography_2026.12.26_RU.zip",
+            "size": 14208410,
             "contentType": "application/zip",
-            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.10.27/Ultimate_Geography_2026.10.27_RU.zip",
-            "digest": "sha256:e447bd7f98b09d3bb82ff415690d83412c806bf02265a5c0a36dbd8aabc3a0f3",
-            "updatedAt": "2026-10-27T16:07:51Z"
+            "downloadUrl": "https://github.com/0then0/ultimate-geography/releases/download/v2026.12.26/Ultimate_Geography_2026.12.26_RU.zip",
+            "digest": "sha256:0528cdad69eed92ffe5af82b7f49421c066bb8e7fe26b56d75ceff8c87f276f6",
+            "updatedAt": "2026-12-26T20:14:07Z"
           }
         ]
       },
